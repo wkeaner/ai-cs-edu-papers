@@ -270,7 +270,8 @@ function qwords(q){const ws=norm(q).replace(/large language models?/g,"llm").rep
   out.push(SYN[w]||[w])}
  return out}
 function hay(p){if(!p._s){const t=norm(p.t+" "+p.a+" "+(p.zh||"")+" "+(p.en||"")+" "+p.v+" "+(p.g||[]).join(" ")+" "+(p.gz||[]).join(" "));p._s=t;p._z=t.replace(/ /g,"")}return p}
-function qm(p){hay(p);return qwords(st.q).every(alts=>alts.some(a=>a instanceof RegExp?a.test(p._s):(p._s.includes(a)||(a.length>=6&&p._z.includes(a.replace(/ /g,""))))))}
+const WB={},wb=a=>WB[a]||(WB[a]=new RegExp("(^| )"+a+"s?( |$)"));
+function qm(p){hay(p);return qwords(st.q).every(alts=>alts.some(a=>a instanceof RegExp?a.test(p._s):a.length<=3&&/^[a-z0-9]+$/.test(a)?wb(a).test(p._s):(p._s.includes(a)||(a.length>=6&&p._z.includes(a.replace(/ /g,""))))))}
 function card(p){
  const k=tk(p),zh=st.lang==="zh",sum=zh?p.zh:p.en,aw=zh?p.wz:p.we;
  return `<article class="card"><div class="meta"><span class="tier k${k}" title="${esc(TIER[k][zh?2:3])}">${esc(tierName(k))}</span><span>${esc(p.v)} · ${esc(p.y)}</span>${aw?`<span class="award">★ ${esc(aw)}</span>`:""}</div>
