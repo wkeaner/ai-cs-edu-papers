@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="A bilingual (English/Chinese) collection of education papers from top AI and CS venues, with summaries written from each paper's abstract.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/CS + Edu Papers</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f1f1f1);--mute:light-dark(#5c5c5c,#a8a8a8);
+--line:light-dark(#e4e4e4,#2a2a2a);--panel:light-dark(#f6f6f6,#181818);--card:light-dark(#ffffff,#151515);
+--band:#000000;--red:#ba0c2f;--acc:light-dark(#ba0c2f,#ff4d6a);--blue:light-dark(#ba0c2f,#ff6b83);
+--solid:light-dark(#111111,#f1f1f1);--onsolid:light-dark(#ffffff,#111111);--t3:light-dark(#555555,#bdbdbd);--t5:light-dark(#6b6b6b,#a8a8a8);--t6:light-dark(#8c8c8c,#8c8c8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Times New Roman",Times,"Songti SC","STSong","SimSun",serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+header{background:var(--band);color:#fff;border-bottom:4px solid var(--red)}
+nav{display:flex;align-items:center;gap:16px;padding-block:14px}
+nav b{font-size:20px;letter-spacing:.2px}
+nav .sp{flex:1}
+.lang{display:flex;border:1px solid #ffffff55;border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;padding:8px 16px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--red);color:#fff;font-weight:700}
+.hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:end;padding-block:clamp(28px,5vw,64px) clamp(28px,4vw,48px)}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:700}
+.hero p{margin:0 0 22px;color:#d4d4d4;max-width:60ch}
+.search{display:flex;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 8px 30px #0008}
+.search input{flex:1;border:0;padding:14px 18px;font-size:17px;color:#141821;background:#fff;min-height:52px}
+.search input:focus{outline:none}.search:focus-within{outline:3px solid var(--red)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat{border-left:3px solid var(--red);padding:4px 0 4px 14px}
+.stat strong{display:block;font-size:clamp(30px,4vw,44px);line-height:1;font-weight:700}
+.stat span{color:#c9c9c9;font-size:15px}
+.tiers{background:var(--panel);color:var(--ink);border-bottom:1px solid var(--line)}
+.tiers .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-block:12px;font-size:15px}
+.tiers em{font-style:normal;color:var(--mute)}
+main .wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:36px;padding-block:32px 56px}
+aside h2{font-size:15px;color:var(--mute);font-weight:400;margin:22px 0 8px}
+aside h2:first-child{margin-top:0}
+.cats{list-style:none;margin:0;padding:0}
+.cats button{display:flex;width:100%;justify-content:space-between;gap:10px;text-align:left;background:none;border:0;border-radius:8px;padding:8px 10px;min-height:40px;cursor:pointer;font-size:16px;line-height:1.3}
+.cats button:hover{background:var(--panel)}
+.cats button[aria-pressed=true]{background:var(--red);color:#fff}
+.cats small{color:var(--mute);font-size:14px;flex:none}
+.cats button[aria-pressed=true] small{color:#ffd9df}
+.chk{display:flex;align-items:center;gap:10px;min-height:36px;cursor:pointer;font-size:16px}
+.chk input{width:18px;height:18px;accent-color:var(--red)}
+select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--card);font-size:16px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.bar h2{margin:0;font-size:clamp(24px,3vw,32px);line-height:1.1}
+.bar .n{color:var(--mute);font-size:16px}
+.bar select{width:auto}
+.active{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.active button{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer;font-size:15px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .15s,border-color .15s}
+.card:hover{border-color:var(--acc);box-shadow:0 6px 24px #0000001a}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px;color:var(--mute)}
+.tier{display:inline-flex;align-items:center;border-radius:6px;padding:2px 9px;font-size:14px;font-weight:700;border:1.5px solid currentColor}
+.tier.k1,.tier.k2{background:var(--solid);border-color:var(--solid);color:var(--onsolid)}.tier.k1{box-shadow:0 0 0 2px var(--card),0 0 0 3.5px var(--solid)}
+.tier.k3{background:var(--t3);border-color:var(--t3);color:var(--onsolid)}
+.tier.k4{color:var(--solid)}.tier.k5{color:var(--t5)}.tier.k6{color:var(--t6);border-style:dashed}
+.card h3{margin:0;font-size:19px;line-height:1.3;font-weight:700}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--blue);text-decoration:underline}
+.au{margin:0;color:var(--mute);font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sum{margin:0;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:4px 10px}
+.tag{background:none;border:0;padding:2px 0;min-height:28px;font:inherit;font-size:14px;color:var(--mute);cursor:pointer}
+.tag:hover,.tag:focus-visible{color:var(--red);text-decoration:underline}
+.sum i{font-style:normal;font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-right:6px}
+.foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:4px}
+.chip{background:var(--panel);border:0;border-radius:999px;padding:5px 12px;font-size:14px;cursor:pointer;min-height:32px;color:var(--ink)}
+.chip:hover{background:var(--line)}
+.award{color:#fff;background:var(--red);border-radius:6px;padding:2px 8px;font-size:14px;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:48px 16px;color:var(--mute);border:1px dashed var(--line);border-radius:12px}
+.empty button{margin-top:12px}
+.btn{background:var(--red);color:#fff;border:0;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}
+.ints{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ints span{color:#bdbdbd;font-size:15px;align-self:center;margin-right:2px}
+.ints button{background:#ffffff14;color:#fff;border:1px solid #ffffff40;border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer;font-size:15px}
+.ints button:hover{background:var(--red);border-color:var(--red)}
+.hint{margin:10px 0 0;min-height:24px;font-size:15px;color:#e6e6e6}
+.hint button{background:var(--red);color:#fff;border:0;border-radius:999px;padding:5px 14px;min-height:34px;cursor:pointer;margin-left:6px;font-size:15px}
+.note{background:var(--panel);border-left:3px solid var(--red);padding:10px 14px;margin:0 0 16px;font-size:16px;border-radius:0 8px 8px 0}
+#ftoggle{display:none}
+.demo{font-size:14px;color:var(--mute);margin:0 0 14px}
+@media(max-width:900px){
+ .hero{grid-template-columns:minmax(0,1fr);gap:24px}
+ main .wrap{grid-template-columns:minmax(0,1fr);gap:16px}
+ #ftoggle{display:inline-flex;align-items:center}
+ aside{display:none;border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--panel)}
+ aside.open{display:block}
+}
+@media(max-width:520px){nav b{font-size:17px}.stats{gap:8px}.stat{padding-left:10px}#list{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav>
+   <b id="brand">AI/CS + Edu Papers</b>
+   <span class="sp"></span>
+   <div class="lang" role="group" aria-label="Language">
+    <button id="len" type="button" aria-pressed="true">EN</button>
+    <button id="lzh" type="button" aria-pressed="false">中文</button>
+   </div>
+  </nav>
+  <div class="hero">
+   <div>
+    <h1 id="h1">Education research from top AI and CS venues, in one place</h1>
+    <p id="lead">Education papers from ACL, NeurIPS, ICML, ICLR, KDD, CHI, AAAI and more. Browse by topic, venue, year and publication tier.</p>
+    <form class="search" id="sform" role="search">
+     <input id="q" type="search" autocomplete="off" placeholder="I want to learn about… e.g. recommendation, knowledge tracing" aria-label="Search">
+    </form>
+    <p class="hint" id="hint"></p>
+    <div class="ints" id="ints"></div>
+   </div>
+   <div class="stats">
+    <div class="stat"><strong id="n1">3,017</strong><span id="s1">papers</span></div>
+    <div class="stat"><strong>22</strong><span id="s2">topics</span></div>
+    <div class="stat"><strong id="n3">31</strong><span id="s3">venues</span></div>
+   </div>
+  </div>
+ </div>
+ <div class="tiers"><div class="wrap" id="legend"></div></div>
+</header>
+<main>
+ <div class="wrap">
+  <aside id="side">
+   <h2 id="hcat">Topic</h2>
+   <ul class="cats" id="cats"></ul>
+   <h2 id="htier">Publication tier</h2>
+   <div id="tiers"></div>
+   <h2 id="hven">Venue</h2>
+   <select id="ven" aria-label="Venue"></select>
+   <h2 id="hyr">Year</h2>
+   <select id="yr" aria-label="Year"></select>
+   <h2 id="hmore">More</h2>
+   <label class="chk"><input type="checkbox" id="faw"><span id="law">Award papers only</span></label>
+  </aside>
+  <section aria-live="polite">
+   <div class="bar">
+    <div><h2 id="ctitle">All papers</h2><span class="n" id="count"></span></div>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+     <button class="btn" id="ftoggle" type="button" aria-expanded="false" aria-controls="side">Filters</button>
+     <select id="sort" aria-label="Sort">
+      <option value="rec">Suggested order</option>
+      <option value="year">Newest first</option>
+      <option value="title">Title A–Z</option>
+     </select>
+    </div>
+   </div>
+   <div class="active" id="active"></div>
+   <p class="note" id="note" hidden></p>
+   <div id="list"></div>
+   <p style="text-align:center;margin:24px 0 0"><button class="btn" type="button" id="more" hidden></button></p>
+  </section>
+ </div>
+</main>
+<script>
+{
+let P=[];
+const CAT={"1 学生建模与诊断":"Student modeling & diagnosis","2 测评与评分":"Assessment & scoring","3 出题与教学内容生成":"Question & content generation","4 AI 辅导与教学对话":"AI tutoring & dialogue","5 学生模拟":"Student simulation","6 误概念与错误分析":"Misconceptions & errors","7 学习推荐与学习路径":"Learning recommendation & paths","8 教师与课堂":"Teachers & classrooms","9 用教育或心理测量方法评测大模型":"Evaluating LLMs with psychometrics","10 计算机、HCI 设计与 AI 素养教育":"Computing, HCI & AI literacy education","11 语言学习与读写":"Language learning & literacy","12 儿童学习技术与教育游戏":"Children's learning tech & games","13 教育机器人":"Educational robots","14 在线、视频与 MOOC 学习":"Online, video & MOOC learning","15 沉浸式、具身学习与技能训练":"Immersive, embodied & skill training","16 无障碍与特殊教育":"Accessibility & special education","17 学习投入、情感与多模态学习分析":"Engagement, affect & multimodal analytics","18 协作与同伴学习":"Collaborative & peer learning","19 教育公平、伦理与 AI 使用":"Equity, ethics & AI use","20 机器教学与计算学习理论":"Machine teaching & learning theory","21 教育管理与资源分配":"Education management & allocation","22 学生心理健康与数字习惯":"Student wellbeing & digital habits","Other":"Other"};
+const TIER={"1":["期刊","Journal","按同行评审期刊发表","Peer-reviewed journal"],"2":["主会长文","Main · long","主会议正式长文","Main conference long paper"],"3":["主会短文","Main · short","主会议短文","Main conference short paper"],"4":["Findings","Findings","ACL 系列 Findings","ACL-family Findings"],"5":["其他 track","Other track","Demo、Datasets 等非主会 track","Demo, datasets and other tracks"],"6":["Workshop","Workshop","研讨会或小型会议","Workshop or small venue"]};
+const T={
+ zh:{brand:"AI/CS + Edu 论文汇总",h1:"AI 与计算机顶会里的教育研究，一页查全",lead:"汇集 ACL、NeurIPS、ICML、ICLR、KDD、CHI、AAAI 等会议中与教育相关的论文，可以按主题、会议、年份和发表级别查找。",ph:"我想了解……例如 recommendation、知识追踪",s1:"篇论文",s2:"个主题",s3:"个会议和期刊",hcat:"主题",htier:"发表级别",hven:"会议",hyr:"年份",hmore:"更多",law:"只看获奖论文",all:"全部论文",allv:"全部会议",ally:"全部年份",n:k=>`共 ${k} 篇`,sort:["推荐顺序","最新在前","按标题字母"],filter:"筛选",zhsum:"",empty:"没有符合条件的论文。",clear:"清除所有筛选",legend:"发表级别：",rm:"移除筛选",ints:"我想了解：",more:k=>`再显示 ${Math.min(60,k)} 篇（还有 ${k} 篇）`,go:t=>`打开主题「${t}」`,opened:t=>`已打开「${t}」。推荐顺序：获奖论文在前，其次是期刊和主会，同级别里新的在前。`},
+ en:{brand:"AI/CS + Edu Papers",h1:"Education research from top AI and CS venues, in one place",lead:"Education papers from ACL, NeurIPS, ICML, ICLR, KDD, CHI, AAAI and more. Browse by topic, venue, year and publication tier.",ph:"I want to learn about… e.g. recommendation, knowledge tracing",s1:"papers",s2:"topics",s3:"venues",hcat:"Topic",htier:"Publication tier",hven:"Venue",hyr:"Year",hmore:"More",law:"Award papers only",all:"All papers",allv:"All venues",ally:"All years",n:k=>`${k} paper${k===1?"":"s"}`,sort:["Suggested order","Newest first","Title A–Z"],filter:"Filters",zhsum:"中文简介",empty:"No papers match these filters.",clear:"Clear all filters",legend:"Tiers:",rm:"Remove filter",ints:"I want to learn about:",more:k=>`Show ${Math.min(60,k)} more (${k} left)`,go:t=>`Open topic “${t}”`,opened:t=>`Showing “${t}”. Suggested order: award papers first, then journals and main-conference papers, newest first within each tier.`}};
+const INT=[
+ ["1 学生建模与诊断","知识追踪","Knowledge tracing",["knowledge tracing","cognitive diagnosis","student model","知识追踪","认知诊断","学生建模","irt"]],
+ ["2 测评与评分","自动评分","Automated scoring",["scoring","grading","assessment","评分","测评","feedback","反馈"]],
+ ["4 AI 辅导与教学对话","AI 辅导","AI tutoring",["tutor","tutoring","辅导","助教","dialogue"]],
+ ["5 学生模拟","学生模拟","Student simulation",["simulat","模拟学生","学生模拟","simulated student"]],
+ ["7 学习推荐与学习路径","学习推荐","Recommendation",["recommend","推荐","learning path","学习路径"]],
+ ["9 用教育或心理测量方法评测大模型","用测量方法评测大模型","Evaluating LLMs",["llm evaluation","benchmark","psychometric","评测大模型","心理测量","基准"]],
+ ["13 教育机器人","教育机器人","Educational robots",["robot","机器人"]],
+ ["11 语言学习与读写","语言学习","Language learning",["language learning","grammatical error","readability","语言学习","二语","语法"]],
+ ["3 出题与教学内容生成","出题",null,["question generation","出题","生成题目","distractor","干扰项"]],
+ ["6 误概念与错误分析","误概念",null,["misconception","误概念","错误分析"]],
+ ["8 教师与课堂","教师与课堂",null,["teacher","classroom","教师","课堂"]],
+ ["10 计算机、HCI 设计与 AI 素养教育","编程与 AI 素养",null,["programming","computing education","ai literacy","编程","计算机教育","ai 素养"]],
+ ["12 儿童学习技术与教育游戏","儿童与教育游戏",null,["children","game","儿童","游戏"]],
+ ["14 在线、视频与 MOOC 学习","MOOC",null,["mooc","video","online learning","在线学习","视频"]],
+ ["15 沉浸式、具身学习与技能训练","VR 与技能训练",null,["vr","ar","virtual reality","embodied","沉浸式","具身","技能训练"]],
+ ["16 无障碍与特殊教育","无障碍",null,["accessib","special education","autism","adhd","无障碍","特殊教育","自闭症"]],
+ ["17 学习投入、情感与多模态学习分析","学习投入",null,["engagement","affect","emotion","multimodal","投入","情感","多模态"]],
+ ["18 协作与同伴学习","协作学习",null,["collaborat","peer","协作","同伴"]],
+ ["19 教育公平、伦理与 AI 使用","公平与伦理",null,["fairness","bias","ethic","privacy","公平","偏见","伦理","隐私"]],
+ ["20 机器教学与计算学习理论","机器教学",null,["machine teaching","teaching dimension","机器教学"]],
+ ["21 教育管理与资源分配","择校与排课",null,["school choice","admission","timetabl","择校","招生","排课"]],
+ ["22 学生心理健康与数字习惯","心理健康",null,["anxiety","mental health","wellbeing","焦虑","心理健康"]]];
+const findInt=q=>{q=q.toLowerCase().trim();if(q.length<2)return null;return INT.find(x=>x[3].some(a=>q.includes(a)||(a.length>3&&a.includes(q))))||null};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let st={lang:"en",cat:"",tiers:new Set(),ven:"",yr:"",aw:false,q:"",sort:"rec",note:""};
+try{const l=localStorage.getItem("eduLang2");if(l==="en"||l==="zh")st.lang=l}catch(e){}
+const tk=p=>String(p.k);
+const catName=c=>st.lang==="zh"?(c==="Other"?"其他":c.replace(/^\d+\s*/,"")):(CAT[c]||c);
+const tierName=k=>TIER[k][st.lang==="zh"?0:1];
+const cats=Object.keys(CAT);
+let venues=[],years=[],shown=60;
+function match(p,skipCat){
+ if(!skipCat&&st.cat&&p.c!==st.cat)return false;
+ if(st.tiers.size&&!st.tiers.has(tk(p)))return false;
+ if(st.ven&&p.v!==st.ven)return false;
+ if(st.yr&&String(p.y)!==st.yr)return false;
+ if(st.aw&&!p.aw)return false;
+ if(st.q){const s=p._s||(p._s=(p.t+" "+p.a+" "+p.zh+" "+p.en+" "+p.v+" "+(p.g||[]).join(" ")+" "+(p.gz||[]).join(" ")).toLowerCase());if(!st.q.toLowerCase().split(/\s+/).every(w=>s.includes(w)))return false}
+ return true}
+function card(p){
+ const k=tk(p),zh=st.lang==="zh",sum=zh?p.zh:p.en,aw=zh?p.wz:p.we;
+ return `<article class="card"><div class="meta"><span class="tier k${k}" title="${esc(TIER[k][zh?2:3])}">${esc(tierName(k))}</span><span>${esc(p.v)} · ${esc(p.y)}</span>${aw?`<span class="award">★ ${esc(aw)}</span>`:""}</div>
+ <h3>${p.l?`<a href="${esc(p.l)}" target="_blank" rel="noopener">${esc(p.t)}</a>`:esc(p.t)}</h3>
+ <p class="au">${esc(p.a)}${p.e?(zh?" 等":" et al."):""}</p>
+ ${sum?`<p class="sum">${esc(sum)}</p>`:""}
+ ${(zh?p.gz:p.g)&&(zh?p.gz:p.g).length?`<div class="tags">${(zh?p.gz:p.g).map(t=>`<button type="button" class="tag" data-q="${esc(t)}">#${esc(t)}</button>`).join("")}</div>`:""}
+ <div class="foot"><button class="chip" type="button" data-cat="${esc(p.c)}">${esc(catName(p.c))}</button></div></article>`}
+function render(){
+ const L=T[st.lang];
+ document.documentElement.lang=st.lang==="zh"?"zh-CN":"en";
+ for(const id of["brand","h1","lead","s1","s2","s3","hcat","htier","hven","hyr","hmore","law"])$(id).textContent=L[id];
+ $("ints").innerHTML=`<span>${esc(L.ints)}</span>`+INT.filter(x=>x[2]).map(x=>`<button type="button" data-i="${esc(x[0])}">${esc(st.lang==="zh"?x[1]:x[2])}</button>`).join("");
+ const fi=findInt(st.q);
+ $("hint").innerHTML=fi&&fi[0]!==st.cat?`<button type="button" data-i="${esc(fi[0])}">${esc(L.go(catName(fi[0])))}</button>`:"";
+ $("note").hidden=!st.note;$("note").textContent=st.note?L.opened(catName(st.note)):"";
+ $("q").placeholder=L.ph;$("q").setAttribute("aria-label",L.ph);
+ $("lzh").setAttribute("aria-pressed",st.lang==="zh");$("len").setAttribute("aria-pressed",st.lang==="en");
+ $("ftoggle").textContent=L.filter;$("ven").setAttribute("aria-label",L.hven);$("yr").setAttribute("aria-label",L.hyr);$("sort").setAttribute("aria-label",st.lang==="zh"?"排序":"Sort");
+ [...$("sort").options].forEach((o,i)=>o.textContent=L.sort[i]);
+ $("legend").innerHTML=`<em>${esc(L.legend)}</em>`+Object.keys(TIER).map(k=>`<span><span class="tier k${k}">${esc(tierName(k))}</span> ${esc(TIER[k][st.lang==="zh"?2:3])}</span>`).join("");
+ const base=P.filter(p=>match(p,true));
+ $("cats").innerHTML=[["",L.all,base.length]].concat(cats.concat(["Other"]).map(c=>[c,catName(c),base.filter(p=>p.c===c).length])).map(([c,n,k])=>`<li><button type="button" data-c="${esc(c)}" aria-pressed="${st.cat===c}"><span>${esc(n)}</span><small>${k}</small></button></li>`).join("");
+ $("tiers").innerHTML=Object.keys(TIER).map(k=>`<label class="chk"><input type="checkbox" data-t="${k}" ${st.tiers.has(k)?"checked":""}><span class="tier k${k}">${esc(tierName(k))}</span></label>`).join("");
+ $("ven").innerHTML=`<option value="">${esc(L.allv)}</option>`+venues.map(v=>`<option ${st.ven===v?"selected":""}>${esc(v)}</option>`).join("");
+ $("yr").innerHTML=`<option value="">${esc(L.ally)}</option>`+years.map(y=>`<option ${st.yr===String(y)?"selected":""}>${esc(y)}</option>`).join("");
+ $("faw").checked=st.aw;
+ let rows=P.filter(p=>match(p));
+ const so={rec:(a,b)=>(!!b.aw-!!a.aw)||Math.min(tk(a),2)-Math.min(tk(b),2)||tk(a)-tk(b)||b.y-a.y,year:(a,b)=>b.y-a.y||tk(a)-tk(b),title:(a,b)=>a.t.localeCompare(b.t)}[st.sort];
+ rows.sort(so);
+ $("ctitle").textContent=st.cat?catName(st.cat):L.all;
+ $("count").textContent=" · "+L.n(rows.length);
+ const act=[];
+ if(st.q)act.push(["q",`“${st.q}”`]);
+ st.tiers.forEach(k=>act.push(["t"+k,tierName(k)]));
+ if(st.ven)act.push(["ven",st.ven]);if(st.yr)act.push(["yr",st.yr]);
+ if(st.aw)act.push(["aw",L.law]);
+ $("active").innerHTML=act.map(([k,n])=>`<button type="button" data-x="${esc(k)}" aria-label="${esc(L.rm)}: ${esc(n)}">${esc(n)} ×</button>`).join("");
+ $("list").innerHTML=rows.length?rows.slice(0,shown).map(card).join(""):`<div class="empty">${esc(L.empty)}<br><button class="btn" type="button" id="clr">${esc(L.clear)}</button></div>`;
+ $("more").hidden=rows.length<=shown;$("more").textContent=L.more(rows.length-shown);
+ window.__rows=rows;
+}
+function reset(){shown=60}
+function setLang(l){st.lang=l;try{localStorage.setItem("eduLang2",l)}catch(e){}render()}
+$("lzh").onclick=()=>setLang("zh");$("len").onclick=()=>setLang("en");
+$("q").addEventListener("input",e=>{st.q=e.target.value.trim();reset();render()});
+$("sform").addEventListener("submit",e=>{e.preventDefault();const fi=findInt(st.q);if(fi)openInt(fi[0])});
+$("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(b){st.cat=b.dataset.c;st.note="";render()}});
+function openInt(c){st.cat=c;st.q="";$("q").value="";st.sort="rec";$("sort").value="rec";st.note=c;render();$("ctitle").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
+$("ints").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)openInt(b.dataset.i)});
+$("hint").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)openInt(b.dataset.i)});
+$("tiers").addEventListener("change",e=>{const k=e.target.dataset.t;if(!k)return;e.target.checked?st.tiers.add(k):st.tiers.delete(k);reset();render()});
+$("ven").addEventListener("change",e=>{st.ven=e.target.value;reset();render()});
+$("yr").addEventListener("change",e=>{st.yr=e.target.value;reset();render()});
+$("faw").addEventListener("change",e=>{st.aw=e.target.checked;reset();render()});
+$("sort").addEventListener("change",e=>{st.sort=e.target.value;reset();render()});
+$("list").addEventListener("click",e=>{const g=e.target.closest("[data-q]");if(g){st.q=g.dataset.q;$("q").value=st.q;st.note="";reset();render();$("ctitle").scrollIntoView({block:"start"});return}const b=e.target.closest("[data-cat]");if(b){st.cat=b.dataset.cat;st.note="";render();$("ctitle").scrollIntoView({block:"start"})}
+ if(e.target.id==="clr"){st={...st,cat:"",tiers:new Set(),ven:"",yr:"",aw:false,q:"",note:""};$("q").value="";render()}});
+$("active").addEventListener("click",e=>{const k=e.target.closest("button")?.dataset.x;if(!k)return;
+ if(k==="q"){st.q="";$("q").value=""}else if(k[0]==="t"&&k.length===2)st.tiers.delete(k[1]);else if(k==="ven")st.ven="";else if(k==="yr")st.yr="";else if(k==="aw")st.aw=false;reset();render()});
+$("ftoggle").addEventListener("click",()=>{const o=$("side").classList.toggle("open");$("ftoggle").setAttribute("aria-expanded",o)});
+$("more").addEventListener("click",()=>{shown+=60;render()});
+(async()=>{
+ const lt=$("list");lt.innerHTML=`<div class="empty" id="ld">${st.lang==="zh"?"正在载入论文…":"Loading papers…"}</div>`;
+ try{
+  const r=await fetch("papers.json");const rd=r.body?.getReader();let got=0,parts=[];
+  if(rd){for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;const el=$("ld");if(el)el.textContent=(st.lang==="zh"?"正在载入论文… ":"Loading papers… ")+(got/1048576).toFixed(1)+" MB"}
+   const b=new Uint8Array(got);let o=0;for(const p of parts){b.set(p,o);o+=p.length}P=JSON.parse(new TextDecoder().decode(b))}
+  else P=await r.json();
+ }catch(err){lt.innerHTML=`<div class="empty">${st.lang==="zh"?"论文数据没能载入，请刷新页面。":"Couldn't load the papers. Please reload the page."}</div>`;return}
+ venues=[...new Set(P.map(p=>p.v))].sort();years=[...new Set(P.map(p=>p.y))].sort((a,b)=>b-a);
+ $("n1").textContent=P.length.toLocaleString("en-US");$("n3").textContent=venues.length;
+ render();
+})();
+}
+</script>
+</body>
+</html>
