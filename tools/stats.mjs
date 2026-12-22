@@ -11,6 +11,8 @@ const ymin = Math.min(...ys), ymax = Math.max(...ys);
 const byV = new Map();
 for (const p of P) { const v = byV.get(p.v) || { n: 0, a: Infinity, b: -Infinity }; v.n++; v.a = Math.min(v.a, p.y); v.b = Math.max(v.b, p.y); byV.set(p.v, v); }
 const N = P.length, M = byV.size;
+const MAIN = 2015, nMain = ys.filter(y => y >= MAIN).length, pct = Math.round(100 * nMain / ys.length);
+const mostly = ymin < MAIN && nMain >= 0.9 * ys.length;
 fs.mkdirSync("emb", { recursive: true });
 fs.writeFileSync("emb/info.json", JSON.stringify({ updated, n: N, venues: M, ymin, ymax }));
 
@@ -21,8 +23,8 @@ const fmt = n => n.toLocaleString("en-US");
 const yr = v => v.a === v.b ? `${v.a}` : `${v.a}–${v.b}`;
 const rows = [...byV.entries()].sort((x, y) => x[0].localeCompare(y[0]));
 const table = (h) => [`| ${h.join(" | ")} |`, "|---|---:|---|", ...rows.map(([k, v]) => `| ${k} | ${v.n} | ${yr(v)} |`)].join("\n");
-const blockEn = `**Last updated:** ${en}. Covers ${fmt(N)} papers from ${M} venues, published ${ymin}–${ymax}.\n\n<details><summary>Papers and years by venue</summary>\n\n${table(["Venue", "Papers", "Years"])}\n\n</details>`;
-const blockZh = `**最近更新：** ${zh}。收录 ${M} 个会议和期刊 ${ymin}–${ymax} 年的 ${fmt(N)} 篇论文。\n\n<details><summary>各会议的论文数和年份</summary>\n\n${table(["会议", "论文数", "年份"])}\n\n</details>`;
+const blockEn = `**Last updated:** ${en}. Covers ${fmt(N)} papers from ${M} venues, published ${ymin}–${ymax}${mostly ? `; ${pct}% are from ${MAIN} onward` : ""}.\n\n<details><summary>Papers and years by venue</summary>\n\n${table(["Venue", "Papers", "Years"])}\n\n</details>`;
+const blockZh = `**最近更新：** ${zh}。收录 ${M} 个会议和期刊 ${ymin}–${ymax} 年的 ${fmt(N)} 篇论文${mostly ? `，其中 ${pct}% 发表于 ${MAIN} 年及以后` : ""}。\n\n<details><summary>各会议的论文数和年份</summary>\n\n${table(["会议", "论文数", "年份"])}\n\n</details>`;
 let r = fs.readFileSync("README.md", "utf8");
 const put = (tag, body) => {
   const re = new RegExp(`<!-- ${tag} -->[\\s\\S]*?<!-- /${tag} -->`);

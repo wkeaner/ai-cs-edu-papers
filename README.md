@@ -7,7 +7,7 @@ A searchable, bilingual (English / Chinese) list of about 3,000 education-relate
 **Website:** https://wkeaner.github.io/ai-cs-edu-papers/
 
 <!-- stats-en -->
-**Last updated:** December 22, 2026. Covers 3,017 papers from 31 venues, published 1991–2026.
+**Last updated:** December 22, 2026. Covers 3,017 papers from 31 venues, published 1991–2026; 97% are from 2015 onward.
 
 <details><summary>Papers and years by venue</summary>
 
@@ -111,7 +111,7 @@ AI 与计算机顶会里的教育研究论文汇总，约 3,000 篇，覆盖 199
 **网站：** https://wkeaner.github.io/ai-cs-edu-papers/
 
 <!-- stats-zh -->
-**最近更新：** 2026 年 12 月 22 日。收录 31 个会议和期刊 1991–2026 年的 3,017 篇论文。
+**最近更新：** 2026 年 12 月 22 日。收录 31 个会议和期刊 1991–2026 年的 3,017 篇论文，其中 97% 发表于 2015 年及以后。
 
 <details><summary>各会议的论文数和年份</summary>
 
