@@ -236,7 +236,7 @@ function render(){
  [...$("sort").options].forEach((o,i)=>o.textContent=L.sort[i]);
  $("legend").innerHTML=`<em>${esc(L.legend)}</em>`+Object.keys(TIER).map(k=>`<span><span class="tier k${k}">${esc(tierName(k))}</span> ${esc(TIER[k][st.lang==="zh"?2:3])}</span>`).join("");
  const base=P.filter(p=>match(p,true));
- $("cats").innerHTML=[["",L.all,base.length]].concat(cats.concat(["Other"]).map(c=>[c,catName(c),base.filter(p=>p.c===c).length])).map(([c,n,k])=>`<li><button type="button" data-c="${esc(c)}" aria-pressed="${st.cat===c}"><span>${esc(n)}</span><small>${k}</small></button></li>`).join("");
+ $("cats").innerHTML=[["",L.all,base.length]].concat(cats.map(c=>[c,catName(c),base.filter(p=>p.c===c).length])).map(([c,n,k])=>`<li><button type="button" data-c="${esc(c)}" aria-pressed="${st.cat===c}"><span>${esc(n)}</span><small>${k}</small></button></li>`).join("");
  $("tiers").innerHTML=Object.keys(TIER).map(k=>`<label class="chk"><input type="checkbox" data-t="${k}" ${st.tiers.has(k)?"checked":""}><span class="tier k${k}">${esc(tierName(k))}</span></label>`).join("");
  $("ven").innerHTML=`<option value="">${esc(L.allv)}</option>`+venues.map(v=>`<option ${st.ven===v?"selected":""}>${esc(v)}</option>`).join("");
  $("yr").innerHTML=`<option value="">${esc(L.ally)}</option>`+years.map(y=>`<option ${st.yr===String(y)?"selected":""}>${esc(y)}</option>`).join("");
