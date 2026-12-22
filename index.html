@@ -162,6 +162,7 @@ select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px
    </div>
    <div class="active" id="active"></div>
    <p class="note" id="note" hidden></p>
+   <p class="note" id="qhint" hidden></p>
    <div id="list"></div>
    <p style="text-align:center;margin:24px 0 0"><button class="btn" type="button" id="more" hidden></button></p>
   </section>
@@ -174,8 +175,8 @@ let P=[];
 const CAT={"1 学生建模与诊断":"Student modeling & diagnosis","2 测评与评分":"Assessment & scoring","3 出题与教学内容生成":"Question & content generation","4 AI 辅导与教学对话":"AI tutoring & dialogue","5 学生模拟":"Student simulation","6 误概念与错误分析":"Misconceptions & errors","7 学习推荐与学习路径":"Learning recommendation & paths","8 教师与课堂":"Teachers & classrooms","9 用教育或心理测量方法评测大模型":"Evaluating LLMs with psychometrics","10 计算机、HCI 设计与 AI 素养教育":"Computing, HCI & AI literacy education","11 语言学习与读写":"Language learning & literacy","12 儿童学习技术与教育游戏":"Children's learning tech & games","13 教育机器人":"Educational robots","14 在线、视频与 MOOC 学习":"Online, video & MOOC learning","15 沉浸式、具身学习与技能训练":"Immersive, embodied & skill training","16 无障碍与特殊教育":"Accessibility & special education","17 学习投入、情感与多模态学习分析":"Engagement, affect & multimodal analytics","18 协作与同伴学习":"Collaborative & peer learning","19 教育公平、伦理与 AI 使用":"Equity, ethics & AI use","20 机器教学与计算学习理论":"Machine teaching & learning theory","21 教育管理与资源分配":"Education management & allocation","22 学生心理健康与数字习惯":"Student wellbeing & digital habits","Other":"Other"};
 const TIER={"1":["期刊","Journal","按同行评审期刊发表","Peer-reviewed journal"],"2":["主会长文","Main · long","主会议正式长文","Main conference long paper"],"3":["主会短文","Main · short","主会议短文","Main conference short paper"],"4":["Findings","Findings","ACL 系列 Findings","ACL-family Findings"],"5":["其他 track","Other track","Demo、Datasets 等非主会 track","Demo, datasets and other tracks"],"6":["Workshop","Workshop","研讨会或小型会议","Workshop or small venue"]};
 const T={
- zh:{fb1:"发现问题或 bug，欢迎发邮件到 ",fb2:"。",brand:"AI/CS + Edu 论文汇总",h1:"AI 与计算机顶会里的教育研究，一页查全",lead:"汇集 ACL、NeurIPS、ICML、ICLR、KDD、CHI、AAAI 等会议中与教育相关的论文，可以按主题、会议、年份和发表级别查找。",ph:"我想了解……例如 recommendation、知识追踪",s1:"篇论文",s2:"个主题",s3:"个会议和期刊",hcat:"主题",htier:"发表级别",hven:"会议",hyr:"年份",hmore:"更多",law:"只看获奖论文",all:"全部论文",allv:"全部会议",ally:"全部年份",n:k=>`共 ${k} 篇`,sort:["推荐顺序","最新在前","按标题字母"],filter:"筛选",zhsum:"",empty:"没有符合条件的论文。",clear:"清除所有筛选",legend:"发表级别：",rm:"移除筛选",ints:"我想了解：",more:k=>`再显示 ${Math.min(60,k)} 篇（还有 ${k} 篇）`,go:t=>`打开主题「${t}」`,opened:t=>`已打开「${t}」。推荐顺序：获奖论文在前，其次是期刊和主会，同级别里新的在前。`},
- en:{fb1:"Found a problem or a bug? Email ",fb2:".",brand:"AI/CS + Edu Papers",h1:"Education research from top AI and CS venues, in one place",lead:"Education papers from ACL, NeurIPS, ICML, ICLR, KDD, CHI, AAAI and more. Browse by topic, venue, year and publication tier.",ph:"I want to learn about… e.g. recommendation, knowledge tracing",s1:"papers",s2:"topics",s3:"venues",hcat:"Topic",htier:"Publication tier",hven:"Venue",hyr:"Year",hmore:"More",law:"Award papers only",all:"All papers",allv:"All venues",ally:"All years",n:k=>`${k} paper${k===1?"":"s"}`,sort:["Suggested order","Newest first","Title A–Z"],filter:"Filters",zhsum:"中文简介",empty:"No papers match these filters.",clear:"Clear all filters",legend:"Tiers:",rm:"Remove filter",ints:"I want to learn about:",more:k=>`Show ${Math.min(60,k)} more (${k} left)`,go:t=>`Open topic “${t}”`,opened:t=>`Showing “${t}”. Suggested order: award papers first, then journals and main-conference papers, newest first within each tier.`}};
+ zh:{qmore:(n,q)=>`去掉其他筛选后，“${q}”共有 ${n} 篇结果。`,qall:"清除其他筛选",fb1:"发现问题或 bug，欢迎发邮件到 ",fb2:"。",brand:"AI/CS + Edu 论文汇总",h1:"AI 与计算机顶会里的教育研究，一页查全",lead:"汇集 ACL、NeurIPS、ICML、ICLR、KDD、CHI、AAAI 等会议中与教育相关的论文，可以按主题、会议、年份和发表级别查找。",ph:"我想了解……例如 recommendation、知识追踪",s1:"篇论文",s2:"个主题",s3:"个会议和期刊",hcat:"主题",htier:"发表级别",hven:"会议",hyr:"年份",hmore:"更多",law:"只看获奖论文",all:"全部论文",allv:"全部会议",ally:"全部年份",n:k=>`共 ${k} 篇`,sort:["推荐顺序","最新在前","按标题字母"],filter:"筛选",zhsum:"",empty:"没有符合条件的论文。",clear:"清除所有筛选",legend:"发表级别：",rm:"移除筛选",ints:"我想了解：",more:k=>`再显示 ${Math.min(60,k)} 篇（还有 ${k} 篇）`,go:t=>`打开主题「${t}」`,opened:t=>`已打开「${t}」。推荐顺序：获奖论文在前，其次是期刊和主会，同级别里新的在前。`},
+ en:{qmore:(n,q)=>`“${q}” has ${n} result${n===1?"":"s"} without the other filters.`,qall:"Clear other filters",fb1:"Found a problem or a bug? Email ",fb2:".",brand:"AI/CS + Edu Papers",h1:"Education research from top AI and CS venues, in one place",lead:"Education papers from ACL, NeurIPS, ICML, ICLR, KDD, CHI, AAAI and more. Browse by topic, venue, year and publication tier.",ph:"I want to learn about… e.g. recommendation, knowledge tracing",s1:"papers",s2:"topics",s3:"venues",hcat:"Topic",htier:"Publication tier",hven:"Venue",hyr:"Year",hmore:"More",law:"Award papers only",all:"All papers",allv:"All venues",ally:"All years",n:k=>`${k} paper${k===1?"":"s"}`,sort:["Suggested order","Newest first","Title A–Z"],filter:"Filters",zhsum:"中文简介",empty:"No papers match these filters.",clear:"Clear all filters",legend:"Tiers:",rm:"Remove filter",ints:"I want to learn about:",more:k=>`Show ${Math.min(60,k)} more (${k} left)`,go:t=>`Open topic “${t}”`,opened:t=>`Showing “${t}”. Suggested order: award papers first, then journals and main-conference papers, newest first within each tier.`}};
 const INT=[
  ["1 学生建模与诊断","知识追踪","Knowledge tracing",["knowledge tracing","cognitive diagnosis","student model","知识追踪","认知诊断","学生建模","irt"]],
  ["2 测评与评分","自动评分","Automated scoring",["scoring","grading","assessment","评分","测评","feedback","反馈"]],
@@ -215,8 +216,16 @@ function match(p,skipCat){
  if(st.ven&&p.v!==st.ven)return false;
  if(st.yr&&String(p.y)!==st.yr)return false;
  if(st.aw&&!p.we)return false;
- if(st.q){const s=p._s||(p._s=(p.t+" "+p.a+" "+p.zh+" "+p.en+" "+p.v+" "+(p.g||[]).join(" ")+" "+(p.gz||[]).join(" ")).toLowerCase());if(!st.q.toLowerCase().split(/\s+/).every(w=>s.includes(w)))return false}
+ if(st.q&&!qm(p))return false;
  return true}
+const norm=x=>x.toLowerCase().replace(/[-_‐–—/·]+/g," ").replace(/\s+/g," ");
+const SYN={agentic:["agentic","agent"],agents:["agent"],llm:["llm","large language model","大模型","大语言模型"],llms:["llm","large language model","大模型","大语言模型"],kt:[/\b[a-z]*kt\b/,"knowledge tracing","知识追踪"],cdm:["cognitive diagnosis","认知诊断"],its:["intelligent tutoring","智能辅导","智能导学"],aes:["automated essay scoring","essay scoring","作文评分"],rl:["reinforcement learning","强化学习"],cat:["adaptive testing","自适应测"],irt:["irt","item response theory","项目反应理论"]};
+function qwords(q){const ws=norm(q).replace(/large language models?/g,"llm").replace(/knowledge tracing/g,"kt").trim().split(" ").filter(Boolean),out=[];
+ for(let i=0;i<ws.length;i++){const w=ws[i];
+  out.push(SYN[w]||[w])}
+ return out}
+function hay(p){if(!p._s){const t=norm(p.t+" "+p.a+" "+(p.zh||"")+" "+(p.en||"")+" "+p.v+" "+(p.g||[]).join(" ")+" "+(p.gz||[]).join(" "));p._s=t;p._z=t.replace(/ /g,"")}return p}
+function qm(p){hay(p);return qwords(st.q).every(alts=>alts.some(a=>a instanceof RegExp?a.test(p._s):(p._s.includes(a)||(a.length>=6&&p._z.includes(a.replace(/ /g,""))))))}
 function card(p){
  const k=tk(p),zh=st.lang==="zh",sum=zh?p.zh:p.en,aw=zh?p.wz:p.we;
  return `<article class="card"><div class="meta"><span class="tier k${k}" title="${esc(TIER[k][zh?2:3])}">${esc(tierName(k))}</span><span>${esc(p.v)} · ${esc(p.y)}</span>${aw?`<span class="award">★ ${esc(aw)}</span>`:""}</div>
@@ -255,6 +264,7 @@ function render(){
  if(st.ven)act.push(["ven",st.ven]);if(st.yr)act.push(["yr",st.yr]);
  if(st.aw)act.push(["aw",L.law]);
  $("active").innerHTML=act.map(([k,n])=>`<button type="button" data-x="${esc(k)}" aria-label="${esc(L.rm)}: ${esc(n)}">${esc(n)} ×</button>`).join("");
+ {const other=st.cat||st.tiers.size||st.ven||st.yr||st.aw;const qn=st.q&&other?P.filter(qm).length:0;$("qhint").hidden=!(qn>rows.length);if(qn>rows.length)$("qhint").innerHTML=esc(L.qmore(qn,st.q))+` <button class="btn" type="button" id="qall">${esc(L.qall)}</button>`}
  $("list").innerHTML=rows.length?rows.slice(0,shown).map(card).join(""):`<div class="empty">${esc(L.empty)}<br><button class="btn" type="button" id="clr">${esc(L.clear)}</button></div>`;
  $("more").hidden=rows.length<=shown;$("more").textContent=L.more(rows.length-shown);
  window.__rows=rows;
@@ -275,6 +285,7 @@ $("faw").addEventListener("change",e=>{st.aw=e.target.checked;reset();render()})
 $("sort").addEventListener("change",e=>{st.sort=e.target.value;reset();render()});
 $("list").addEventListener("click",e=>{const g=e.target.closest("[data-q]");if(g){st.q=g.dataset.q;$("q").value=st.q;st.note="";reset();render();$("ctitle").scrollIntoView({block:"start"});return}const b=e.target.closest("[data-cat]");if(b){st.cat=b.dataset.cat;st.note="";render();$("ctitle").scrollIntoView({block:"start"})}
  if(e.target.id==="clr"){st={...st,cat:"",tiers:new Set(),ven:"",yr:"",aw:false,q:"",note:""};$("q").value="";render()}});
+$("qhint").addEventListener("click",e=>{if(e.target.id==="qall"){st={...st,cat:"",tiers:new Set(),ven:"",yr:"",aw:false,note:""};reset();render()}});
 $("active").addEventListener("click",e=>{const k=e.target.closest("button")?.dataset.x;if(!k)return;
  if(k==="q"){st.q="";$("q").value=""}else if(k[0]==="t"&&k.length===2)st.tiers.delete(k[1]);else if(k==="ven")st.ven="";else if(k==="yr")st.yr="";else if(k==="aw")st.aw=false;reset();render()});
 $("ftoggle").addEventListener("click",()=>{const o=$("side").classList.toggle("open");$("ftoggle").setAttribute("aria-expanded",o)});
