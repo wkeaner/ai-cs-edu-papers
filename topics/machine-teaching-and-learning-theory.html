@@ -33,454 +33,454 @@ ul.topics{padding-left:20px}ul.topics li{margin:6px 0}footer{border-top:1px soli
 <main><div class="wrap">
 <article>
 <h2><a href="https://proceedings.mlr.press/v336/rajaraman26a.html">Learning to Reason with Curriculum I: Provable Benefits of Autocurriculum</a></h2>
-<p class="meta">Nived Rajaraman, Audrey Huang, Miro Dudik, Rob Schapire, Dylan Foster, Akshay Krishnamurthy · COLT 2026 · Main · long</p>
+<p class="meta">Nived Rajaraman, Audrey Huang, Miro Dudik, Rob Schapire, Dylan Foster, Akshay Krishnamurthy · COLT 2026 · Main conference long paper</p>
 <p>Proves that autocurriculum, where a model uses its own performance to choose which problems to train on, improves on standard training of chain-of-thought reasoning models. For SFT it needs exponentially fewer reasoning demonstrations than non-adaptive fine-tuning, and for RL it reduces the dependence on reference-model quality to a burn-in cost nearly independent of target accuracy.</p>
 <p lang="zh">从理论上证明 autocurriculum（模型根据自身表现决定重点训练哪些题目）优于思维链推理模型的标准训练方法。在 SFT 中，它所需的推理示范比非自适应微调少指数级；在 RL 中，它把对参考模型质量的依赖降为一个几乎与目标准确率无关的预热成本。</p>
 <p class="tags">curriculum learning · chain-of-thought · learning theory · reinforcement learning</p>
 </article>
 <article>
 <h2><a href="https://openreview.net/forum?id=wbvshlfyB0">Nonparametric Teaching for Graph Property Learners</a></h2>
-<p class="meta">Chen Zhang, Weixin Bu, Zeyi Ren, Zhengwu Liu, Yik Chung Wu, Ngai Wong · ICML 2025 · Main · long</p>
+<p class="meta">Chen Zhang, Weixin Bu, Zeyi Ren, Zhengwu Liu, Yik Chung Wu, Ngai Wong · ICML 2025 · Main conference long paper</p>
 <p>Proposes Graph Neural Teaching (GraNT), which views GCN training through nonparametric teaching: a teacher selects a subset of graph-property pairs to speed convergence. It shows for the first time that teaching GCNs is consistent with teaching structure-aware nonparametric learners, and cuts training time for graph-level regression (-36.62%), graph-level classification (-38.19%), node-level regression (-30.97%) and node-level classification (-47.30%) while maintaining generalization.</p>
 <p lang="zh">提出图神经教学 GraNT，从非参数教学视角重新理解 GCN 的训练：由“教师”挑选部分图-属性样本对以加快收敛。作者首次证明教学 GCN 与教学结构感知的非参数学习器是一致的，并在保持泛化性能的同时显著缩短训练时间：图级回归 -36.62%、图级分类 -38.19%、节点级回归 -30.97%、节点级分类 -47.30%。</p>
 <p class="tags">machine teaching · nonparametric teaching · GCN · example selection</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v291/compton25a.html">Lower Bounds for Greedy Teaching Set Constructions</a></h2>
-<p class="meta">Spencer Compton, Chirag Pabbaraju, Nikita Zhivotovskiy · COLT 2025 · Main · long</p>
+<p class="meta">Spencer Compton, Chirag Pabbaraju, Nikita Zhivotovskiy · COLT 2025 · Main conference long paper</p>
 <p>Proves lower bounds on the greedy algorithm that builds teaching sets by repeatedly adding the k labeled points that most restrict the concept class, which underlies the best known O(d^2) bound on best-case teaching dimension. For k = 1 it does not beat the halving-based O(log|C|) bound, for k = 2 a matching lower bound to the known O(log log|C|) upper bound is given, and the lower bound extends to k up to about cd, suggesting higher-order interactions are needed to prove the conjectured O(d) bound.</p>
 <p lang="zh">证明了构造教学集的贪心算法（每轮加入最能缩小概念类的 k 个标注点，目前最佳的 O(d^2) 最优情形教学维度上界即基于此）的性能下界。k = 1 时它无法超越基于折半的 O(log|C|) 界；k = 2 时给出与已知 O(log log|C|) 上界匹配的下界；该下界可推广到 k 约为 cd，说明要证明猜想的 O(d) 界可能需要研究更高阶的交互。</p>
 <p class="tags">machine teaching · teaching dimension · VC dimension · learning theory</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v291/wang25a.html">Learning Compositional Functions with Transformers from Easy-to-Hard Data</a></h2>
-<p class="meta">Zixuan Wang, Eshaan Nichani, Alberto Bietti, Alex Damian, Daniel Hsu, Jason D Lee, Denny Wu · COLT 2025 · Main · long</p>
+<p class="meta">Zixuan Wang, Eshaan Nichani, Alberto Bietti, Alex Damian, Daniel Hsu, Jason D Lee, Denny Wu · COLT 2025 · Main conference long paper</p>
 <p>Studies the learnability of the k-fold composition task, expressible by an O(log k)-layer transformer, proving a Statistical Query lower bound that requires sample size exponential in k for SQ learners with polynomially many queries. In contrast, gradient descent on an O(log k)-depth transformer learns the task with runtime and sample complexity polynomial in k under two curriculum strategies (easy-to-hard ordering, or all difficulties mixed), showing that both easy and hard examples are needed.</p>
 <p lang="zh">研究 k 重复合任务（可由 O(log k) 层 Transformer 表达）的可学习性：证明了统计查询（SQ）下界，即仅做多项式次查询的 SQ 学习器所需样本量随 k 指数增长。相反，在两种课程学习策略下（由易到难排序，或各难度数据同时呈现），对 O(log k) 深度 Transformer 做梯度下降可在 k 的多项式时间和样本复杂度内学会该任务，说明数据中同时需要简单和困难样本。</p>
 <p class="tags">learning theory · transformers · curriculum learning · compositional reasoning</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v235/zhang24ap.html">Nonparametric Teaching of Implicit Neural Representations</a></h2>
-<p class="meta">Chen Zhang, Steven Tin Sui Luo, Jason Chun Lok Li, Yik Chung Wu, Ngai Wong · ICML 2024 · Main · long</p>
+<p class="meta">Chen Zhang, Steven Tin Sui Luo, Jason Chun Lok Li, Yik Chung Wu, Ngai Wong · ICML 2024 · Main conference long paper</p>
 <p>Proposes Implicit Neural Teaching (INT), which treats training an implicit neural representation (INR) with an overparameterized MLP as a nonparametric teaching problem in which a teacher selects signal fragments for iterative training. By linking parameter-based gradient descent of the MLP to functional gradient descent, it shows that teaching an overparameterized MLP is consistent with teaching a nonparametric learner, enabling 30%+ training time savings across input modalities.</p>
 <p lang="zh">提出隐式神经教学（INT）：把用过参数化 MLP 训练隐式神经表示（INR）视为非参数机器教学问题，由“教师”挑选信号片段进行迭代训练。作者建立了 MLP 参数梯度下降与非参数教学中函数梯度下降之间的联系，首次证明教授过参数化 MLP 与教授非参数学习者是一致的，从而可直接套用非参数教学算法，在多种输入模态上节省 30% 以上的训练时间。</p>
 <p class="tags">machine teaching · implicit neural representations · nonparametric teaching · training efficiency</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v235/sunde24a.html">On a Combinatorial Problem Arising in Machine Teaching</a></h2>
-<p class="meta">Joakim Sunde, Brigt Håvardstun, Jan Kratochvíl, Jan Arne Telle · ICML 2024 · Main · long</p>
+<p class="meta">Joakim Sunde, Brigt Håvardstun, Jan Kratochvíl, Jan Arne Telle · ICML 2024 · Main conference long paper</p>
 <p>Studies a machine teaching model whose teacher mapping is built from a size function on concepts and examples, and proves a recent conjecture that the worst-case teaching dimension occurs when the consistency matrix contains binary representations of numbers from zero upward. The result generalizes a theorem on the edge isoperimetry problem for hypercubes.</p>
 <p lang="zh">研究一种机器教学模型（教师映射由概念与样本上的规模函数构造），并证明了一个近期猜想：最坏情况下的教学维度出现在一致性矩阵由从零开始的数字二进制表示构成时。该结果可视为超立方体边等周问题相关定理的推广。</p>
 <p class="tags">machine teaching · teaching dimension · combinatorics · learning theory</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v247/chalopin24a.html">Non-Clashing Teaching Maps for Balls in Graphs</a></h2>
-<p class="meta">Jérémie Chalopin, Victor Chepoi, Fionn Mc Inerney, Sébastien Ratel · COLT 2024 · Main · long</p>
+<p class="meta">Jérémie Chalopin, Victor Chepoi, Fionn Mc Inerney, Sébastien Ratel · COLT 2024 · Main conference long paper</p>
 <p>Studies non-clashing teaching maps, the most efficient machine teaching model satisfying the Goldman-Mathias collusion-avoidance criterion, for the concept class of all balls in a graph. Shows the positive-example decision problem B-NCTD+ is NP-complete in split, co-bipartite and bipartite graphs and, under ETH, admits tight double-exponential lower bounds parameterized by vertex cover number with matching upper bounds; for trees, interval graphs, cycles and trees of cycles it gives maps of size proportional to the VC-dimension, and an approximate NCTM+ of size 2 for Gromov-hyperbolic graphs.</p>
 <p lang="zh">研究图中所有“球”构成的概念类的非冲突教学映射（NCTM）；非冲突教学是满足 Goldman-Mathias 防合谋准则的最高效机器教学模型。证明仅用正例的判定问题 B-NCTD+ 在 split 图、co-bipartite 图和二部图上是 NP 完全的，并在 ETH 假设下给出以顶点覆盖数为参数的紧双指数下界及匹配上界；对树、区间图、环和环树给出大小与 VC 维成正比的映射，对 Gromov 双曲图给出大小为 2 的近似 NCTM+。</p>
 <p class="tags">machine teaching · teaching dimension · graph theory · computational complexity</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v247/cohen24a.html">Statistical curriculum learning: An elimination algorithm achieving an oracle risk</a></h2>
-<p class="meta">Omer Cohen, Ron Meir, Nir Weinberger · COLT 2024 · Main · long</p>
+<p class="meta">Omer Cohen, Ron Meir, Nir Weinberger · COLT 2024 · Main conference long paper</p>
 <p>Studies a statistical version of curriculum learning in which a learner estimates a target parameter vector by adaptively sampling from the target model or similar, less noisy source models. For a single source, proposes an elimination method whose risk matches a strong-oracle learner; for multiple sources, develops an adaptive multi-round elimination algorithm with conditions for matching the weak-oracle learner, and derives two minimax lower bounds.</p>
 <p lang="zh">研究统计意义上的课程学习（curriculum learning）：学习者需估计目标参数向量，可自适应地从目标模型或与之相似但噪声更小的源模型中采样。在单一源模型情形下，提出一种消除式学习方法，其风险与强 oracle 学习者相当；在多源情形下，提出自适应多轮消除算法，并刻画其风险达到弱 oracle 学习者水平的条件，同时推导了两个 minimax 下界。</p>
 <p class="tags">curriculum learning · learning theory · minimax bounds · elimination algorithm</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v202/zhang23c.html">Nonparametric Iterative Machine Teaching</a></h2>
-<p class="meta">Chen Zhang, Xiaofeng Cao, Weiyang Liu, Ivor Tsang, James Kwok · ICML 2023 · Main · long</p>
+<p class="meta">Chen Zhang, Xiaofeng Cao, Weiyang Liu, Ivor Tsang, James Kwok · ICML 2023 · Main conference long paper</p>
 <p>Generalizes iterative machine teaching to nonparametric target models (NIMT), casting it as functional optimization in function space rather than parameter space. Proposes random and greedy functional teaching algorithms, derives the iterative teaching dimension (ITD) of the random algorithm as a uniform upper bound, and shows the greedy algorithm reaches a significantly lower, tighter ITD bound. Experiments in nonparametric settings confirm the theory.</p>
 <p lang="zh">把迭代机器教学推广到非参数目标模型（NIMT），将其表述为函数空间中的泛函优化问题，而不是参数空间中的优化。论文提出随机和贪心两种泛函教学算法，给出随机算法的迭代教学维度（ITD）作为一致上界，并证明贪心算法的 ITD 显著更低、上界更紧。非参数场景下的实验验证了理论结论。</p>
 <p class="tags">machine teaching · nonparametric learning · functional optimization · teaching dimension</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1609/aaai.v37i5.25735">Teaching to Learn: Sequential Teaching of Learners with Internal States</a></h2>
-<p class="meta">Mustafa Mert Çelikok, Pierre-Alexandre Murena, Samuel Kaski · AAAI 2023 · Main · long</p>
+<p class="meta">Mustafa Mert Çelikok, Pierre-Alexandre Murena, Samuel Kaski · AAAI 2023 · Main conference long paper</p>
 <p>Extends sequential machine teaching to learners whose inductive biases, modeled as latent internal states, can change through teaching, and proposes a multi-objective control approach that accounts for the learner&#39;s future performance after teaching. Distinguishes manipulative teaching from &#39;teaching to learn&#39;, and shows the framework reduces the tasks needed for online meta-learning and improves simulated human users&#39; independent learning in future tasks.</p>
 <p lang="zh">将序贯机器教学（machine teaching）扩展到归纳偏置可随教学改变的学习者（用潜在内部状态建模），并提出考虑学习者教学后未来表现的多目标控制方法。文章区分了操纵式教学与“教会学习”（teaching to learn），实验表明该框架减少了在线元学习所需的任务数，并提升了模拟人类用户在后续任务中的独立学习表现。</p>
 <p class="tags">machine teaching · meta-learning · learner modeling · inductive bias</p>
 </article>
 <article>
 <h2><a href="https://www.ijcai.org/proceedings/2022/538">Learning Curricula for Humans: An Empirical Study with Puzzles from The Witness</a></h2>
-<p class="meta">Levi H.S. Lelis, João G.G.V. Nova, Eugene Chen, Nathan R. Sturtevant, Carrie Demmans Epp, Michael Bowling · IJCAI 2022 · Main · long</p>
+<p class="meta">Levi H.S. Lelis, João G.G.V. Nova, Eugene Chen, Nathan R. Sturtevant, Carrie Demmans Epp, Michael Bowling · IJCAI 2022 · Main conference long paper</p>
 <p>Modifies the Bootstrap learning system, a neural-guided tree search method, to generate curricula for human learners in a puzzle domain, either ordering a small set of puzzles or selecting a small ordered subset from a large set. In a user study with puzzles from the game The Witness, one generated curriculum compares favorably with simple baselines and is competitive with the original game&#39;s curriculum in user retention and effort.</p>
 <p lang="zh">改造 Bootstrap 学习系统（一种神经网络引导的树搜索方法），为人类学习者在解谜领域生成课程：既可为少量题目排序，也可从大量题目中挑选一个有序的小子集。在使用游戏 The Witness 谜题的用户研究中，系统生成的一种课程优于简单基线，在用户留存和投入程度上与原游戏课程相当。</p>
 <p class="tags">curriculum learning · human learning · tree search · puzzle games</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1109/hri53351.2022.9889398">Revisiting Human-Robot Teaching and Learning Through the Lens of Human Concept Learning</a></h2>
-<p class="meta">Serena Booth, Sanjana Sharma, Sarah Chung, Julie Shah, Elena L. Glassman · HRI 2022 · Main · long</p>
+<p class="meta">Serena Booth, Sanjana Sharma, Sarah Chung, Julie Shah, Elena L. Glassman · HRI 2022 · Main conference long paper</p>
 <p>Brings cognitive theories of human concept learning, specifically Analogical Transfer Theory and the Variation Theory of Learning, to human-robot interaction, using them to review 35 prior works in human-robot teaching and learning. It assesses how these works incorporate or omit the theories&#39; design implications and identifies opportunities for algorithms and interfaces that help people learn conceptual models of robot behavior.</p>
 <p lang="zh">将人类概念学习的认知理论——类比迁移理论和变易学习理论——引入人机交互领域，并据此综述 35 篇人机教学相关研究。文章评估这些研究对理论设计启示的采纳或遗漏情况，并指出可帮助人们更好地学习机器人行为概念模型的算法与界面设计机会。</p>
 <p class="tags">human-robot interaction · concept learning · variation theory · literature review</p>
 </article>
 <article>
 <h2><a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/b6fa3ed9624c184bd73e435123bd576a-Abstract-Conference.html">Assistive Teaching of Motor Control Tasks to Humans</a></h2>
-<p class="meta">Megha Srivastava, Erdem Biyik, Suvir Mirchandani, Noah Goodman, Dorsa Sadigh · NeurIPS 2022 · Main · long</p>
+<p class="meta">Megha Srivastava, Erdem Biyik, Suvir Mirchandani, Noah Goodman, Dorsa Sadigh · NeurIPS 2022 · Main conference long paper</p>
 <p>Proposes an AI-assisted teaching algorithm for human motor control tasks that uses reinforcement learning (RL) skill discovery to break tasks into teachable skills, build drill sequences and individualize curricula. In synthetic and user studies on parking a car with a joystick and writing Balinese characters, teaching with skills improves performance by around 40% over practicing full trajectories, and individualized drills add up to 25% more.</p>
 <p lang="zh">提出一种 AI 辅助教学算法，用于教人类掌握运动控制任务：借助强化学习（RL）中的技能发现方法，把任务拆解为可教授的技能、构造练习序列并为不同能力的学生定制课程。在“用摇杆停车”和“书写巴厘文字母”两个任务的模拟与用户研究中，基于技能的辅助教学比练习完整轨迹提升约 40%，个性化练习还能再提升最多 25%。</p>
 <p class="tags">motor skill teaching · reinforcement learning · skill discovery · personalized curriculum</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v162/qian22a.html">The Teaching Dimension of Regularized Kernel Learners</a></h2>
-<p class="meta">Hong Qian, Xu-Hui Liu, Chen-Xi Su, Aimin Zhou, Yang Yu · ICML 2022 · Main · long</p>
+<p class="meta">Hong Qian, Xu-Hui Liu, Chen-Xi Su, Aimin Zhou, Yang Yu · ICML 2022 · Main conference long paper</p>
 <p>Introduces STARKE, a framework for analyzing the teaching dimension (TD) of regularized kernel learners. Shows that regularization can strictly reduce TD for regularized linear and polynomial kernel learners, and that for regularized Gaussian kernel learners TD stays infinite but the epsilon-approximate TD can be exponentially smaller than for unregularized learners. Experiments on optimization-based learners support the findings.</p>
 <p lang="zh">提出 STARKE 框架，用于分析正则化核学习器的 teaching dimension（TD）。证明正则化可严格降低线性和多项式核学习器的 TD；对正则化高斯核学习器，TD 仍为无穷，但 epsilon 近似 TD 可比无正则化时指数级更小。基于优化的学习器上的实验支持了这些结论。</p>
 <p class="tags">machine teaching · teaching dimension · kernel methods · learning theory</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1609/aaai.v36i5.20469">Teaching Humans When to Defer to a Classifier via Exemplars</a></h2>
-<p class="meta">Hussein Mozannar, Arvind Satyanarayan, David Sontag · AAAI 2022 · Main · long</p>
+<p class="meta">Hussein Mozannar, Arvind Satyanarayan, David Sontag · AAAI 2022 · Main conference long paper</p>
 <p>Proposes an exemplar-based strategy for teaching people when to defer to an AI classifier, modeling the human&#39;s mental model of the AI as a nearest neighbor rule in local regions around teaching examples and deriving a near-optimal way to select the teaching set. In a multi-hop question answering task with crowd workers, workers who drew the right lessons from teaching performed better, and synthetic experiments also support the method.</p>
 <p lang="zh">提出一种基于示例的教学策略，教人判断何时应该依赖 AI 分类器：把人对 AI 的心智模型参数化为教学示例周围局部区域内的最近邻规则，并据此推导出近似最优的教学示例选择方法。在众包工人参与的多跳问答任务中，从教学阶段学到正确经验的工人任务表现更好，合成实验也支持该方法。</p>
 <p class="tags">human-AI collaboration · machine teaching · mental models · deferral</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1609/aaai.v35i6.16640">Adaptive Teaching of Temporal Logic Formulas to Preference-based Learners</a></h2>
-<p class="meta">Zhe Xu, Yuxin Chen, Ufuk Topcu · AAAI 2021 · Main · long</p>
+<p class="meta">Zhe Xu, Yuxin Chen, Ufuk Topcu · AAAI 2021 · Main conference long paper</p>
 <p>Studies machine teaching of parametric linear temporal logic formulas, deriving a necessary condition on the minimal demonstration length to eliminate hypotheses and an efficient myopic teaching algorithm based on a sequence of integer programs with near-optimal teaching complexity. Experiments across learners with different hypothesis preferences and interaction protocols show significant gains when the teacher adapts to learner feedback or to a non-myopic oracle.</p>
 <p lang="zh">研究参数化线性时序逻辑公式的机器教学：推导出排除一组假设所需演示最短时长的必要条件，并据此通过求解一系列整数规划设计高效的短视教学算法，在两种教学复杂度定义下接近最优。在不同假设偏好的学习者和不同交互协议下的实验表明，教师根据学习者反馈或非短视 oracle 进行自适应时，教学效率显著提升。</p>
 <p class="tags">machine teaching · temporal logic · adaptive teaching · integer programming</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1609/aaai.v35i7.16732">Teaching Active Human Learners</a></h2>
-<p class="meta">Zizhe Wang, Hailong Sun · AAAI 2021 · Main · long</p>
+<p class="meta">Zizhe Wang, Hailong Sun · AAAI 2021 · Main conference long paper</p>
 <p>Proposes a model of active human learners for machine teaching, in which learners choose whether to review a past example or receive a new one based on their belief about their own learning state, instead of passively receiving a fixed sequence. An efficient teaching algorithm designed for this model outperforms existing methods with both simulated learners and real crowdsourcing workers.</p>
 <p lang="zh">在机器教学（machine teaching）中提出“主动学习者”模型：学习者会根据对自身学习状态的判断，主动选择复习以往样例还是接收新样例，而不是被动接收固定顺序的样例。基于该模型设计的高效教学算法，在模拟学习者和真实众包工作者上都优于现有方法。</p>
 <p class="tags">machine teaching · active learners · example selection · crowdsourcing</p>
 </article>
 <article>
 <h2><a href="https://openaccess.thecvf.com/content/CVPR2021/html/Wang_Gradient-Based_Algorithms_for_Machine_Teaching_CVPR_2021_paper.html">Gradient-Based Algorithms for Machine Teaching</a></h2>
-<p class="meta">Pei Wang, Kabir Nagrecha, Nuno Vasconcelos · CVPR 2021 · Main · long</p>
+<p class="meta">Pei Wang, Kabir Nagrecha, Nuno Vasconcelos · CVPR 2021 · Main conference long paper</p>
 <p>Reformulates machine teaching assuming an optimal student in the empirical-risk-minimization sense, so the teacher&#39;s job is to choose the teaching set that minimizes student effort, cast as functional optimization that aligns descent directions of the teaching-set risk and the population risk. The resulting MaxGrad teachers, for binary and multiclass tasks, outperform previous algorithms by a substantial margin for both machine learning students and human students on MTurk.</p>
 <p lang="zh">在“最优学生”（按经验风险最小化定义）的假设下重新表述机器教学问题：教师的任务是选择使学生付出最小努力的教学集，并将其形式化为泛函优化，使教学集风险与整体样本风险的最速下降方向一致。由此得到的 MaxGrad 教学算法适用于二分类和多分类任务，在机器学习学生和 MTurk 人类学生上都大幅优于以往算法。</p>
 <p class="tags">machine teaching · teaching set selection · MaxGrad · crowdsourcing</p>
 </article>
 <article>
 <h2><a href="https://icml.cc/virtual/2020/poster/5913">Teaching with Limited Information on the Learner’s Behaviour</a></h2>
-<p class="meta">Ferdinando Cicalese, Sergio Filho, Eduardo Laber, Marco Molinaro · ICML 2020 · Main · long</p>
+<p class="meta">Ferdinando Cicalese, Sergio Filho, Eduardo Laber, Marco Molinaro · ICML 2020 · Main conference long paper</p>
 <p>Studies machine teaching with a black-box learner, where the teacher interacts without knowing the learner&#39;s algorithm or hypothesis class, refining existing results and adding variants such as converging to the best available approximation of the target hypothesis. Shows better provable bounds for weaker, non-adversarial learners (smoothly moving or randomly choosing consistent hypotheses) and evaluates the basic interactive teacher on real datasets.</p>
 <p lang="zh">研究黑盒学习者下的机器教学（machine teaching）：教师在不知道学习者算法和假设空间的情况下进行交互式教学。文章细化了已有结果，并研究新变体，如目标假设不可得时让学习者收敛到最佳近似；对非对抗的较弱学习者（平滑移动或随机选择一致假设）给出了更好的可证明界，并在真实数据集上评估了基本交互式教师。</p>
 <p class="tags">machine teaching · learning theory · black-box learner · interactive teaching</p>
 </article>
 <article>
 <h2><a href="https://www.ijcai.org/proceedings/2020/367">Understanding the Power and Limitations of Teaching with Imperfect Knowledge</a></h2>
-<p class="meta">Rati Devidze, Farnam Mansouri, Luis Haug, Yuxin Chen, Adish Singla · IJCAI 2020 · Main · long</p>
+<p class="meta">Rati Devidze, Farnam Mansouri, Luis Haug, Yuxin Chen, Adish Singla · IJCAI 2020 · Main conference long paper</p>
 <p>Studies machine teaching when the teacher&#39;s knowledge of the target, the learner&#39;s task representation and the learner&#39;s dynamics is limited and noisy, asking when such a teacher succeeds or fails. Answers it by showing how imperfect knowledge affects the teacher&#39;s construction of optimal teaching sets, with implications for robust teaching algorithms in real-world education.</p>
 <p lang="zh">研究机器教学中教师对学习目标、学习者任务表示和学习动态的知识有限且有噪声时，教师在什么情况下能成功或会失败。作者通过分析不完美知识如何影响教师构造最优教学集来回答这一问题，对设计适用于真实教育场景的稳健教学算法有重要意义。</p>
 <p class="tags">machine teaching · imperfect knowledge · teaching sets · learning theory</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1609/aaai.v34i03.5642">Fine-Grained Machine Teaching with Attention Modeling</a></h2>
-<p class="meta">Jiacheng Liu, Xiaofeng Hou, Feilong Tang · AAAI 2020 · Main · long</p>
+<p class="meta">Jiacheng Liu, Xiaofeng Hou, Feilong Tang · AAAI 2020 · Main conference long paper</p>
 <p>Proposes Attentive Machine Teaching (AMT), an adaptive machine teaching framework that treats a complex concept as multiple fine-grained concepts and uses attention to represent a learner’s level on each. Each iteration estimates learner ability with a Graph Neural Network and picks the best teaching sample by pool-based search; experiments on synthetic and real datasets confirm its effectiveness.</p>
 <p lang="zh">提出注意力机器教学框架 AMT：把复杂概念视为多个细粒度概念，用“注意力”表示学习者对每个细粒度概念的掌握程度，自适应构建个性化的最优教学数据集。每轮用图神经网络（GNN）估计学习者能力，并通过基于样本池的搜索选出最佳教学样本；在合成和真实数据集上验证了有效性。</p>
 <p class="tags">machine teaching · attention · graph neural networks · adaptive teaching</p>
 </article>
 <article>
 <h2><a href="https://openaccess.thecvf.com/content_CVPR_2020/html/Wang_SCOUT_Self-Aware_Discriminant_Counterfactual_Explanations_CVPR_2020_paper.html">SCOUT: Self-Aware Discriminant Counterfactual Explanations</a></h2>
-<p class="meta">Pei Wang, Nuno Vasconcelos · CVPR 2020 · Main · long</p>
+<p class="meta">Pei Wang, Nuno Vasconcelos · CVPR 2020 · Main conference long paper</p>
 <p>Introduces discriminant explanations, heatmaps highlighting regions informative of the predicted class but not of a counter class, computed from three attribution maps using the classifier&#39;s confidence (self-awareness), yielding optimization-free counterfactual explanations. Proposes a proxy task and metrics for evaluation; the method beats the state of the art while being much faster, and in a machine teaching experiment raises mean student accuracy from chance level to 95%.</p>
 <p lang="zh">提出判别式解释：生成热力图，突出对预测类别有信息量、但对反事实类别没有信息量的图像区域；利用分类器的置信度（自我感知能力）组合三张归因图来计算，得到无需优化的反事实解释。作者还提出代理任务和量化指标用于评估；该方法优于现有最优方法且速度快得多，在机器教学（machine teaching）实验中使学习者平均准确率从随机水平提升到 95%。</p>
 <p class="tags">counterfactual explanations · explainable AI · machine teaching · computer vision</p>
 </article>
 <article>
 <h2><a href="https://nips.cc/virtual/2019/poster/13565">Teaching Multiple Concepts to a Forgetful Learner</a></h2>
-<p class="meta">Anette Hunziker, Yuxin Chen, Oisin Mac Aodha, Manuel Gomez Rodriguez, Andreas Krause, Pietro Perona, Yisong Yue, Adish Singla · NeurIPS 2019 · Main · long</p>
+<p class="meta">Anette Hunziker, Yuxin Chen, Oisin Mac Aodha, Manuel Gomez Rodriguez, Andreas Krause, Pietro Perona, Yisong Yue, Adish Singla · NeurIPS 2019 · Main conference long paper</p>
 <p>Frames teaching multiple concepts to a forgetful learner as discrete optimization and introduces a generic, interactive algorithmic framework with strong performance guarantees that adapts schedules to the learner&#39;s forgetting, including a guaranteed high-performance regime for a well-known memory model. Simulations and user studies in an online vocabulary app and an animal-species recognition app show it outperforms popular heuristic scheduling approaches.</p>
 <p lang="zh">把“在有限时间内教会易遗忘学习者多个概念”视为离散优化问题，提出一个通用且交互式的算法框架，具有较强的性能保证，可根据学习者的遗忘机制调整教学安排，并对一种经典记忆模型给出了保证高性能的参数区间。在线词汇学习应用和动物物种图像识别应用中的模拟与真实用户研究表明，该算法优于常用的启发式排程方法。</p>
 <p class="tags">machine teaching · spaced repetition · memory models · discrete optimization</p>
 </article>
 <article>
 <h2><a href="https://icml.cc/virtual/2019/poster/4068">Counterfactual Visual Explanations</a></h2>
-<p class="meta">Yash Goyal, Ziyan Wu, Jan Ernst, Dhruv Batra, Devi Parikh, Stefan Lee · ICML 2019 · Main · long</p>
+<p class="meta">Yash Goyal, Ziyan Wu, Jan Ernst, Dhruv Batra, Devi Parikh, Stefan Lee · ICML 2019 · Main conference long paper</p>
 <p>Develops counterfactual visual explanations: given a query image classified as one class, finds a distractor image of another class and identifies regions whose swap would push the classifier toward the target class. Applied to several image classification datasets, and in machine teaching experiments on fine-grained bird classification, users trained with counterfactual explanations in addition to examples distinguished species better.</p>
 <p lang="zh">提出反事实视觉解释方法：对被分类为某一类别的查询图像，选取一张被预测为目标类别的干扰图像，找出两图中的对应区域，使替换后分类器倾向于输出目标类别。方法在多个图像分类数据集上进行了展示；在细粒度鸟类分类的机器教学实验中，除训练样例外还获得反事实解释的用户能更好地区分鸟种。</p>
 <p class="tags">counterfactual explanations · explainable AI · machine teaching · fine-grained classification</p>
 </article>
 <article>
 <h2><a href="https://icml.cc/virtual/2019/poster/3964">Teaching a black-box learner</a></h2>
-<p class="meta">Sanjoy Dasgupta, Daniel Hsu, Stefanos Poulis, Xiaojin Zhu · ICML 2019 · Main · long</p>
+<p class="meta">Sanjoy Dasgupta, Daniel Hsu, Stefanos Poulis, Xiaojin Zhu · ICML 2019 · Main conference long paper</p>
 <p>Studies machine teaching for a black-box learner whose representation and hypothesis class are unknown to the teacher. Shows that a non-interactive teacher can do no better than random examples, but an interactive teacher can efficiently find a teaching set that provably approximates the optimal one, which can also shrink training sets for any family of classifiers.</p>
 <p lang="zh">研究教师不知道学习者表示方式和假设空间时的“黑箱学习者”机器教学问题。证明不与学习者交互的教师只能做到与随机给例子相当；而通过交互，教师可以高效找到可证明接近最优的教学样例集，该方法还可用于为任意分类器族压缩训练集。</p>
 <p class="tags">machine teaching · black-box learner · teaching set · learning theory</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1609/aaai.v33i01.33015684">Iterative Classroom Teaching</a></h2>
-<p class="meta">Teresa Yeo, Parameswaran Kamalaruban, Adish Singla, Arpit Merchant, Thibault Asselborn, Louis Faucon, Pierre Dillenbourg, Volkan Cevher · AAAI 2019 · Main · long</p>
+<p class="meta">Teresa Yeo, Parameswaran Kamalaruban, Adish Singla, Arpit Merchant, Thibault Asselborn, Louis Faucon, Pierre Dillenbourg, Volkan Cevher · AAAI 2019 · Main conference long paper</p>
 <p>Studies machine teaching in a classroom setting where one teacher must give the same examples to students with different initial states and learning rates. Proves that a teacher with full knowledge of learning dynamics can teach the whole class with O(min{d,N}log 1/ε) examples, shows robustness when that knowledge comes from a noisy oracle, and finds that splitting the class into homogeneous groups balances learner workload and teaching cost.</p>
 <p lang="zh">研究类课堂情境下的机器教学（machine teaching）问题：教师必须向初始状态和学习速率各不相同的一组学生提供相同的样例。作者证明，完全了解学生学习动态的教师可用 O(min{d,N}log 1/ε) 个样例教会全班目标概念，并表明在只能通过含噪声的 oracle 获取学生信息时策略依然稳健；实验还表明，把班级合理划分为同质小组可以在学习者负担与教学成本之间取得平衡。</p>
 <p class="tags">machine teaching · classroom teaching · learning theory · sample complexity</p>
 </article>
 <article>
 <h2><a href="https://nips.cc/virtual/2018/poster/11163">Understanding the Role of Adaptivity in Machine Teaching: The Case of Version Space Learners</a></h2>
-<p class="meta">Yuxin Chen, Adish Singla, Oisin Mac Aodha, Pietro Perona, Yisong Yue · NeurIPS 2018 · Main · long</p>
+<p class="meta">Yuxin Chen, Adish Singla, Oisin Mac Aodha, Pietro Perona, Yisong Yue · NeurIPS 2018 · Main conference long paper</p>
 <p>Studies adaptive machine teaching of version space learners in an interactive setting and shows that adaptivity does not speed up teaching under existing worst-case and preference-based learner models. Proposes a human-inspired model in which the learner picks hypotheses by a local preference defined by the current hypothesis, where adaptivity plays a key role and hypothesis transitions are smooth and interpretable, with efficient teaching algorithms validated by simulation and user studies.</p>
 <p lang="zh">研究交互式设定下对版本空间学习者的自适应机器教学，指出在现有的 worst-case 和基于偏好的学习者模型下，自适应并不能加快教学。受人类教学启发，提出学习者依据当前假设定义的局部偏好选择假设的新模型，在该模型中自适应起关键作用、假设转移平滑且可解释，并给出高效教学算法，通过模拟和用户研究验证。</p>
 <p class="tags">machine teaching · adaptivity · version space · learner modeling</p>
 </article>
 <article>
 <h2><a href="https://icml.cc/virtual/2018/poster/2398">Towards Black-box Iterative Machine Teaching</a></h2>
-<p class="meta">Weiyang Liu, Bo Dai, Xingguo Li, Zhen Liu, James Rehg, Le Song · ICML 2018 · Main · long</p>
+<p class="meta">Weiyang Liu, Bo Dai, Xingguo Li, Zhen Liu, James Rehg, Le Song · ICML 2018 · Main conference long paper</p>
 <p>Studies cross-space machine teaching, where teacher and learner use different feature representations and the teacher cannot fully observe the learner&#39;s model. Proposes an active teacher that queries the learner (like giving exams) to estimate its status and provably guides it to converge faster than passive learning, with sample complexities for teaching and querying; experiments compare it with an omniscient teacher and verify its effectiveness.</p>
 <p lang="zh">研究跨空间机器教学：教师与学习者使用不同的特征表示，且教师无法完全观察学习者的模型。作者提出主动教师模型，通过向学习者提问（类似让其参加考试）来估计其状态，并可证明地引导学习者比被动学习更快收敛，同时给出了教学和提问的样本复杂度；实验将其与全知教师比较，验证了有效性。</p>
 <p class="tags">machine teaching · active learning · convergence rate · learning theory</p>
 </article>
 <article>
 <h2><a href="https://openaccess.thecvf.com/content_cvpr_2018/html/Aodha_Teaching_Categories_to_CVPR_2018_paper.html">Teaching Categories to Human Learners With Visual Explanations</a></h2>
-<p class="meta">Oisin Mac Aodha, Shihan Su, Yuxin Chen, Pietro Perona, Yisong Yue · CVPR 2018 · Main · long</p>
+<p class="meta">Oisin Mac Aodha, Shihan Su, Yuxin Chen, Pietro Perona, Yisong Yue · CVPR 2018 · Main conference long paper</p>
 <p>Proposes a machine teaching framework that gives human learners interpretable explanations as feedback, automatically highlighting the image regions responsible for a class label, and models how learners use this information. In experiments with human learners on challenging categorization tasks, participants taught this way achieved better test performance on average than with existing methods.</p>
 <p lang="zh">提出一种机器教学（machine teaching）框架，向人类学习者提供可解释的反馈：自动高亮图像中决定类别标签的区域，并建模学习者如何利用这些信息。在困难的图像分类任务上，用该方法教学的人类参与者平均测试成绩优于现有方法。</p>
 <p class="tags">machine teaching · visual explanations · human learners · category learning</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v75/meister18a.html">A Data Prism: Semi-verified learning in the small-alpha regime</a></h2>
-<p class="meta">Michela Meister, Gregory Valiant · COLT 2018 · Main · long</p>
+<p class="meta">Michela Meister, Gregory Valiant · COLT 2018 · Main conference long paper</p>
 <p>Studies semi-verified learning from unreliable or crowdsourced evaluations of n binary variables, where each evaluator rates r variables and the learner knows the true values of a constant number. Shows that if an α-fraction of evaluators are good, the true values of a (1−ε) fraction of variables can be recovered whenever α &gt; 1/(2−2p)^r, with a linear-time algorithm but more than n^r evaluators, acting as a &quot;data prism&quot; that extracts a specific cohort&#39;s behavior from mixed data.</p>
 <p lang="zh">研究“半验证学习”：数据来自不可靠或众包的评估者，共有 n 个二元变量，每个评估者给出其中 r 个变量的估计，学习者只知道常数个变量的真实值。文章证明，只要“好”评估者占比 α 满足 α &gt; 1/(2−2p)^r，就能恢复 (1−ε) 比例变量的真实值；算法为线性时间，但需要超过 n^r 个评估者，可视为从混合数据中提取特定群体行为的“数据棱镜”。</p>
 <p class="tags">semi-verified learning · crowdsourcing · unreliable data · learning theory</p>
 </article>
 <article>
 <h2><a href="https://icml.cc/virtual/2017/poster/858">Iterative Machine Teaching</a></h2>
-<p class="meta">Weiyang Liu, Bo Dai, Ahmad Humayun, Charlene Tay, Chen Yu, Linda B. Smith, James M. Rehg, Le Song · ICML 2017 · Main · long</p>
+<p class="meta">Weiyang Liu, Bo Dai, Ahmad Humayun, Charlene Tay, Chen Yu, Linda B. Smith, James M. Rehg, Le Song · ICML 2017 · Main conference long paper</p>
 <p>Introduces iterative machine teaching, where a teacher feeds examples sequentially to an iterative learner based on its current performance, and shows its teaching complexity differs greatly from the batch setting. Teaching algorithms designed for different levels of teacher knowledge provably reduce the number of examples and speed convergence, validated on various data distributions and real image datasets.</p>
 <p lang="zh">提出迭代式机器教学：教师根据学习者（迭代算法）的当前表现依次投喂样本，并证明其教学复杂度与传统批量设定差异很大。针对教师掌握学习者信息的不同程度设计的教学算法，可在理论上减少所需样本并加快收敛，并在多种数据分布和真实图像数据集上得到验证。</p>
 <p class="tags">machine teaching · iterative learning · teaching complexity · learning theory</p>
 </article>
 <article>
 <h2><a href="https://www.ijcai.org/proceedings/2017/0502.pdf">No Learner Left Behind: On the Complexity of Teaching Multiple Learners Simultaneously</a></h2>
-<p class="meta">Xiaojin Zhu, Ji Liu, Manuel Lopes · IJCAI 2017 · Main · long</p>
+<p class="meta">Xiaojin Zhu, Ji Liu, Manuel Lopes · IJCAI 2017 · Main conference long paper</p>
 <p>Theoretically studies algorithmic teaching when one training set must teach multiple learners, as in a classroom, defining a minimax criterion that guarantees the worst learner&#39;s performance and proving that teaching dimension generally grows with class diversity. Gives minimax teaching sets for conjugate Bayesian and linear regression learners and shows that partitioning the class into sections helps, while one learner per section is not necessarily optimal.</p>
 <p lang="zh">从理论上研究用同一训练集同时教授多个学习者的算法教学问题（对应课堂上面向不同学生讲同一节课），定义保证最差学习者表现的 minimax 教学准则，并证明教学维度通常随班级多样性增加。作者给出了共轭贝叶斯学习者和线性回归学习者的 minimax 教学集，并说明将班级分组授课可以改善教学，但“一人一组”的个性化教学不一定最优。</p>
 <p class="tags">algorithmic teaching · teaching dimension · multiple learners · learning theory</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v65/hu17a.html">Quadratic Upper Bound for Recursive Teaching Dimension of Finite VC Classes</a></h2>
-<p class="meta">Lunjia Hu, Ruihan Wu, Tianhong Li, Liwei Wang · COLT 2017 · Main · long</p>
+<p class="meta">Lunjia Hu, Ruihan Wu, Tianhong Li, Liwei Wang · COLT 2017 · Main conference long paper</p>
 <p>Studies the relation between the recursive teaching dimension (RTD) and the VC dimension of finite concept classes, motivated by the open problem of whether RTD = O(d). Improves the previous best exponential upper bound O(d·2^d) to a quadratic bound RTD = O(d^2) and discusses the remaining challenges.</p>
 <p lang="zh">研究有限概念类的递归教学维度（RTD）与 VC 维之间的关系，针对“RTD 是否为 O(d)”这一公开问题，把此前最好的指数上界 O(d·2^d) 改进为二次上界 RTD = O(d^2)，并讨论了彻底解决该问题的难点。</p>
 <p class="tags">machine teaching · recursive teaching dimension · VC dimension · learning theory</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v65/awasthi17a.html">Efficient PAC Learning from the Crowd</a></h2>
-<p class="meta">Pranjal Awasthi, Avrim Blum, Nika Haghtalab, Yishay Mansour · COLT 2017 · Main · long</p>
+<p class="meta">Pranjal Awasthi, Avrim Blum, Nika Haghtalab, Yishay Mansour · COLT 2017 · Main conference long paper</p>
 <p>Shows that interleaving labeling and learning makes PAC learning from noisy crowdsourced labels computationally efficient with low labeling overhead. In the realizable setting, when a noticeable fraction of labelers are perfect and the rest arbitrary, any class efficiently learnable in the realizable PAC model can be learned by querying the crowd, with each labeler labeling a constant number of examples and a constant average number of labels per example; when a majority of labelers are good, all good labelers can be identified.</p>
 <p lang="zh">证明通过交替进行标注与学习，可以在较低标注成本下高效地从含噪众包标签中进行 PAC 学习。在可实现设定下，只要有相当比例的标注者是完美的（其余可任意表现），任何在传统可实现 PAC 模型中可高效学习的函数类都能通过向众包提问高效学到，且每位标注者只需标注常数个样本、每个样本平均只需常数个标签；当多数标注者是“好”的时，可以找出所有好的标注者。</p>
 <p class="tags">PAC learning · crowdsourcing · label noise · learning theory</p>
 </article>
 <article>
 <h2><a href="https://nips.cc/virtual/2016/poster/7429">Showing versus doing: Teaching by demonstration</a></h2>
-<p class="meta">Mark K Ho, Michael Littman, James MacGlashan, Fiery Cushman, Joseph L Austerweil · NeurIPS 2016 · Main · long</p>
+<p class="meta">Mark K Ho, Michael Littman, James MacGlashan, Fiery Cushman, Joseph L Austerweil · NeurIPS 2016 · Main conference long paper</p>
 <p>Develops a Bayesian model of teaching by demonstration that distinguishes intentionally teaching a task (showing) from simply performing it (doing). Two experiments show that people change their demonstrations when teaching in line with the model&#39;s predictions, and even standard inverse reinforcement learning algorithms learn better from showing than from doing.</p>
 <p lang="zh">建立一个“示范教学”的贝叶斯模型，区分有意教学（showing）与单纯执行任务（doing）。两项实验表明，人们在教学时会按模型预测的方式调整示范行为；而且即使是标准的逆强化学习（IRL）算法，从“展示”中学习也比从“执行”中学习效果更好。</p>
 <p class="tags">teaching by demonstration · inverse reinforcement learning · Bayesian model · pedagogy</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v48/liua16.html">The Teaching Dimension of Linear Learners</a></h2>
-<p class="meta">Ji Liu, Xiaojin Zhu, Hrag Ohannessian · ICML 2016 · Main · long</p>
+<p class="meta">Ji Liu, Xiaojin Zhu, Hrag Ohannessian · ICML 2016 · Main conference long paper</p>
 <p>Gives the first known teaching dimension (the minimum training set size needed to teach a target model) for optimization-based learners: ridge regression, support vector machines and logistic regression. Also constructs optimal training sets matching these dimensions, with an approach that generalizes to other linear learners.</p>
 <p lang="zh">首次给出基于优化的学习器的教学维度（教会学习器目标模型所需的最小训练集规模），包括岭回归、支持向量机和逻辑回归，并构造了与之匹配的最优训练集；方法可推广到其他线性学习器。</p>
 <p class="tags">machine teaching · teaching dimension · linear learners · learning theory</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v49/gao16.html">Preference-based Teaching</a></h2>
-<p class="meta">Ziyuan Gao, Christoph Ries, Hans Simon, Sandra Zilles · COLT 2016 · Main · long</p>
+<p class="meta">Ziyuan Gao, Christoph Ries, Hans Simon, Sandra Zilles · COLT 2016 · Main conference long paper</p>
 <p>Introduces preference-based teaching, a teaching model, together with the preference-based teaching dimension, a measure of the worst-case number of examples needed to teach a concept from a class. The measure matches the recursive teaching dimension on finite classes but is radically different on infinite ones, staying fairly small for many classes including Euclidean half-spaces; a combinatorial framework for bounding it is also given.</p>
 <p lang="zh">提出“基于偏好的教学”模型及相应的复杂度度量——基于偏好的教学维度，用于估计在最坏情况下教会某类中一个概念需要多少示例。该度量在有限概念类上与递归教学维度一致，但在无限概念类上差异巨大，对包括欧氏半空间在内的许多类都保持较小；作者还给出了一个用于界定该度量的组合框架。</p>
 <p class="tags">machine teaching · teaching dimension · learning theory</p>
 </article>
 <article>
 <h2><a href="https://openaccess.thecvf.com/content_cvpr_2015/html/Johns_Becoming_the_Expert_2015_CVPR_paper.html">Becoming the Expert - Interactive Multi-Class Machine Teaching</a></h2>
-<p class="meta">Edward Johns, Oisin Mac Aodha, Gabriel J. Brostow · CVPR 2015 · Main · long</p>
+<p class="meta">Edward Johns, Oisin Mac Aodha, Gabriel J. Brostow · CVPR 2015 · Main conference long paper</p>
 <p>Proposes an Interactive Machine Teaching algorithm that lets a computer teach humans challenging visual categories by choosing online which labeled images to show as the student learns. A strategy that probabilistically models the student&#39;s ability and progress from their correct and incorrect answers produces better &#39;experts&#39;, shown with real human participants on several challenging real-world datasets.</p>
 <p lang="zh">提出一种交互式机器教学（Interactive Machine Teaching）算法，让计算机在学生学习过程中在线选择要展示的已标注图像，从而教会人类较难的视觉类别。根据学生答对答错的情况对其能力和进步进行概率建模的教学策略能培养出更好的“专家”，这一点在多个具有挑战性的真实数据集和真实被试上得到验证。</p>
 <p class="tags">machine teaching · visual category learning · student modeling · adaptive teaching</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v32/singla14.html">Near-Optimally Teaching the Crowd to Classify</a></h2>
-<p class="meta">Adish Singla, Ilija Bogunovic, Gabor Bartok, Amin Karbasi, Andreas Krause · ICML 2014 · Main · long</p>
+<p class="meta">Adish Singla, Ilija Bogunovic, Gabor Bartok, Amin Karbasi, Andreas Krause · ICML 2014 · Main conference long paper</p>
 <p>Studies how to choose training examples that teach classification rules to human learners such as crowdsourcing workers, modeling learners as randomly switching among hypotheses based on feedback. The STRICT algorithm greedily maximizes a submodular surrogate objective and is proven competitive with the optimal teaching policy, with an exponential reduction in error probability for linear separators. Experiments with simulated workers and three real image annotation tasks on Amazon Mechanical Turk show its effectiveness.</p>
 <p lang="zh">研究如何挑选训练样例，向众包标注员等人类学习者教授分类规则，并把学习者建模为根据反馈在不同假设间随机切换。提出的 STRICT 算法贪心地最大化一个次模代理目标，被证明与最优教学策略具有竞争性；对线性分类器的特例可使错误概率指数级下降。在模拟标注员和 Amazon Mechanical Turk 上三个真实图像标注任务中的实验验证了其有效性。</p>
 <p class="tags">machine teaching · crowdsourcing · submodular optimization · example selection</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v35/jain14.html">Learning Mixtures of Discrete Product Distributions using Spectral Decompositions</a></h2>
-<p class="meta">Prateek Jain, Sewoong Oh · COLT 2014 · Main · long</p>
+<p class="meta">Prateek Jain, Sewoong Oh · COLT 2014 · Main conference long paper</p>
 <p>Introduces a polynomial time and sample complexity method for learning a mixture of r discrete product distributions over {1, ..., ℓ}^n for general ℓ and r, motivated by crowd-sourcing, recommendation and learning Boolean functions. It uses tensor decompositions for moment matching, reducing tensor estimation to low-rank matrix completion from off-diagonal blocks (via alternating minimization) and least-squares tensor completion, and is statistically consistent with finite-sample guarantees.</p>
 <p lang="zh">提出一种多项式时间与样本复杂度的方法，用于学习定义在 {1, ..., ℓ}^n 上的 r 个离散乘积分布的混合（ℓ、r 为一般值），应用动机包括众包、推荐系统和布尔函数学习。方法利用张量分解做高阶矩匹配，把张量估计化归为仅用非对角块的低秩矩阵补全（交替最小化求解）和最小二乘张量补全，具有统计一致性和有限样本保证。</p>
 <p class="tags">mixture models · tensor decomposition · spectral methods · matrix completion</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v28/pareek13.html">Human Boosting</a></h2>
-<p class="meta">Harsh Pareek, Pradeep Ravikumar · ICML 2013 · Main · long</p>
+<p class="meta">Harsh Pareek, Pradeep Ravikumar · ICML 2013 · Main conference long paper</p>
 <p>Proposes a boosting algorithm, with theoretical justification, for human learners on classification tasks that individuals find difficult. Experiments on Amazon Mechanical Turk with two synthetic datasets and one real-world opinion spam dataset show that boosting improves accuracy and can overcome some fundamental limitations of human learners.</p>
 <p lang="zh">针对个人难以完成的分类任务，提出一种面向人类学习者的 boosting 算法，并给出理论依据。在 Amazon Mechanical Turk 上用两个合成数据集和一个真实的虚假评论数据集进行实验，结果表明 boosting 能提高准确率，并能克服人类学习者的一些根本局限。</p>
 <p class="tags">boosting · human learning · crowdsourcing · classification</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v30/Abraham13.html">Adaptive Crowdsourcing Algorithms for the Bandit Survey Problem</a></h2>
-<p class="meta">Ittai Abraham, Omar Alonso, Vasilis Kandylas, Aleksandrs Slivkins · COLT 2013 · Main · long</p>
+<p class="meta">Ittai Abraham, Omar Alonso, Vasilis Kandylas, Aleksandrs Slivkins · COLT 2013 · Main conference long paper</p>
 <p>Proposes the bandit survey problem, a model for adaptive quality control in crowdsourced multiple-choice tasks that is related to but technically different from the multi-armed bandit problem. Presents several algorithms supported by analysis and simulations, drawing on experience with relevance evaluation for a large commercial search engine.</p>
 <p lang="zh">提出“bandit survey 问题”，用于众包多选任务中自适应质量控制的模型，它与多臂老虎机问题相关但在技术上不同。论文给出若干算法，并以理论分析和模拟实验加以支持，相关经验来自为大型商业搜索引擎开展的相关性评估。</p>
 <p class="tags">crowdsourcing · quality control · bandit algorithms · multiple-choice tasks</p>
 </article>
 <article>
 <h2><a href="https://www.learningtheory.org/colt2010/conference-website/papers/011koetzing.pdf">Strongly Non-U-Shaped Learning Results by General Techniques</a></h2>
-<p class="meta">John Case, Timo Kötzing · COLT 2010 · Main · long</p>
+<p class="meta">John Case, Timo Kötzing · COLT 2010 · Main conference long paper</p>
 <p>Focuses on syntactic U-shapes (the form of conjectures changing back and forth), proposing two general proof techniques and using them to obtain a series of results.</p>
 <p lang="zh">关注句法层面的 U 形（猜想的写法变来变去），提出两种一般性的证明技巧并用来得到一系列结果。</p>
 </article>
 <article>
 <h2><a href="https://www.learningtheory.org/colt2009/papers/029.pdf">Complexity of Teaching by a Restricted Number of Examples</a></h2>
-<p class="meta">Hayato Kobayashi, Ayumi Shinohara · COLT 2009 · Main · long</p>
+<p class="meta">Hayato Kobayashi, Ayumi Shinohara · COLT 2009 · Main conference long paper</p>
 <p>How to teach best when the teacher can give fewer examples than the teaching dimension (like limited class time allowing only a few worked examples), measured by the maximum error between the concept the learner acquires and the target concept; characterizes which concept classes can be taught optimally step by step.</p>
 <p lang="zh">老师能给的例子数少于教学维度时（好比课时有限、只能讲几道例题），怎样教得最好；用学生学到的概念和目标概念之间的最大误差来衡量，并刻画哪些概念类可以“一步步最优地”教。</p>
 </article>
 <article>
 <h2><a href="https://www.learningtheory.org/colt2009/papers/037.pdf">Vox Populi: Collecting High-Quality Labels from a Crowd</a></h2>
-<p class="meta">Ofer Dekel, Ohad Shamir · COLT 2009 · Main · long</p>
+<p class="meta">Ofer Dekel, Ohad Shamir · COLT 2009 · Main conference long paper</p>
 <p>The number of annotators (called &quot;teachers&quot; in the paper) grows with the number of samples and each labels only a few items, so individual quality cannot be reliably assessed. Proposes a simple, efficient algorithm to filter out low-quality annotators without requiring each item to be labeled by multiple people, with theoretical analysis and experiments.</p>
 <p lang="zh">标注者（文中叫“老师”）人数随样本数一起增长，每人只标几条，没法可靠地评估单个人的质量。提出一个简单高效的算法剔除低质量标注者，不需要每条数据被多人重复标注，并有理论分析和实验。</p>
 </article>
 <article>
 <h2><a href="https://www.learningtheory.org/colt2008/papers/125-Zilles.pdf">Teaching Dimensions based on Cooperative Learning</a></h2>
-<p class="meta">Sandra Zilles, Steffen Lange, Robert Holte, Martin Zinkevich · COLT 2008 · Main · long</p>
+<p class="meta">Sandra Zilles, Steffen Lange, Robert Holte, Martin Zinkevich · COLT 2008 · Main conference long paper</p>
 <p>Proposes subset teaching sets: teacher and learner both know the other is cooperating, so the learner can exploit the fact that the teacher always picks the most informative examples, using fewer examples without relying on secret coding. This idea developed into the recursive teaching dimension (RTD) in 2011.</p>
 <p lang="zh">提出“子集教学集”：老师和学生都知道对方在合作，学生可以利用“老师一定挑最有信息量的例子”这一点，从而少用例子，又不靠传暗号。这条思路 2011 年发展成递归教学维度（RTD）。</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1007/978-3-540-72927-3_14">U-Shaped, Iterative, and Iterative-with-Counter Learning</a></h2>
-<p class="meta">John Case, Samuel E. Moelius · COLT 2007 · Main · long</p>
+<p class="meta">John Case, Samuel E. Moelius · COLT 2007 · Main conference long paper</p>
 <p>Proves that U-shaped learning is not necessary in iterative learning (where each guess depends only on the previous conjecture and the latest input).</p>
 <p lang="zh">证明在“迭代学习”（每次只依据上一个猜想和最新输入）里，U 形不是必需的。</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1007/978-3-540-72927-3_7">Teaching Dimension and the Complexity of Active Learning</a></h2>
-<p class="meta">Steve Hanneke · COLT 2007 · Main · long</p>
+<p class="meta">Steve Hanneke · COLT 2007 · Main conference long paper</p>
 <p>Studies how many labels pool-based active learning needs in the noisy PAC model, drawing on membership query results from exact learning and using a generalization of the extended teaching dimension to derive upper and lower bounds, including the first general nontrivial upper bound under persistent classification noise.</p>
 <p lang="zh">在带噪声的 PAC 模型里研究池式主动学习需要多少标注，借鉴精确学习里的成员查询结果，用扩展教学维度的推广给出上下界，其中包括第一个在持续分类噪声下的一般性非平凡上界。</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1007/11776420_20">Memory-Limited U-Shaped Learning</a></h2>
-<p class="meta">Lorenzo Carlucci, John Case, Sanjay Jain, Frank Stephan · COLT 2006 · Main · long</p>
+<p class="meta">Lorenzo Carlucci, John Case, Sanjay Jain, Frank Stephan · COLT 2006 · Main conference long paper</p>
 <p>U-shaped learning means learning something, then unlearning it, and finally relearning it, as psychology has observed in children learning English past-tense verbs. Studies whether memory-limited learners need U-shaped learning to learn more.</p>
 <p lang="zh">U 形学习指先学会、再学坏、最后又学会，心理学在儿童学英语动词过去式时观察到过。这篇研究记忆受限的学习者是否需要 U 形才能学得更多。</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1007/11776420_19">Teaching Randomized Learners</a></h2>
-<p class="meta">Frank J. Balbach, Thomas Zeugmann · COLT 2006 · Main · long</p>
+<p class="meta">Frank J. Balbach, Thomas Zeugmann · COLT 2006 · Main conference long paper</p>
 <p>Proposes a new model for teaching &quot;randomized learners&quot;. Built on the classical teaching dimension, it allows studying how the learner&#39;s memory size, whether feedback is available and the order of examples affect teaching, and also covers teaching with positive examples only or with inconsistent examples.</p>
 <p lang="zh">提出教“随机学生”的新模型。它以经典的教学维度为基础，但可以研究学生的记忆大小、能否给反馈、例子顺序对教学的影响，也能讨论只用正例教、或用不一致的例子教。</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1007/11776420_18">DNF Are Teachable in the Average Case</a></h2>
-<p class="meta">Homin K. Lee, Rocco A. Servedio, Andrew Wan · COLT 2006 · Main · long</p>
+<p class="meta">Homin K. Lee, Rocco A. Servedio, Andrew Wan · COLT 2006 · Main conference long paper</p>
 <p>Replaces the worst case with the &quot;average teaching dimension&quot; (the average number of examples needed per concept), extending Balbach&#39;s 2005 result on 2-term DNF to larger DNF classes: on average, a small number of carefully chosen examples suffices.</p>
 <p lang="zh">用“平均教学维度”（平均每个概念要几个例子）代替最坏情况，把 Balbach 2005 年对 2 项 DNF 的结论推广到更大的 DNF 类：平均来说，少量精心挑选的例子就够了。</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1007/11503415_26">Variations on U-Shaped Learning</a></h2>
-<p class="meta">Lorenzo Carlucci, Sanjay Jain, Efim B. Kinber, Frank Stephan · COLT 2005 · Main · long</p>
+<p class="meta">Lorenzo Carlucci, Sanjay Jain, Efim B. Kinber, Frank Stephan · COLT 2005 · Main conference long paper</p>
 <p>Asks, within Gold-style learning in the limit, whether learners returning to earlier wrong conjectures is necessary for full learning power; this complements &quot;U-shaped learning&quot; (returning to earlier correct conjectures).</p>
 <p lang="zh">在 Gold 式“极限学习”框架下问：学习者回到错误的旧猜想，是不是获得完整学习能力所必需的。这是对“U 形学习”（回到旧的正确猜想）的补充。</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1007/11503415_45">Teaching Classes with High Teaching Dimension Using Few Examples</a></h2>
-<p class="meta">Frank J. Balbach · COLT 2005 · Main · long</p>
+<p class="meta">Frank J. Balbach · COLT 2005 · Main conference long paper</p>
 <p>The teaching dimension of two concept classes, 2-term DNF and 1-decision lists, grows exponentially with the number of variables, yet on average each concept needs only a linear number of examples. If the learner always picks the &quot;simplest consistent hypothesis,&quot; both classes can be taught with a linear number of examples using efficient teaching algorithms.</p>
 <p lang="zh">2 项 DNF 和 1-决策表这两类概念的教学维度随变量数指数增长，但平均下来每个概念只要线性个例子。如果学生总是选“最简单的一致假设”，两类都能用线性个例子、用高效的教学算法教会。</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1145/267460.267515">Teachers, Learners and Black Boxes</a></h2>
-<p class="meta">Dana Angluin, Martins Krikis · COLT 1997 · Main · long</p>
+<p class="meta">Dana Angluin, Martins Krikis · COLT 1997 · Main conference long paper</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1145/225298.225325">DNF - If You Can&#39;t Learn&#39;em, Teach&#39;em: An Interactive Model of Teaching</a></h2>
-<p class="meta">H. David Mathias · COLT 1995 · Main · long</p>
+<p class="meta">H. David Mathias · COLT 1995 · Main conference long paper</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1145/225298.225311">Generalized Teaching Dimensions and the Query Complexity of Learning</a></h2>
-<p class="meta">Tibor Hegedüs · COLT 1995 · Main · long</p>
+<p class="meta">Tibor Hegedüs · COLT 1995 · Main conference long paper</p>
 <p>Gives lower and upper bounds on the query complexity of learning a concept class over a finite domain, with membership queries alone and with membership plus equivalence queries, in terms of the class size and combinatorial parameters such as the extended teaching dimension. For reasonably parametrized classes, polynomial query complexity is achievable if and only if the corresponding specification dimensions are polynomial, with applications to geometric concepts, deterministic finite automata and parallel exact learning.</p>
 <p lang="zh">针对有限定义域上的概念类学习，在仅用成员查询以及成员查询加等价查询两种情形下，用概念类规模和扩展教学维度（extended teaching dimension）等组合参数给出查询复杂度的上下界。对“参数化合理”的概念类，当且仅当相应的指定维度为多项式时才能达到多项式查询复杂度；结果被应用于几何概念、确定性有限自动机和并行精确学习等问题。</p>
 <p class="tags">teaching dimension · query complexity · computational learning theory · exact learning</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1145/168304.168313">Teaching a Smart Learner</a></h2>
-<p class="meta">Sally A. Goldman, H. David Mathias · COLT 1993 · Main · long</p>
+<p class="meta">Sally A. Goldman, H. David Mathias · COLT 1993 · Main conference long paper</p>
 <p>Introduces a formal teaching model in which the teacher is tailored to a particular learner while the protocol prevents collusion. Proves that any class exactly identifiable by a polynomial-time algorithm with rich example-based queries is teachable by a computationally unbounded teacher and a polynomial-time learner, and gives polynomial-time teacher/learner pairs for decision lists and Horn sentences.</p>
 <p lang="zh">提出一种形式化教学模型：教师针对特定学习者定制，但教学协议设计上杜绝串通。证明凡是能被可使用丰富样例查询的多项式时间算法精确识别的概念类，都可由计算能力不受限的教师和多项式时间学习者完成教学；并为决策列表和 Horn 句子给出教师与学习者均为多项式时间的配对方案。</p>
 <p class="tags">teaching model · computational learning theory · teachability · decision lists</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1145/130385.130420">On Exact Specification by Examples</a></h2>
-<p class="meta">Martin Anthony, Graham R. Brightwell, David A. Cohen, John Shawe-Taylor · COLT 1992 · Main · long</p>
+<p class="meta">Martin Anthony, Graham R. Brightwell, David A. Cohen, John Shawe-Taylor · COLT 1992 · Main conference long paper</p>
 <p>Studies learning from a helpful teacher who chooses labelled examples, defining the specification number σ(t): the smallest set of examples on which only the target function t agrees with itself within the hypothesis space. Shows σ(t) is at least the testing dimension, and for linearly separable boolean functions gives upper-bound methods, characterizes the largest σ(t), proves a unique minimal specifying set, and gives tight bounds for functions with irrelevant attributes; also addresses the complexity of computing specification numbers.</p>
 <p lang="zh">研究“乐于助人的教师”精心挑选带标签样例进行教学的情形，定义了规定数 σ(t)：在假设空间中，只有目标函数 t 与之一致的最小样例集的大小。作者证明 σ(t) 不小于假设空间的测试维度；针对线性可分布尔函数，给出求上界的方法、刻画 σ(t) 最大的函数、证明最小规定样例集唯一，并对含无关属性的函数给出紧的上下界；最后讨论了计算规定数的复杂度。</p>
 <p class="tags">machine teaching · computational learning theory · teaching dimension · boolean functions</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1145/130385.130421">A Computational Model of Teaching</a></h2>
-<p class="meta">Jeffrey C. Jackson, Andrew Tomkins · COLT 1992 · Main · long</p>
+<p class="meta">Jeffrey C. Jackson, Andrew Tomkins · COLT 1992 · Main conference long paper</p>
 <p>Presents a computational analog of Goldman and Kearns&#39; teaching dimension that allows statements about bounded-complexity teachers and learners, and extends it with trusted information. Under this model it adapts algorithms for learning several expressive concept classes in Angluin&#39;s exact identification model and studies relationships among model variants and with distribution-free learning.</p>
 <p lang="zh">提出 Goldman 和 Kearns 提出的“教学维度”（teaching dimension）的计算版本，用于刻画复杂度受限的教师与学习者，并引入可信信息加以扩展。在该模型下，作者改造了 Angluin 精确识别模型中若干表达力较强的概念类的学习算法，并研究了各模型变体之间以及与分布无关学习的关系。</p>
 <p class="tags">computational learning theory · teaching dimension · machine teaching · exact identification</p>
 </article>
 <article>
 <h2><a href="https://mlanthology.org/colt/1991/goldman1991colt-complexity">On the Complexity of Teaching</a></h2>
-<p class="meta">Sally A. Goldman, Michael J. Kearns · COLT 1991 · Main · long</p>
+<p class="meta">Sally A. Goldman, Michael J. Kearns · COLT 1991 · Main conference long paper</p>
 <p>Studies the complexity of teaching in a variant of the online learning model in which a &quot;helpful teacher&quot; selects the examples. Defines the teaching dimension: the minimum number of examples a teacher must show for the student to uniquely identify any target concept in a concept class.</p>
 <p lang="zh">在在线学习模型的一个变体里，由一个“有帮助的老师”来挑例子，研究“教”的难度。定义教学维度：要让学生从概念类里唯一认出任何一个目标概念，老师最少需要展示的例子数。</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1145/267460.267490">Dense Shattering and Teaching Dimensions for Differentiable Families (Extended Abstract)</a></h2>
-<p class="meta">Adam Kowalczyk · COLT 1997 · Main · short</p>
+<p class="meta">Adam Kowalczyk · COLT 1997 · Main conference short paper</p>
 </article>
 <article>
 <h2><a href="https://www.ijcai.org/proceedings/2024/940">Content Matters: A Computational Investigation into the Effectiveness of Retrieval Practice and Worked Examples (Extended Abstract)</a></h2>
-<p class="meta">Napol Rachatasumrit, Paulo F. Carvalho, Sophie Li, Kenneth R. Koedinger · IJCAI 2024 · Other track</p>
+<p class="meta">Napol Rachatasumrit, Paulo F. Carvalho, Sophie Li, Kenneth R. Koedinger · IJCAI 2024 · Demo, datasets and other tracks</p>
 <p>Explains conflicting findings on retrieval practice versus worked examples by proposing that they engage different processes, memorization and induction, each suited to different knowledge types. Extending an AI model of human cognition with memory and induction, simulated learners with forgetting match human data better; they learn facts best through retrieval practice and skills best through studying examples.</p>
 <p lang="zh">针对“提取练习”与“样例学习”孰优孰劣的矛盾结论，提出二者分别对应记忆与归纳两种认知过程，各自适合不同类型的知识。作者将人类认知的 AI 模型扩展为同时包含记忆和归纳过程，发现带遗忘机制的模拟学习者更贴近真实被试：学习事实时提取练习效果最好，学习技能时样例学习更有效。</p>
 <p class="tags">retrieval practice · worked examples · computational models of learning · simulated learners</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1145/3334480.3375228">Completing a Crowdsourcing Task Instead of an Assignment; What do University Students Think?</a></h2>
-<p class="meta">Vassilis-Javed Khan, Konstantinos Papangelis, Panos Markopoulos · CHI 2020 · Other track</p>
+<p class="meta">Vassilis-Javed Khan, Konstantinos Papangelis, Panos Markopoulos · CHI 2020 · Demo, datasets and other tracks</p>
 <p>Investigates how university students feel about completing tasks from crowdsourcing platforms in place of typical assignments, as a way to scale up project-based learning, in a study with 24 industrial design students. Offers four suggestions for universities considering crowdsourcing tasks in their teaching.</p>
 <p lang="zh">以 24 名工业设计专业学生为对象，研究大学生如何看待用众包平台上的任务代替常规作业，以此扩大项目式学习。基于研究结果，为考虑把众包任务引入教学的大学提出四条建议。</p>
 <p class="tags">crowdsourcing · project-based learning · design education · student attitudes</p>
 </article>
 <article>
 <h2><a href="https://doi.org/10.1609/aaai.v29i1.9761">Machine Teaching: An Inverse Problem to Machine Learning and an Approach Toward Optimal Education</a></h2>
-<p class="meta">Xiaojin Zhu · AAAI 2015 · Other track</p>
+<p class="meta">Xiaojin Zhu · AAAI 2015 · Demo, datasets and other tracks</p>
 <p>Draws attention to machine teaching, the inverse of machine learning: finding an optimal training set given a learning algorithm and a target model. Beyond raising mathematical questions, machine teaching holds promise for enhancing education and personnel training; the paper is written as a Socratic dialogue to stimulate critical thinking.</p>
 <p lang="zh">介绍机器教学这一机器学习的逆问题：在给定学习算法和目标模型的情况下，寻找最优训练集。除了引出有趣的数学问题，机器教学还有望改进教育和人员培训；文章采用苏格拉底式对话的写法，以激发批判性思考。</p>
 <p class="tags">machine teaching · optimal education · inverse problem · position paper</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v40/Simon15b.html">Open Problem: Recursive Teaching Dimension Versus VC Dimension</a></h2>
-<p class="meta">Hans U. Simon, Sandra Zilles · COLT 2015 · Other track</p>
+<p class="meta">Hans U. Simon, Sandra Zilles · COLT 2015 · Demo, datasets and other tracks</p>
 <p>Poses the open problem of whether the Recursive Teaching Dimension (RTD), which measures how many labeled examples a teacher needs to convey any concept in a class, is upper-bounded by a function growing only linearly in the VC dimension (VCD). RTD equals VCD for finite maximum classes and no known class has an RTD-to-VCD ratio above 3/2, but the best known upper bound is exponential and depends on class size; the answer bears on the sample compression conjecture.</p>
 <p lang="zh">提出一个开放问题：递归教学维度（RTD，衡量教师传达概念类中任一概念所需的带标签样例数）是否能被 VC 维（VCD）的线性函数上界约束。对有限最大类，RTD 等于 VCD，且尚无已知概念类的 RTD/VCD 比值超过 3/2，但目前最好的上界是指数级且依赖类的大小；该问题的答案与样本压缩猜想相关。</p>
 <p class="tags">machine teaching · teaching dimension · VC dimension · learning theory</p>
 </article>
 <article>
 <h2><a href="https://iclr.cc/virtual/2026/10020750">Representing expertise accelerates learning from pedagogical interaction data</a></h2>
-<p class="meta">Dhara Yu, Karthikeya Kaushik, Bill D Thompson · ICLR 2026 · Workshop</p>
+<p class="meta">Dhara Yu, Karthikeya Kaushik, Bill D Thompson · ICLR 2026 · Workshop or small venue</p>
 <p>Uses synthetic datasets of expert-novice interactions in a spatial navigation task to study which features of interaction data help learning agents, training transformer models on different datasets. Models trained on pedagogical interactions are more robust than those trained only on expert demonstrations, and representing epistemically distinct agents yields expert-like behavior even when expert behavior is rarely observed.</p>
 <p lang="zh">利用空间导航任务中专家与新手互动的合成数据集，研究互动数据中哪些特征有助于学习型智能体，并在不同数据集上训练 transformer 模型。结果显示，用教学互动数据训练的模型比只用专家示范训练的模型更稳健；能够区分认知状态不同的个体时，即使很少观察到专家行为，模型也能表现出类专家行为。</p>
 <p class="tags">pedagogical interaction · transformer · expert-novice · cognitive science</p>
 </article>
 <article>
 <h2><a href="https://openaccess.thecvf.com/CVPR2026_workshops/CV4Edu">Scaffolding Human Learning by Shaping Visual Environment</a></h2>
-<p class="meta">Yuji Zhang, Duo Zhou, Bo Chen, Aditya Chalasani, Noah Schroeder, H Chad Lane, ChengXiang Zhai · CVPR 2026 · Workshop</p>
+<p class="meta">Yuji Zhang, Duo Zhou, Bo Chen, Aditya Chalasani, Noah Schroeder, H Chad Lane, ChengXiang Zhai · CVPR 2026 · Workshop or small venue</p>
 <p>Scaffolds human learning by adjusting the visual environment that learners see.</p>
 <p lang="zh">通过调整学习者看到的视觉环境来搭“脚手架”，支持人的学习。</p>
 </article>
 <article>
 <h2><a href="https://proceedings.mlr.press/v273/sucholutsky25a.html">Representational Alignment Supports Effective Teaching</a></h2>
-<p class="meta">Ilia Sucholutsky, Katherine M. Collins, Maya Malaviya, Nori Jacoby, Weiyang Liu, Theodore Sumers, Michalis Korakakis, Umang Bhatt, Mark K Ho, Joshua B. Tenenbaum, Bradley C. Love, Zachary Pardos, Adrian Weller, Thomas L. Griffiths · ICLR 2025 · Workshop</p>
+<p class="meta">Ilia Sucholutsky, Katherine M. Collins, Maya Malaviya, Nori Jacoby, Weiyang Liu, Theodore Sumers, Michalis Korakakis, Umang Bhatt, Mark K Ho, Joshua B. Tenenbaum, Bradley C. Love, Zachary Pardos, Adrian Weller, Thomas L. Griffiths · ICLR 2025 · Workshop or small venue</p>
 <p>Introduces GRADE, a controlled experimental setting for studying pedagogy and representational alignment, and uses machine-machine and machine-human teaching experiments to characterize how alignment, teacher expertise and student outcomes relate. Better representational alignment with a student improves task accuracy, moderated by class size and representational diversity; these insights inform GRADE-Match, a procedure for assigning students to teachers.</p>
 <p lang="zh">提出 GRADE，一个用于研究教学与表征对齐（representational alignment）的受控实验设置，并通过机器-机器和机器-人类教学实验刻画表征对齐、教师专业水平与学生学习结果之间的关系。与学生的表征对齐越好，学生任务准确率越高，但这一效应受班级规模和表征多样性调节；作者据此设计了分配学生与教师的初步方法 GRADE-Match。</p>
 <p class="tags">machine teaching · representational alignment · pedagogy · student-teacher matching</p>
