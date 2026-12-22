@@ -11,11 +11,11 @@ A searchable, bilingual (English / Chinese) list of about 3,000 education-relate
 - 3,017 papers from 31 venues, including ACL, EMNLP, NAACL, the BEA workshop, NeurIPS, ICML, ICLR, KDD, WWW, SIGIR, RecSys, CHI, HRI, AAAI, IJCAI, CVPR and COLT.
 - Every paper has a link that was checked by hand. Where no correct link could be confirmed, the paper is listed without one.
 - 2,913 papers have a 2–3 sentence summary and keyword tags, written from the paper's abstract (from OpenAlex or the paper's official proceedings page). Summaries are short paraphrases, not the authors' own words; always check the paper itself.
-- Each paper is labelled with its publication tier, and award papers are marked.
+- Each paper is labelled with its paper type, and award papers are marked.
 
-## Publication tiers
+## Paper types
 
-| Tier | Meaning |
+| Type | Meaning |
 |---|---|
 | Journal | Peer-reviewed journal |
 | Main · long | Main conference long paper |
@@ -54,7 +54,9 @@ Papers that fit none of these are under **Other**.
 ## Files
 
 - `index.html`: the website (one static page, no build step).
-- `papers.json`: the paper data the page loads.
+- `papers.json`: the raw data, one record per paper (title, authors, venue, year, paper type, link, topic, award, English and Chinese summaries and tags). Download it to use the list in your own work.
+- `emb/`: search vectors and related-paper lists, rebuilt by GitHub Actions from `papers.json` (`tools/embed.mjs`).
+- `vendor/`: the search model and the code that runs it in the browser, copied by GitHub Actions (`tools/vendor.mjs`) so the site needs no other servers.
 
 Found a wrong link, a missing paper or a summary that doesn't match the paper? Please open an issue.
 
@@ -71,11 +73,11 @@ AI 与计算机顶会里的教育研究论文汇总，约 3,000 篇，覆盖 199
 - 3,017 篇论文，来自 31 个会议和期刊，包括 ACL、EMNLP、NAACL、BEA workshop、NeurIPS、ICML、ICLR、KDD、WWW、SIGIR、RecSys、CHI、HRI、AAAI、IJCAI、CVPR 和 COLT。
 - 每篇论文的链接都逐条核对过；确认不了正确链接的论文不放链接。
 - 2,913 篇有 2 到 3 句简介和关键词标签，依据论文摘要（来自 OpenAlex 或论文所在会议的官方页面）写成。简介是简短转述，不是作者原文，引用前请看原文。
-- 每篇标出发表级别，获奖论文单独标注。
+- 每篇标出论文类型，获奖论文单独标注。
 
-### 发表级别
+### 论文类型
 
-| 级别 | 含义 |
+| 类型 | 含义 |
 |---|---|
 | 期刊 | 同行评审期刊 |
 | 主会长文 | 主会议正式长文 |
@@ -114,6 +116,8 @@ AI 与计算机顶会里的教育研究论文汇总，约 3,000 篇，覆盖 199
 ### 文件
 
 - `index.html`：网站页面（单个静态页面，不需要构建）。
-- `papers.json`：页面读取的论文数据。
+- `papers.json`：原始数据，每篇论文一条记录（标题、作者、会议、年份、论文类型、链接、主题、获奖、中英文简介和标签），可以下载后自己使用。
+- `emb/`：搜索向量和相关论文列表，由 GitHub Actions 根据 `papers.json` 生成（`tools/embed.mjs`）。
+- `vendor/`：语义搜索用的模型和在浏览器里运行模型的代码，由 GitHub Actions 复制进来（`tools/vendor.mjs`），网站不依赖其他服务器。
 
 发现链接错误、漏掉的论文或和原文不符的简介，欢迎提 issue。
