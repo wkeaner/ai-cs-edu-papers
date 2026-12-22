@@ -6,6 +6,48 @@ A searchable, bilingual (English / Chinese) list of about 3,000 education-relate
 
 **Website:** https://wkeaner.github.io/ai-cs-edu-papers/
 
+<!-- stats-en -->
+**Last updated:** December 22, 2026. Covers 3,017 papers from 31 venues, published 1991–2026.
+
+<details><summary>Papers and years by venue</summary>
+
+| Venue | Papers | Years |
+|---|---:|---|
+| AAAI | 438 | 2015–2026 |
+| AACL | 10 | 2025–2026 |
+| ACL | 73 | 2022–2026 |
+| ACM MM | 37 | 2016–2026 |
+| AIME-Con | 58 | 2025–2026 |
+| BEA | 390 | 2012–2026 |
+| CHI | 763 | 2015–2026 |
+| COLING | 45 | 2024–2025 |
+| COLT | 38 | 1991–2026 |
+| CVPR | 59 | 2014–2026 |
+| EACL | 10 | 2023–2026 |
+| EMNLP | 70 | 2023–2026 |
+| Findings of AACL | 6 | 2026 |
+| Findings of ACL | 47 | 2023–2026 |
+| Findings of EACL | 7 | 2023–2026 |
+| Findings of EMNLP | 66 | 2023–2026 |
+| Findings of NAACL | 6 | 2024–2025 |
+| HRI | 267 | 2006–2026 |
+| ICAPS | 12 | 2005–2022 |
+| ICDM | 80 | 2015–2026 |
+| ICLR | 55 | 2018–2026 |
+| ICML | 60 | 2013–2026 |
+| IJCAI | 99 | 2015–2026 |
+| KDD | 53 | 2015–2026 |
+| LREC | 2 | 2026 |
+| NAACL | 13 | 2024–2025 |
+| NeurIPS | 75 | 2015–2026 |
+| RecSys | 45 | 2007–2026 |
+| SIGIR | 53 | 2015–2026 |
+| TACL | 4 | 2025–2026 |
+| WWW | 76 | 2017–2026 |
+
+</details>
+<!-- /stats-en -->
+
 ## What's in it
 
 - 3,017 papers from 31 venues, including ACL, EMNLP, NAACL, the BEA workshop, NeurIPS, ICML, ICLR, KDD, WWW, SIGIR, RecSys, CHI, HRI, AAAI, IJCAI, CVPR and COLT.
@@ -67,6 +109,48 @@ Found a wrong link, a missing paper or a summary that doesn't match the paper? P
 AI 与计算机顶会里的教育研究论文汇总，约 3,000 篇，覆盖 1991–2026 年，中英双语，可搜索。
 
 **网站：** https://wkeaner.github.io/ai-cs-edu-papers/
+
+<!-- stats-zh -->
+**最近更新：** 2026 年 12 月 22 日。收录 31 个会议和期刊 1991–2026 年的 3,017 篇论文。
+
+<details><summary>各会议的论文数和年份</summary>
+
+| 会议 | 论文数 | 年份 |
+|---|---:|---|
+| AAAI | 438 | 2015–2026 |
+| AACL | 10 | 2025–2026 |
+| ACL | 73 | 2022–2026 |
+| ACM MM | 37 | 2016–2026 |
+| AIME-Con | 58 | 2025–2026 |
+| BEA | 390 | 2012–2026 |
+| CHI | 763 | 2015–2026 |
+| COLING | 45 | 2024–2025 |
+| COLT | 38 | 1991–2026 |
+| CVPR | 59 | 2014–2026 |
+| EACL | 10 | 2023–2026 |
+| EMNLP | 70 | 2023–2026 |
+| Findings of AACL | 6 | 2026 |
+| Findings of ACL | 47 | 2023–2026 |
+| Findings of EACL | 7 | 2023–2026 |
+| Findings of EMNLP | 66 | 2023–2026 |
+| Findings of NAACL | 6 | 2024–2025 |
+| HRI | 267 | 2006–2026 |
+| ICAPS | 12 | 2005–2022 |
+| ICDM | 80 | 2015–2026 |
+| ICLR | 55 | 2018–2026 |
+| ICML | 60 | 2013–2026 |
+| IJCAI | 99 | 2015–2026 |
+| KDD | 53 | 2015–2026 |
+| LREC | 2 | 2026 |
+| NAACL | 13 | 2024–2025 |
+| NeurIPS | 75 | 2015–2026 |
+| RecSys | 45 | 2007–2026 |
+| SIGIR | 53 | 2015–2026 |
+| TACL | 4 | 2025–2026 |
+| WWW | 76 | 2017–2026 |
+
+</details>
+<!-- /stats-zh -->
 
 ### 内容
 
