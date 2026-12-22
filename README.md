@@ -98,6 +98,7 @@ Papers that fit none of these are under **Other**.
 - `index.html`: the website (one static page, no build step).
 - `papers.json`: the raw data, one record per paper (title, authors, venue, year, paper type, link, topic, award, English and Chinese summaries and tags). Download it to use the list in your own work.
 - `emb/`: search vectors and related-paper lists, rebuilt by GitHub Actions from `papers.json` (`tools/embed.mjs`).
+- `topics/` and `sitemap.xml`: plain pages listing each topic's papers, built by GitHub Actions (`tools/pages.mjs`) so search engines can read them.
 - `vendor/`: the search model and the code that runs it in the browser, copied by GitHub Actions (`tools/vendor.mjs`) so the site needs no other servers.
 
 Found a wrong link, a missing paper or a summary that doesn't match the paper? Please open an issue.
@@ -202,6 +203,7 @@ AI 与计算机顶会里的教育研究论文汇总，约 3,000 篇，覆盖 199
 - `index.html`：网站页面（单个静态页面，不需要构建）。
 - `papers.json`：原始数据，每篇论文一条记录（标题、作者、会议、年份、论文类型、链接、主题、获奖、中英文简介和标签），可以下载后自己使用。
 - `emb/`：搜索向量和相关论文列表，由 GitHub Actions 根据 `papers.json` 生成（`tools/embed.mjs`）。
+- `topics/` 和 `sitemap.xml`：每个主题一个静态网页，列出该主题的论文，由 GitHub Actions 生成（`tools/pages.mjs`），方便搜索引擎读取。
 - `vendor/`：语义搜索用的模型和在浏览器里运行模型的代码，由 GitHub Actions 复制进来（`tools/vendor.mjs`），网站不依赖其他服务器。
 
 发现链接错误、漏掉的论文或和原文不符的简介，欢迎提 issue。

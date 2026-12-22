@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Question &amp; content generation papers from AI and CS conferences | AI/CS + Edu Papers</title>
+<meta name="description" content="159 education papers in the topic Question &amp; content generation, from venues such as BEA, AAAI, ACL, CVPR, CHI, 2015–2026, each with a short summary and a link to the paper.">
+<link rel="canonical" href="https://wkeaner.github.io/ai-cs-edu-papers/topics/question-and-content-generation.html">
+<meta property="og:title" content="Question &amp; content generation papers from AI and CS conferences | AI/CS + Edu Papers">
+<meta property="og:description" content="159 education papers in the topic Question &amp; content generation, from venues such as BEA, AAAI, ACL, CVPR, CHI, 2015–2026, each with a short summary and a link to the paper.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wkeaner.github.io/ai-cs-edu-papers/topics/question-and-content-generation.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23ba0c2f%27/%3E%3C/svg%3E">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="8b13e19f-db47-48a0-ba43-9ce5aad97894" data-domains="wkeaner.github.io"></script>
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#111,#f1f1f1);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#e4e4e4,#2a2a2a);--bg:light-dark(#fff,#0e0e0e);--red:#ba0c2f;--acc:light-dark(#ba0c2f,#ff6b81)}
+*{box-sizing:border-box}body{margin:0;font-family:"Times New Roman",Times,serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--bg)}
+a{color:var(--acc)}.wrap{max-width:960px;margin:0 auto;padding-inline:max(4vw,16px)}
+header{background:#000;color:#fff;border-bottom:4px solid var(--red);padding:20px 0 28px}header a{color:#fff}
+header .home{font-weight:700;text-decoration:none}h1{font-size:clamp(30px,4vw,44px);line-height:1.1;margin:22px 0 10px}
+header p{margin:0;color:#d4d4d4}main{padding:28px 0 48px}
+article{border-bottom:1px solid var(--line);padding:16px 0}article h2{font-size:20px;line-height:1.3;margin:0 0 4px}
+.meta{color:var(--mute);font-size:15px;margin:0 0 6px}.aw{color:var(--acc)}article p{margin:0 0 6px}.tags{font-size:15px;color:var(--mute)}
+ul.topics{padding-left:20px}ul.topics li{margin:6px 0}footer{border-top:1px solid var(--line);padding:24px 0 32px;color:var(--mute);font-size:15px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="home" href="https://wkeaner.github.io/ai-cs-edu-papers/">AI/CS + Edu Papers</a>
+<h1>Question &amp; content generation</h1>
+<p lang="zh">出题与教学内容生成</p>
+<p>159 papers from AI and CS conferences, award papers first. To search or filter, use the <a href="https://wkeaner.github.io/ai-cs-edu-papers/">main page</a>.</p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2><a href="https://aclanthology.org/2026.acl-long.1973/">EDUMATH: Generating Standards-aligned Educational Math Word Problems</a></h2>
+<p class="meta">Bryan R Christ, Penelope Molitz, Beau LeBlond, Zachary Gottesman, Jonathan Kropko, Thomas Hartvigsen · ACL 2026 · Main · long</p>
+<p>Uses LLMs to generate K-12 math word problems customized to student interests and math education standards, evaluating over 11,000 generated problems with a joint human expert–LLM judge approach and releasing the first teacher-annotated dataset for standards-aligned MWP generation. The data trains a 12B open model that matches larger open models and a classifier that lets a 30B open LLM outperform closed baselines without training. In a study with grade school students, performance on the generated problems was similar to human-written ones, but students consistently preferred the customized problems.</p>
+<p lang="zh">利用 LLM 生成符合学生兴趣和数学课程标准的 K-12 数学应用题，采用人类专家与 LLM 评审结合的方式评估了 11,000 多道生成题目，并发布了首个面向课标对齐应用题生成的教师标注数据集。该数据训练出的 12B 开源模型可比肩更大的开源模型，训练的文本分类器还让 30B 开源 LLM 无需训练即超过闭源基线。在小学生实验中，学生在生成题目上的表现与人工编写题目相近，但一致更偏好定制化题目。</p>
+<p class="tags">math word problems · question generation · standards alignment · LLM · dataset</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.acl-long.1871/">MessToClean: Evidence-Grounded Structure-Preserving Reconstruction for Real-World Degraded Exam Paper Images</a></h2>
+<p class="meta">Jiayi Tuo, Cheng Tang, Zihan Wang, Chenyue Zhou, Yao Li, Yanbiao Ma, Chao Wang, Wei Dai et al. · ACL 2026 · Main · long</p>
+<p>Proposes MessToClean, a backbone-agnostic, evidence-driven pipeline that reconstructs real-world degraded exam paper photos (RDEI) into structured question-level assets, grounding extraction in pixel-aligned evidence and auditing recovered structures for consistency to curb MLLM hallucinations. On the new RDEI-Exam dataset across 12 MLLM backbones, it improves stem consistency by 1.01-3.18%, figure consistency by 0.50-49.16%, and refusal F1 by 1.06-10.88%.</p>
+<p lang="zh">提出 MessToClean，一个与主干模型无关、以证据驱动的流程，把真实场景中拍摄的退化试卷图像（RDEI）重建为结构化的题目级资源：以像素对齐的证据为依据进行抽取，并对恢复的结构做事后一致性审查，以减少 MLLM 幻觉。在新构建的 RDEI-Exam 数据集和 12 个 MLLM 主干上，题干一致性提升 1.01–3.18%，图形一致性提升 0.50–49.16%，拒答 F1 提升 1.06–10.88%。</p>
+<p class="tags">exam image reconstruction · MLLM · hallucination mitigation · document understanding · RDEI-Exam</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.acl-long.987/">EduBench: A Comprehensive Benchmarking Dataset for Evaluating Large Language Models in Diverse Educational Scenarios</a></h2>
+<p class="meta">Bin Xu, Yu Bai, Huashan Sun, Yiguan Lin, Siming Liu, Xinyue Liang, Yaolin Li, Zhuangzhi Dong et al. · ACL 2026 · Main · long</p>
+<p>Introduces EduBench, a benchmark of synthetic data covering 9 major educational scenarios and over 4,000 contexts, with multi-dimensional metrics over 12 aspects relevant to teachers and students, checked by human annotation. A relatively small model trained on the dataset performs comparably to state-of-the-art large models such as Deepseek V3 and Qwen Max on the test set.</p>
+<p lang="zh">提出 EduBench 基准：合成数据覆盖 9 类主要教育场景、超过 4,000 个具体情境，并设计涵盖师生相关 12 个方面的多维评价指标，经人工标注验证。在该数据集上训练的较小模型，在测试集上可达到与 Deepseek V3、Qwen Max 等 SOTA 大模型相当的表现。</p>
+<p class="tags">benchmark · LLM evaluation · educational scenarios · synthetic data</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.emnlp-main.2542/">ManimAgent: Self-Evolving Multimodal Agents for Visual Education</a></h2>
+<p class="meta">Wenjia Jiang, Zongyuan Cai, Yuanhang Shao, Chenru Wang, Boyan Han, Zhixue Song, Keyu Chen, Shengwei An et al. · EMNLP 2026 · Main · long</p>
+<p>Presents ManimAgent, an agent that writes executable Manim animation code from a scientific paper section and keeps lessons from reflection in a dual-channel episodic memory built from its own task stream, with no weight updates or human-written seeds; a vision-language model scores rendered keyframes to fill a positive channel of successes and a negative channel of failure patterns. Compared with no-memory, retrieval-augmented and shuffled-memory baselines, blind human Pass@1 improves and reflection rounds decrease as memory grows.</p>
+<p lang="zh">提出 ManimAgent：根据论文章节生成可执行 Manim 动画代码的智能体，它把反思得到的经验存入由自身任务流构建的双通道情景记忆，无需更新权重或人工编写种子；由视觉语言模型给渲染出的关键帧打分，分别填充“成功示例”正通道和“失败模式”负通道。与无记忆、检索增强和打乱记忆等 baseline 相比，随着记忆增长，盲评人工 Pass@1 提高、反思轮数减少。</p>
+<p class="tags">multimodal agent · Manim · episodic memory · visual education · self-evolving</p>
+</article>
+<article>
+<h2><a href="https://neurips.cc/virtual/2026/poster/139467">CogBench: Evaluating Cognitive-Level Control in LLM Question Generation</a></h2>
+<p class="meta">Mourya Teja Kunuku · NeurIPS 2026 · Main · long</p>
+<p>Introduces CogBench, a benchmark of Bloom-level adherence in LLM question generation with a standard mode and an adversarial mode that restricts the model to verbs from a different Bloom level, spanning 8 subjects, 6 Bloom levels, 120 OpenStax passages and 18,720 generations from 13 models. Adversarial vocabulary lowers strict adherence by 24-56 pp, Remember-level adherence falls to at most 11% for 12 of 13 models, and the most robust models are gpt-4o-mini (46.8%) and llama3.1-8b (45.6%) rather than frontier flagships. Human annotators confirm the drop (73.6% to 42.6%), showing that Bloom-level adherence depends strongly on level-characteristic vocabulary.</p>
+<p lang="zh">提出 CogBench，用于评估 LLM 出题时能否遵循指定 Bloom 认知层级的基准，包含标准模式和对抗模式（限制模型只能使用另一层级的动词），覆盖 8 个学科、6 个 Bloom 层级、120 篇 OpenStax 文本和 13 个模型的 18,720 次生成。对抗词汇使严格遵循率下降 24-56 个百分点，13 个模型中有 12 个在 Remember 层级的遵循率降至最多 11%，最稳健的并非前沿旗舰模型，而是 gpt-4o-mini（46.8%）和 llama3.1-8b（45.6%）。人工标注也证实了下降（73.6% 降至 42.6%），说明当前 LLM 的 Bloom 层级遵循高度依赖层级特征词汇。</p>
+<p class="tags">question generation · Bloom&#39;s taxonomy · benchmark · LLM · cognitive level</p>
+</article>
+<article>
+<h2><a href="https://neurips.cc/virtual/2026/poster/139669">K12-KGraph: A Curriculum-Aligned Knowledge Graph for Benchmarking and Training Educational LLMs</a></h2>
+<p class="meta">Hao Liang, Qihan Lin, Mingrui Chen, Hengyi Feng, ZhaoYang Han, Xiaochen Ma, Zhen H Wong, Meiyi Qiang et al. · NeurIPS 2026 · Main · long</p>
+<p>Introduces K12-KGraph, a curriculum-aligned knowledge graph built from People&#39;s Education Press math, physics, chemistry and biology textbooks, to test LLMs&#39; &quot;curriculum cognition&quot; such as prerequisite chains and visual grounding. From it come K12-Bench (23,640 multi-select questions in five task families), where Gemini-3-Flash reaches only 57% exact match and Gemma-4-31B-IT 46%, and K12-Train (7,335 SFT samples). With a matched 2,300-sample budget, K12-Train-Text beats subsets of eight mainstream instruction-tuning corpora on GaokaoBench and EduEval, and K12-Train-Full gives the best vision-language results on Gaokao-MM, MDK12-medium and K12Vista.</p>
+<p lang="zh">提出 K12-KGraph，一个基于人教版中小学数学、物理、化学、生物教材构建的课程对齐知识图谱，用于检验 LLM 的“课程认知”能力，如先修关系链和视觉定位。基于该图谱构建 K12-Bench（23,640 道多选题，五类任务），Gemini-3-Flash 精确匹配率仅 57%，Gemma-4-31B-IT 为 46%；并构建 7,335 条 SFT 数据 K12-Train。在相同 2,300 条样本预算下，K12-Train-Text 在 GaokaoBench 和 EduEval 上优于八个主流指令微调语料的同规模子集，K12-Train-Full 在 Gaokao-MM、MDK12-medium 和 K12Vista 上取得最佳视觉语言模型结果。</p>
+<p class="tags">knowledge graph · K-12 curriculum · LLM benchmark · multimodal SFT</p>
+</article>
+<article>
+<h2><a href="https://neurips.cc/virtual/2026/poster/139497">L2-Bench: An Evaluation Benchmark for Measuring LLM Capabilities in Second Language Education</a></h2>
+<p class="meta">James Edgell, Wm. Matthew Kennedy, Ben Knight, Danielle Carvalho, Martin Ku, Isaac J Pattis · NeurIPS 2026 · Main · long</p>
+<p>Introduces L2-Bench, an open-source benchmark of over 1,000 task-response pairs for evaluating how well LLMs apply learning experience design principles in second-language learning and assessment, built on a taxonomy of 12 competencies and 31 subcompetencies validated by over 200 experts and a rubric-based evaluation method. Claude Opus 4.7 scored highest overall at 85.5%, while performance on harder tasks fell to 69.9%–73.4%.</p>
+<p lang="zh">提出 L2-Bench，一个包含 1,000 多个任务-回答对的开源 benchmark，用于评估 LLM 在第二语言学习与评估中运用学习体验设计原则的能力；其基础是经 200 多位专家验证的 12 项能力、31 项子能力分类体系和基于 rubric 的评测方法。Claude Opus 4.7 总分最高（85.5%），而在更难任务上各模型表现降至 69.9%–73.4%。</p>
+<p class="tags">benchmark · second language education · LLM evaluation · rubric-based evaluation</p>
+</article>
+<article>
+<h2><a href="https://neurips.cc/virtual/2026/poster/153251">A Matter of Interest: Understanding Interestingness Judgments of Math Problems in Humans and Language Models</a></h2>
+<p class="meta">Shubhra Mishra, Yuka Machino, Gabriel Poesia, Albert Q. Jiang, Joy Hsu, Adrian Weller, Challenger Mishra, David Broman et al. · NeurIPS 2026 · Main · long</p>
+<p>Compares LLM ratings of math-problem interestingness with those of crowdsourced participants with college math experience and International Math Olympiad competitors. Many LLMs broadly agree with human notions of interestingness but fail to match the distribution of human judgments and correlate weakly with human-selected rationales. After filtering for validity, LLMs can generate engaging problems.</p>
+<p lang="zh">将 LLM 对数学题“有趣程度”的评分，与有大学数学背景的众包参与者和国际数学奥林匹克选手的评分进行比较。许多 LLM 与人类的大致判断一致，但无法匹配人类判断的分布，与人类给出的理由相关性也很低。经有效性筛选后，LLM 能够生成吸引人的数学题。</p>
+<p class="tags">LLM · math problems · human-AI alignment · problem generation</p>
+</article>
+<article>
+<h2><a href="https://arxiv.org/abs/2606.18257">From Memorization to Creation: Evaluating the Cognitive Depth of LLM-Generated Educational Questions</a></h2>
+<p class="meta">Xiaolong Wang, Zhe Zhao, Song Lai, Chaoli Zhang, Zijie Geng, Yu Tong, Ye Wei, Qingsong Wen · KDD 2026 · Main · long</p>
+<p>Evaluates six widely used LLMs through a Bloom&#39;s Taxonomy lens on generating questions that go beyond rote memorization, analyzing 20,700 questions across computer science, K-12 math and social science with a hybrid human-AI protocol. A fine-grained prompting strategy cuts repetitiveness by 24.45% for Qwen2.5-7B-Instruct and raises higher-order outputs by 11.53% for InternLM3-8B-Instruct, and new metrics (CogShift, category drift) show InternLM3 performs best in multi-level transitions.</p>
+<p lang="zh">以 Bloom 分类法视角评估六个常用 LLM 生成超越机械记忆的高阶思维题目的能力，采用人机混合评估协议，分析计算机科学、K-12 数学和社会科学领域的 20,700 道题。细粒度提示策略使 Qwen2.5-7B-Instruct 的题目重复率降低 24.45%，使 InternLM3-8B-Instruct 的高阶认知层级输出比例提高 11.53%；新指标 CogShift 与类别漂移显示 InternLM3 在多层级转换上表现最佳。</p>
+<p class="tags">question generation · Bloom&#39;s taxonomy · higher-order thinking · prompting · LLM evaluation</p>
+</article>
+<article>
+<h2><a href="https://proceedings.mlr.press/v306/lin26aq.html">EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation</a></h2>
+<p class="meta">Jingzhe Lin, Hengbin Yu, Yongdan Zeng, Fangwei Zhong · ICML 2026 · Main · long</p>
+<p>Introduces EduMirror, an LLM-based multi-agent simulator for studying educational social dynamics, with configurable value-driven agents grounded in psychological needs and social value orientation and a dual-track protocol measuring observable behaviors and latent psychological states. Case studies on school bullying and group cooperation, plus broader evaluations, show it generates realistic, theory-consistent and measurable dynamics, supporting in silico hypothesis testing and counterfactual intervention analysis.</p>
+<p lang="zh">提出 EduMirror，一个基于 LLM 的多智能体模拟器，用于科学研究教育中的社会动态。它提供可配置的教育类智能体，包括基于心理需求和社会价值取向的价值驱动智能体，并配有双轨测量协议，同时量化可观察行为和潜在心理状态。校园霸凌和小组合作的案例研究及更广泛的评估表明，它生成的社会动态真实、符合理论且可测量，可用于计算机模拟中的假设检验和反事实干预分析。</p>
+<p class="tags">multi-agent simulation · LLM agents · social dynamics · school bullying · counterfactual intervention</p>
+</article>
+<article>
+<h2><a href="https://openreview.net/forum?id=Lvbxfawy7Q">InteractScience: Programmatic and Visually-Grounded Evaluation of Interactive Scientific Demonstration Code Generation</a></h2>
+<p class="meta">Qiaosheng Chen, Yang Liu, Lei Li, Kai Chen, Qipeng Guo, Gong Cheng, Fei Yuan · ICML 2026 · Main · long</p>
+<p>A benchmark for evaluating LLM generation of interactive scientific demonstration code (e.g., manipulable physics demos), combining programmatic functional tests with qualitative evaluation of rendered visuals. Testing 30 models across five disciplines, it finds that models struggle to ground scientific reasoning in interactive interfaces.</p>
+<p lang="zh">评测 LLM 生成交互式科学演示程序（比如可操作的物理演示）的基准，结合程序化的功能测试和基于渲染画面的定性评估，测了五个学科的 30 个模型，发现模型很难把科学推理落实到交互界面上。</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3774904.3792467">Anti-Phishing Training (Still) Does Not Work: A Reproduction of Phishing Training Inefficacy Grounded in the NIST Phish Scale</a></h2>
+<p class="meta">WWW 2026 · Main · long</p>
+<p>Reports a large-scale reproduction study (N = 12,511) at a US financial technology firm comparing anti-phishing training modalities, using the NIST Phish Scale and new organizational-level temporal resilience metrics. Training had no significant effect on click rates (p = 0.450) or reporting rates (p = 0.417), while the NIST Phish Scale predicted behavior, with click rates rising from 7.0% for easy lures to 15.0% for hard lures.</p>
+<p lang="zh">在一家美国金融科技公司开展大规模复现研究（N = 12,511），比较不同形式的反钓鱼培训，采用 NIST Phish Scale 衡量钓鱼邮件难度，并提出组织层面的时间韧性指标。培训对点击率（p = 0.450）和举报率（p = 0.417）均无显著影响；而 NIST Phish Scale 能预测用户行为，点击率从简单诱饵的 7.0% 升至困难诱饵的 15.0%。</p>
+<p class="tags">phishing training · cybersecurity · reproduction study · NIST Phish Scale</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v40i23.39023">Counterfactual Question Generation Uncovering Learner Contradictions</a></h2>
+<p class="meta">Bo Zhang, Hao Yu, Wenjie Dong, Yvhang Yang, Dezhuang Miao, Fengyi Song, Yanhui Gu, Xiaoming Zhang, Junsheng Zhou · AAAI 2026 · Main · long</p>
+<p>Introduces counterfactual question generation (CFQG): given a learner&#39;s answer, generate a follow-up question that deliberately contradicts it so the learner confronts the underlying conflict. Proposes GapProbe, which uses a knowledge graph, an iterative ProConB cycle and a schema-aware KGMap to find contradiction-aware triples, plus a CFQG benchmark and metrics; experiments across datasets and LLMs show more focused and deeper learner reflection.</p>
+<p lang="zh">提出反事实问题生成 (CFQG)：根据学习者的答案生成与之刻意矛盾的追问，促使学习者直面背后的认知冲突。设计 GapProbe，借助知识图谱、迭代的 ProConB 循环和 schema 感知的 KGMap 找出最可能引发困惑的矛盾三元组，并构建 CFQG 基准与评价指标；在多个数据集和 LLM 上的实验显示其生成的追问能促进更深入、更聚焦的反思。</p>
+<p class="tags">question generation · counterfactual questions · knowledge graph · learner reflection · LLM</p>
+</article>
+<article>
+<h2><a href="https://arxiv.org/abs/2609.15292">ProIQA: A Process-Based Framework for Fine-Grained Math Item Quality Assessment</a></h2>
+<p class="meta">Junkai Tong, Mingjia Li, Haoran Chen, Yaoyu Jiang, Hanjie Ge, Yixuan Wang, Hong Qian · ICDM 2026 · Main · long</p>
+<p>Proposes ProIQA, a process-aware framework for fine-grained quality assessment of math items along knowledge concepts, difficulty and disciplinary competencies. It uses LLMs to build hierarchical reasoning trees from solutions, encodes them with GNNs, and fuses this solving representation with stem semantics in a dual-view (Stem + Solving) architecture. Experiments on K12 math datasets show it captures process-oriented features, offering a scalable way to evaluate automatic item generation outputs.</p>
+<p lang="zh">提出ProIQA，一个面向过程的数学题目细粒度质量评估框架，从知识点、难度和学科素养三个维度评估题目。它利用LLM从原始解答中构建层次化推理树，用GNN编码其拓扑依赖和过程语义，再通过“题干+解题”双视角架构与题干语义融合。在K12数学数据集上的实验表明，该方法能有效捕捉过程性特征，为评估自动出题（AIG）结果提供可扩展的方案。</p>
+<p class="tags">item quality assessment · automatic item generation · math education · graph neural networks · LLM</p>
+</article>
+<article>
+<h2><a href="https://www3.cs.stonybrook.edu/~icdm2026/DetailedSessions/list.htm">KMER: A Heterogeneous Multimodal Benchmark for Knowledge-Conditioned Educational Reasoning</a></h2>
+<p class="meta">Quanlong Guan, Xiuliang Duan, Shoufu Zheng, Zhijian Yin, Jianbo Huang, Xiujie Huang, Yuyu Zhou, Liangda Fang · ICDM 2026 · Main · long</p>
+</article>
+<article>
+<h2><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SciEducator_Scientific_Video_Understanding_and_Educating_via_Deming-Cycle_Multi-Agent_System_CVPR_2026_paper.html">SciEducator: Scientific Video Understanding and Educating via Deming-Cycle Multi-Agent System</a></h2>
+<p class="meta">Zhiyu Xu, Weilong Yan, Yufei Shi, Xin Meng, Tao He, Huiping Zhuang, Ming Li, Hehe Fan · CVPR 2026 · Main · long</p>
+<p>Proposes SciEducator, an iterative self-evolving multi-agent system for scientific video comprehension and education that turns the Deming Cycle&#39;s Plan–Do–Study–Act into a reasoning and feedback loop and produces multimodal educational content. Also builds SciVBench, 500 expert-verified science QA pairs across five categories, on which SciEducator substantially outperforms leading closed-source MLLMs and state-of-the-art video agents.</p>
+<p lang="zh">提出 SciEducator，一个用于科学视频理解与教学的迭代式自我进化多智能体系统，将戴明环（Plan–Do–Study–Act）转化为推理与反馈机制，并能生成多模态教学内容。同时构建 SciVBench（5 类、500 个专家核验的科学问答对），在其上 SciEducator 显著优于主流闭源 MLLM 和最先进的视频智能体。</p>
+<p class="tags">multi-agent system · MLLM · video understanding · science education · benchmark</p>
+</article>
+<article>
+<h2><a href="https://cvpr.thecvf.com/virtual/2026/poster/37991">Demo2Tutorial: From Human Experience to Multimodal Software Tutorials</a></h2>
+<p class="meta">Zechen Bai, Zhiheng Chen, Yiqi Lin, Kevin Qinghong Lin, Difei Gao, Xiangwu Guo, Xin Wang, Mike Zheng Shou · CVPR 2026 · Main · long</p>
+<p>Introduces Demo2Tutorial, which turns screen recordings and interaction logs into structured multimodal software tutorials via an Action Parser, a Step Planner that builds hierarchical task graphs, and a Tutorial Composer that writes image-text instructions. On a new benchmark from official software documentation, its tutorials surpass human-authored ones and baselines, speed up human task completion and improve GUI-agent planning.</p>
+<p lang="zh">提出 Demo2Tutorial，将录屏和交互日志中的人类操作经验转化为结构化的多模态软件教程：由 Action Parser 还原感知、动作和意图，Step Planner 构建分层任务图，Tutorial Composer 生成图文步骤说明。在基于官方软件文档的新基准上，其教程质量超过人工编写的教程和基线方法，既能加快人类完成任务，也能提升 GUI 智能体的规划能力。</p>
+<p class="tags">software tutorials · multimodal generation · GUI agents · screen recordings</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3772318.3791342">LingoQ: Bridging the Gap between EFL Learning and Work through AI-Generated Work-Related Quizzes</a></h2>
+<p class="meta">Yeonsun Yang, Sang Won Lee, Jean Y Song, Sangdoo Yun, Young-Ho Kim · CHI 2026 · Main · long</p>
+<p>Presents LingoQ, a system that turns the LLM queries EFL workers make during work into personalized English quizzes they practice on their smartphones. In a three-week deployment with 28 EFL workers, participants valued the work-situated quizzes and engaged constantly, which improved self-efficacy and led to learning gains for beginners and possibly intermediate learners.</p>
+<p lang="zh">提出 LingoQ：把以英语为外语（EFL）的职场人士在工作中向 LLM 提出的查询转化为个性化英语小测，供其在手机上复习练习。对 28 名 EFL 职员进行为期三周的部署研究，参与者认可这些与工作情境相关的测验并持续使用，自我效能感提升，初学者有学习收获，中级学习者可能也有收获。</p>
+<p class="tags">EFL · quiz generation · LLM · workplace learning · deployment study</p>
+</article>
+<article>
+<h2><a href="https://openreview.net/forum?id=vqLoLqUUNB">Knowledge Starts with Practice: Knowledge-Aware Exercise Generative Recommendation with Adaptive Multi-Agent Cooperation</a></h2>
+<p class="meta">Yangtao Zhou, Hua Chu, Yongxiang Chen, Ziwen Wang, Jiacheng Liu, Jianan Li, Yueying Feng, Xiangming Li et al. · NeurIPS 2025 · Main · long</p>
+<p>ExeGen: four LLM agents divide the work of inferring students&#39; knowledge states from their responses, generating new exercises and iteratively improving question quality; evaluated on real-world data and deployed in a university course.</p>
+<p lang="zh">ExeGen：四个 LLM 智能体分工，从作答推断学生知识状态、生成新练习并反复改进题目质量；在真实数据上实验，并在一门大学课程里部署。</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v39i14.33673">What Is a Good Question? Assessing Question Quality via Meta-Fact Checking</a></h2>
+<p class="meta">Bo Zhang, Jianghua Zhu, Chaozhuo Li, Hao Yu, Li Kong, Zhan Wang, Dezhuang Miao, Xiaoming Zhang, Junsheng Zhou · AAAI 2025 · Main · long</p>
+<p>Proposes Meta-Fact Checking (MFC), which aligns the knowledge underlying questions with educational criteria used in physics courses: LLMs turn questions into knowledge graph triples via few-shot prompting, and question quality is scored from the patterns in these triples, with KGs passing meta-facts rather than raw triples to the LLM. Across multiple datasets and LLMs, MFC significantly improves the accuracy and efficiency of both question answering and question quality assessment.</p>
+<p lang="zh">提出元事实核查（MFC）：把题目背后的知识与物理课程中使用的教育标准对齐，借助 LLM 的 few-shot 提示将题目转化为知识图谱三元组，并依据三元组的模式衡量题目质量；知识图谱向 LLM 传递的是元事实而非原始三元组。在多个数据集和 LLM 上，MFC 显著提高了问答和题目质量评估的准确率与效率。</p>
+<p class="tags">question quality · knowledge graphs · LLM · physics education</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.acl-long.628/">From Objectives to Questions: A Planning-based Framework for Educational Mathematical Question Generation</a></h2>
+<p class="meta">Cheng Cheng, Zhenya Huang, GuanHao Zhao, Yuxiang Guo, Xin Lin, Jinze Wu, Xin Li, Shijin Wang · ACL 2025 · Main · long</p>
+<p>Builds EduMath, a dataset of 16k math questions annotated with multi-dimensional educational objectives, and EQGEVAL, a three-dimension evaluation for educational question generation. Proposes EQPR (Educational Question Planning with self-Reflection), a plan-evaluate-optimize method that combines Monte Carlo Tree Search planning with LLM generation and iterative feedback. Experiments on EQGEVAL show significant gains in generating questions that meet multi-dimensional objectives.</p>
+<p lang="zh">构建了 EduMath 数据集（1.6 万道标注多维教育目标的数学题）和包含三个评估维度的 EQGEVAL 评测。受教师出题过程启发，提出 EQPR（带自我反思的教育题目规划）方法，采用“规划-评估-优化”流程，将蒙特卡洛树搜索（MCTS）规划与 LLM 生成及迭代反馈相结合。基于 EQGEVAL 的实验表明，EQPR 在生成满足多维教育目标的题目上有显著提升。</p>
+<p class="tags">question generation · math education · MCTS · LLM · educational objectives</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.emnlp-main.305/">Diagram-Driven Course Questions Generation</a></h2>
+<p class="meta">Xinyu Zhang, Lingling Zhang, Yanrui Wu, Muye Huang, Wenjun Wu, Bo Li, Shaowei Wang, Basura Fernando et al. · EMNLP 2025 · Main · long</p>
+<p>Proposes the Diagram-Driven Course Questions Generation (DDCQG) task and the DiagramQG dataset (15,720 diagrams, 25,798 questions, 37 subjects, 371 courses), plus the HKI-DDCQG framework that uses trainable CLIP to find relevant diagram patches, frozen vision-language models for knowledge extraction and trainable T5 for question generation. HKI-DDCQG outperforms existing models on DiagramQG and generalizes well to natural image datasets.</p>
+<p lang="zh">提出图示驱动的课程题目生成任务（DDCQG）和 DiagramQG 数据集（15,720 张图示、25,798 道题，覆盖 37 个学科、371 门课程），并提出 HKI-DDCQG 框架：用可训练的 CLIP 定位相关图块，用冻结的视觉语言模型提取知识，再用可训练的 T5 生成题目。HKI-DDCQG 在 DiagramQG 上优于现有模型，并能很好地泛化到自然图像数据集。</p>
+<p class="tags">question generation · diagrams · DiagramQG · vision-language models</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.acl-long.95/">From Information to Insight: Leveraging LLMs for Open Aspect-Based Educational Summarization</a></h2>
+<p class="meta">Yang Zhong, Diane Litman · ACL 2025 · Main · long</p>
+<p>Introduces ReflectASP, a dataset with ample human annotations for open aspect-based summarization (OABS) of student reflections on STEM lectures. Benchmarks zero-shot LLM summarization methods and proposes two refinement methods that improve summaries under automatic and human evaluation, with a fine-grained analysis of the editing strategies used during refinement.</p>
+<p lang="zh">提出 ReflectASP 数据集，带有大量人工标注，用于对学生关于 STEM 课程的反思进行开放式方面摘要（OABS）。文章评测了多种零样本 LLM 摘要方法，并提出两种改进摘要的精炼方法，在自动与人工评估中均有效，还细致分析了精炼过程中的编辑策略。</p>
+<p class="tags">aspect-based summarization · student reflections · dataset · LLM · STEM</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.emnlp-main.1736/">EduAdapt: A Question Answer Benchmark Dataset for Evaluating Grade-Level Adaptability in LLMs</a></h2>
+<p class="meta">Numaan Naeem, Abdellah El Mekki, Muhammad Abdul-Mageed · EMNLP 2025 · Main · long</p>
+<p>Introduces EduAdapt, a benchmark of nearly 48k grade-labeled QA pairs across nine science subjects for Grades 1-12 (grouped into four grade levels), the first dataset and evaluation framework for grade-level adaptability in LLMs. Evaluating diverse open-source LLMs shows that larger models generally do better but still struggle to produce suitable responses for early-grade students (Grades 1-5).</p>
+<p lang="zh">提出 EduAdapt 基准，包含近 4.8 万条带年级标注的问答对，覆盖 1-12 年级（分为四个年级段）的九门科学学科，是首个评估 LLM 年级适应能力的数据集与评测框架。对多种开源 LLM 的评测显示，更大的模型总体更好，但仍难以为低年级（1-5 年级）学生生成合适的回答。</p>
+<p class="tags">benchmark · grade-level adaptation · K-12 · science QA · LLM evaluation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.emnlp-main.1760/">EduVidQA: Generating and Evaluating Long-form Answers to Student Questions based on Lecture Videos</a></h2>
+<p class="meta">Sourjyadip Ray, Shubham Sharma, Somak Aditya, Pawan Goyal · EMNLP 2025 · Main · long</p>
+<p>Introduces the task of answering student questions about online lectures with multimodal LLMs, and the EduVidQA dataset of 5252 synthetic and real question-answer pairs from 296 computer science videos. It studies students&#39; qualitative preferences for answers and benchmarks 6 state-of-the-art MLLMs, testing synthetic data for fine-tuning and showing the task is challenging under both text-based and qualitative metrics.</p>
+<p lang="zh">提出用多模态大语言模型（MLLM）自动回答学生针对在线课程视频提出的问题这一任务，并发布 EduVidQA 数据集，包含来自 296 个计算机科学视频的 5252 个问答对（含合成与真实数据）。作者实证研究了学生对回答的偏好，并对 6 个 SOTA MLLM 进行基准测试，考察合成数据用于微调的效果；文本指标和定性指标都显示该任务很有挑战性。</p>
+<p class="tags">video question answering · multimodal LLM · lecture videos · benchmark</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3696410.3714883">Fairness Evaluation with Item Response Theory</a></h2>
+<p class="meta">Ziqi Xu, Sevvandi Kandanaarachchi, Cheng Soon Ong, Eirini Ntoutsi · WWW 2025 · Main · long</p>
+<p>Applies item response theory to fairness evaluation for the first time with Fair-IRT, a framework that evaluates a set of predictive models on a set of individuals while estimating each model&#39;s ability to make fair predictions and each individual&#39;s discrimination and difficulty. It proposes the flatness of item characteristic curves (ICCs) to separate unfairness due to individuals from unfairness due to models, and shows its use in two real-world classification and regression case studies.</p>
+<p lang="zh">首次把项目反应理论（IRT）用于公平性评估，提出 Fair-IRT 框架：在一组个体上评估一组预测模型，同时估计模型“做出公平预测的能力”以及个体的区分度和难度。文章用项目特征曲线（ICC）的平坦度区分来自个体和来自模型的不公平，并通过分类和回归两个真实案例展示其应用。</p>
+<p class="tags">IRT · fairness evaluation · machine learning evaluation · item characteristic curves</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v39i23.34693">Enhancing Question Generation through Diversity-Seeking Reinforcement Learning with Bilevel Policy Decomposition</a></h2>
+<p class="meta">Tianyu Ren, Hui Wang, Karen Rafferty · AAAI 2025 · Main · long</p>
+<p>Proposes BPD-DSRL for question generation: a bilevel policy decomposition splits QG into answer-centric summary generation and summary-augmented QG to ease exploration, and a diversity-seeking RL objective aligns the policies probabilistically with reward models instead of only maximizing returns. It outperforms existing baselines on multiple question quality and diversity metrics across QG benchmarks.</p>
+<p lang="zh">提出用于问题生成（QG）的 BPD-DSRL：双层策略分解把 QG 拆成以答案为中心的摘要生成和摘要增强的问题生成两个子任务，便于探索并加快策略学习；多样性导向的 RL 目标让策略在概率上与奖励模型对齐，而不只是最大化回报。在多个 QG 基准上，它在问题质量和多样性指标上均优于现有基线。</p>
+<p class="tags">question generation · reinforcement learning · diversity · policy decomposition</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3706598.3713731">TutorCraftEase: Enhancing Pedagogical Question Creation with Large Language Models</a></h2>
+<p class="meta">Wenhui Kang, Lin Zhang, Xiaolan Peng, Hao Zhang, Anchi Li, Mengyao Wang, Jin Huang, Feng Tian et al. · CHI 2025 · Main · long</p>
+<p>Introduces TutorCraftEase, an interactive LLM-based system that helps teachers generate pedagogical questions at varying difficulty levels with one click, plus manual review and refinement. In a comparative user study with 39 participants, it produced questions comparable in quality to experienced teachers&#39; while significantly reducing workload and time.</p>
+<p lang="zh">提出 TutorCraftEase：一个基于 LLM 的交互式系统，帮助教师一键生成不同难度的教学提问，并支持人工审阅与修改。在 39 名参与者的对比用户研究中，其生成的问题质量与经验丰富的教师相当，同时显著减少了工作量和时间。</p>
+<p class="tags">question generation · LLM · teacher support · user study</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3746027.3754965">GeoUni: A Unified Model for Generating Geometry Diagrams, Problems and Problem Solutions</a></h2>
+<p class="meta">Jo-Ku Cheng, Zeren Zhang, Ran Chen, Jingyang Deng, Ziran Qin, Jinwen Ma · ACM MM 2025 · Main · long</p>
+<p>Proposes GeoUni, a unified geometry model that generates problem solutions, diagrams and new individualized problems within one framework. With only 1.5B parameters it matches much larger models such as DeepSeek-R1 (671B) on geometric reasoning, surpasses text-to-image and unified models including GPT-4o image generation on diagram generation, and is the only model that generates textual problems with matching diagrams for specific knowledge points.</p>
+<p lang="zh">提出 GeoUni，一个在单一框架内同时生成几何题解答、几何图形和个性化新题的统一模型。仅 1.5B 参数即在几何推理任务上与 DeepSeek-R1（671B）等大模型相当，在几何作图上超过文生图模型和包括 GPT-4o 图像生成在内的统一模型，并且是唯一能根据特定知识点生成题目文本及配套图形的模型。</p>
+<p class="tags">geometry · problem generation · diagram generation · multimodal models</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.emnlp-main.786/">A SMART Mnemonic Sounds like “Glue Tonic”: Mixing LLMs with Student Feedback to Make Mnemonic Learning Stick</a></h2>
+<p class="meta">Nishant Balepur, Matthew Shu, Alexander Hoyle, Alison Robey, Shi Feng, Seraphina Goldfarb-Tarrant, Jordan Boyd-Graber · EMNLP 2024 · Main · long</p>
+<p>Builds SMART, a keyword-mnemonic generator made by fine-tuning LLaMA-2 on user-written mnemonics and then aligning it with Direct Preference Optimization on 2684 preferences from 45 students collected in a flashcard app. Finds that students&#39; expressed preferences (ratings) and observed preferences (learning) disagree, that a Bayesian model can merge them into one effectiveness signal, and that experts rate SMART as matching GPT-4 at much lower deployment cost.</p>
+<p lang="zh">构建关键词记忆法生成器 SMART：先在用户编写的记忆法上微调 LLaMA-2，再用在闪卡应用中收集的 45 名学生的 2684 条偏好，通过 Direct Preference Optimization 对齐。研究发现学生的表达偏好（评分）与观察偏好（实际学习效果）并不一致，贝叶斯模型可将二者合成为单一有效性信号，专家评估认为 SMART 与 GPT-4 相当且部署成本低得多。</p>
+<p class="tags">mnemonic generation · DPO · student feedback · LLaMA-2 · vocabulary learning</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.acl-long.173/">Dr.Academy: A Benchmark for Evaluating Questioning Capability in Education for Large Language Models</a></h2>
+<p class="meta">Yuyan Chen, Chenwei Wu, Songzhou Yan, Panjun Liu, Yanghua Xiao · ACL 2024 · Main · long</p>
+<p>Introduces Dr.Academy, a benchmark that evaluates LLMs&#39; questioning capability as teachers by assessing the educational questions they generate, using Anderson and Krathwohl&#39;s taxonomy across general, monodisciplinary and interdisciplinary domains. Four metrics (relevance, coverage, representativeness and consistency) are applied; GPT-4 shows strong potential for general, humanities and science courses, Claude2 appears more apt as an interdisciplinary teacher, and the automatic scores align with human judgments.</p>
+<p lang="zh">提出 Dr.Academy 基准，通过评估 LLM 生成的教育类问题来考察其作为教师的提问能力，依据 Anderson 和 Krathwohl 的分类法，覆盖通用、单学科和跨学科领域。采用相关性、覆盖度、代表性和一致性四项指标；结果显示 GPT-4 在通识、人文和理科课程教学上潜力突出，Claude2 更适合担任跨学科教师，且自动评分与人工判断一致。</p>
+<p class="tags">question generation · benchmark · LLM as teacher · Bloom&#39;s taxonomy</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.acl-long.432/">Chain-of-Exemplar: Enhancing Distractor Generation for Multimodal Educational Question Generation</a></h2>
+<p class="meta">Haohao Luo, Yang Deng, Ying Shen, See-Kiong Ng, Tat-Seng Chua · ACL 2024 · Main · long</p>
+<p>Studies multimodal educational question generation, i.e., generating subject-specific MCQs with plausible but incorrect distractors from image-and-text content, and proposes Chain-of-Exemplar (CoE), which combines MLLMs with Chain-of-Thought reasoning and three-stage contextualized exemplar retrieval. On ScienceQA, CoE outperforms existing methods in both question and distractor generation across subjects and educational levels.</p>
+<p lang="zh">研究多模态教育问题生成：基于图文教育内容生成学科相关的选择题及“看似合理但错误”的干扰项，并提出 Chain-of-Exemplar（CoE）框架，结合 MLLM 的思维链推理与三阶段情境化范例检索。在 ScienceQA 上，CoE 在问题生成和干扰项生成方面均优于现有方法，且适用于不同学科和学段。</p>
+<p class="tags">distractor generation · question generation · MLLM · chain-of-thought · ScienceQA</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.emnlp-main.799/">Distractor Generation in Multiple-Choice Tasks: A Survey of Methods, Datasets, and Evaluation</a></h2>
+<p class="meta">Elaf Alhazmi, Quan Z. Sheng, Wei Emma Zhang, Munazza Zaib, Ahoud Alhazmi · EMNLP 2024 · Main · long</p>
+<p>Surveys distractor generation for English objective questions such as fill-in-the-blank and multiple-choice, covering tasks, datasets, methods and evaluation metrics in both text-based and multi-modal settings. It traces the shift from traditional methods to neural networks and pre-trained language models, evaluates existing models and benchmarks, and outlines future directions.</p>
+<p lang="zh">综述英文客观题（填空题、选择题）的干扰项生成，涵盖任务、数据集、方法和评价指标，包括纯文本和多模态场景。文章梳理了从传统方法到神经网络和预训练语言模型的演变，评估现有模型与基准，并讨论未来研究方向。</p>
+<p class="tags">distractor generation · survey · multiple-choice questions · question generation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.lrec-main.297/">Clue-Instruct: Text-Based Clue Generation for Educational Crossword Puzzles</a></h2>
+<p class="meta">Andrea Zugarini, Kamyar Zeinalipour, Surya Sai Kadali, Marco Maggini, Marco Gori, Leonardo Rigutini · COLING 2024 · Main · long</p>
+<p>Proposes a method that retrieves informative Wikipedia content tied to keywords and uses Large Language Models to generate less cryptic, factual clues for educational crossword puzzles. The result is Clue-Instruct, a dataset of 44,075 unique examples, each pairing a text and keyword with three distinct clues, used to train LLMs whose clue quality is supported by human and automatic evaluations.</p>
+<p lang="zh">提出一种方法：检索与关键词相关的维基百科内容，再用 LLM 生成更直白、更重事实的教育类填字游戏提示语。由此构建 Clue-Instruct 数据集，包含 44,075 条样例，每条把一段文本和一个关键词配上三条不同的提示；用它训练的 LLM 在人工和自动评估中都显示出较好的提示质量。</p>
+<p class="tags">clue generation · crossword puzzles · LLM · dataset</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.naacl-long.220/">Pedagogically Aligned Objectives Create Reliable Automatic Cloze Tests</a></h2>
+<p class="meta">Brian Ondov, Kush Attal, Dina Demner-Fushman · NAACL 2024 · Main · long</p>
+<p>Formulates the pedagogical objectives of plausibility, incorrectness and distinctiveness for cloze distractors as conditional distributions from language models, and presents an unsupervised, interpretable method that jointly optimizes distractor sets. In tests with human participants, the resulting cloze tests correlate more strongly with teacher-created comprehension tests than the state-of-the-art neural method and are more internally consistent.</p>
+<p lang="zh">将完形填空干扰项应满足的教学目标——合理性、错误性和区分性——表述为语言模型的条件分布，并提出一种无监督、可解释的方法来联合优化干扰项集合。在有人类被试参与的测试中，所生成的完形测验与教师编制的阅读理解测验相关性更强，且内部一致性高于当时最先进的神经方法。</p>
+<p class="tags">cloze test · distractor generation · masked language models · test reliability</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.acl-long.489/">M^3AV: A Multimodal, Multigenre, and Multipurpose Audio-Visual Academic Lecture Dataset</a></h2>
+<p class="meta">Zhe Chen, Heyang Liu, Wenyi Yu, Guangzhi Sun, Hongcheng Liu, Ji Wu, Chao Zhang, Yu Wang et al. · ACL 2024 · Main · long</p>
+<p>Introduces M3AV, a multimodal, multigenre and multipurpose audio-visual dataset of almost 367 hours of academic lectures from five sources covering computer science, mathematics, and medical and biology topics. High-quality human annotations of slide text and spoken words, especially named entities, support both recognition and understanding tasks. Evaluations on contextual speech recognition, speech synthesis, and slide and script generation show the dataset is challenging.</p>
+<p lang="zh">发布 M3AV，一个多模态、多体裁、多用途的学术讲座音视频数据集，含来自五个来源、近 367 小时的视频，覆盖计算机、数学以及医学与生物主题。数据集对幻灯片文字和讲话内容（尤其是命名实体）做了高质量人工标注，可支持识别与理解两类任务。在上下文语音识别、语音合成以及幻灯片与讲稿生成任务上的评测表明该数据集具有挑战性。</p>
+<p class="tags">lecture videos · multimodal dataset · speech recognition · slide generation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.acl-long.557/">SyllabusQA: A Course Logistics Question Answering Dataset</a></h2>
+<p class="meta">Nigel Fernandez, Alexander Scarlatos, Andrew Lan · ACL 2024 · Main · long</p>
+<p>Introduces SyllabusQA, an open-source dataset of 5,078 open-ended course-logistics question-answer pairs built from 63 real syllabi across 36 majors, and Fact-QA, a GPT-4-based metric for answer factuality. Benchmarks from LLM prompting to retrieval-augmented generation come close to humans on text-similarity metrics but still trail humans clearly in fact precision.</p>
+<p lang="zh">发布 SyllabusQA，一个开源数据集，包含来自 36 个专业、63 份真实课程大纲的 5,078 个开放式课程事务问答对，并提出基于 GPT-4 的答案事实性评测指标 Fact-QA。从 LLM prompting 到检索增强生成（RAG）的 baseline 在文本相似度指标上接近人类，但在事实精确度上仍明显落后于人类。</p>
+<p class="tags">question answering · dataset · course logistics · RAG · factuality evaluation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.emnlp-main.961/">StorySparkQA: Expert-Annotated QA Pairs with Real-World Knowledge for Children’s Story-Based Learning</a></h2>
+<p class="meta">Jiaju Chen, Yuxuan Lu, Shao Zhang, Bingsheng Yao, Yuanzhe Dong, Ying Xu, Yunyao Li, Qianwen Wang et al. · EMNLP 2024 · Main · long</p>
+<p>Designs a knowledge-graph-based annotation framework that captures how education experts think during interactive story reading, and uses it to build StorySparkQA, 5,868 expert-annotated QA pairs with real-world knowledge. Automated and human expert evaluations show that StorySparkQA helps models generate QA pairs targeting real-world knowledge beyond the story.</p>
+<p lang="zh">设计一个基于知识图谱的标注框架，记录教育专家在互动故事阅读中的思考过程，并据此构建 StorySparkQA，包含 5,868 个带真实世界知识的专家标注问答对。自动评估和专家评估表明，StorySparkQA 能帮助模型生成超出故事内容、面向真实世界知识的问答对。</p>
+<p class="tags">question generation · dataset · early childhood education · story reading</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.lrec-main.1207/">ReflectSumm: A Benchmark for Course Reflection Summarization</a></h2>
+<p class="meta">Yang Zhong, Mohamed Elaraby, Diane Litman, Ahmed Ashraf Butt, Muhsin Menekse · COLING 2024 · Main · long</p>
+<p>Introduces ReflectSumm, a summarization dataset of students&#39; reflective writing, designed for developing and evaluating summarization techniques in real-world settings with little training data, with implications for opinion summarization and education. The dataset covers diverse summarization tasks with detailed metadata, and extensive evaluations with several state-of-the-art baselines provide benchmarks for future research.</p>
+<p lang="zh">提出 ReflectSumm——针对学生课程反思写作的摘要数据集，用于在训练数据较少的真实场景中开发和评估摘要技术，对观点摘要和教育均有意义。数据集涵盖多种摘要任务并附有详细元数据，作者用多个最先进基线进行了大量评估，作为未来研究的基准。</p>
+<p class="tags">summarization · student reflections · dataset · benchmark</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.lrec-main.805/">Interpreting Themes from Educational Stories</a></h2>
+<p class="meta">Yigeng Zhang, Fabio Gonzalez, Thamar Solorio · COLING 2024 · Main · long</p>
+<p>Moves beyond literal machine reading comprehension to interpretive comprehension, focusing on inferring the themes of narrative texts. Introduces the first dataset for interpretive comprehension of educational narratives, with well-edited theme texts and human-annotated theme keywords at varying granularity across genres and cultural origins, and formulates several NLP tasks on it. Experiments with state-of-the-art methods show the task is challenging.</p>
+<p lang="zh">超越停留在字面理解的机器阅读理解，关注解释性理解，尤其是推断叙事文本的主题。提出首个面向教育类故事解释性理解的数据集，涵盖多种体裁和文化来源，配有精心编辑的主题文本和不同粒度的人工标注主题关键词，并在其上定义了多个 NLP 任务。基于最先进方法的实验表明该任务颇具挑战性。</p>
+<p class="tags">reading comprehension · theme inference · educational stories · dataset</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.lrec-main.808/">Introducing CQuAE : A New French Contextualised Question-Answering Corpus for the Education Domain</a></h2>
+<p class="meta">Thomas Gerald, Anne Vilnat, Sofiane Ettayeb, Louis Tamames, Patrick Paroubek · COLING 2024 · Main · long</p>
+<p>Presents CQuAE, a French contextualised question-answering corpus for the education domain that includes more demanding questions and answers grounded in vetted sources. The corpus is analyzed, and experiments show it is useful for training a retrieval-augmented generation system, with automatic evaluation confirmed by human evaluation.</p>
+<p lang="zh">发布 CQuAE：一个面向教育领域的法语情境化问答语料库，包含更具挑战性的问题，答案基于经过审核的来源。文章分析了该语料库，实验表明它可用于训练 retrieval-augmented generation 系统，自动评估结果也得到人工评估的印证。</p>
+<p class="tags">question answering · French · dataset · RAG</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.lrec-main.851/">Khan Academy Corpus: A Multilingual Corpus of Khan Academy Lectures</a></h2>
+<p class="meta">Dominika Ďurišková, Daniela Jurášová, Matúš Žilinec, Eduard Šubert, Ondřej Bojar · COLING 2024 · Main · long</p>
+<p>Presents the Khan Academy Corpus, 10122 hours in 87394 recordings of open-access lectures across 29 languages, about 43% of which (roughly 4,250 hours) have human-written subtitles covering 137 languages in total. With manual transcripts and translations, it is intended for building and evaluating multilingual speech recognition and translation systems across many subject areas.</p>
+<p lang="zh">发布 Khan Academy Corpus：共 87394 段录音、10122 小时的开放获取课程讲解，涵盖 29 种语言；其中约 43%（约 4,250 小时）带有人工字幕，共覆盖 137 种语言。语料附有人工转写和翻译，可用于构建和评估跨学科的多语言语音识别与翻译系统。</p>
+<p class="tags">corpus · Khan Academy · multilingual · speech recognition · machine translation</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3589334.3645623">KGQuiz: Evaluating the Generalization of Encoded Knowledge in Large Language Models</a></h2>
+<p class="meta">Yuyang Bai, Shangbin Feng, Vidhisha Balachandran, Zhaoxuan Tan, Shiqi Lou, Tianxing He, Yulia Tsvetkov · WWW 2024 · Main · long</p>
+<p>Proposes KGQuiz, a scalable benchmark built from knowledge triplets covering three knowledge domains and five tasks of increasing complexity (true-or-false, multiple-choice QA, blank filling, factual editing, open-ended generation). Evaluating 10 open-source and black-box LLMs shows strong performance on straightforward knowledge QA but significant difficulty when tasks require complex reasoning or domain-specific facts.</p>
+<p lang="zh">提出 KGQuiz：基于知识三元组构建的可扩展基准，覆盖三个知识领域和五种复杂度递增的任务（判断、选择题、填空、事实编辑、开放式知识生成）。对 10 个开源与闭源 LLM 的评测显示，它们在简单知识问答上表现出色，但在需要复杂推理或领域专门事实的任务上仍有明显困难。</p>
+<p class="tags">benchmark · LLM evaluation · knowledge generalization · knowledge graph</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3613904.3642587">Surgment: Segmentation-enabled Semantic Search and Creation of Visual Question and Feedback to Support Video-Based Surgery Learning</a></h2>
+<p class="meta">Jingying Wang, Haoran Tang, Taylor Kantor et al. · CHI 2024 · Main · long</p>
+<p>Presents Surgment, a system that helps expert surgeons create exercises with visual feedback from surgery recordings, powered by a few-shot SegGPT+SAM segmentation pipeline with 92% accuracy. Surgeons can retrieve frames of interest by sketching and design exercises targeting specific anatomical components; in a study with 11 surgeons, participants praised search-by-sketch and rated the image-based questions and feedback as highly educational.</p>
+<p lang="zh">提出Surgment系统，帮助外科专家基于手术录像创建带视觉反馈的练习题，其核心是准确率达92%的少样本分割流程（SegGPT+SAM）。外科医生可以通过草图检索感兴趣的画面，并围绕特定解剖结构设计练习；在11名外科医生参与的评估中，参与者高度认可“草图检索”方式，并认为生成的图像类问题与反馈具有很高的教学价值。</p>
+<p class="tags">surgical education · video-based learning · image segmentation · question generation · HCI</p>
+</article>
+<article>
+<h2><a href="https://openaccess.thecvf.com/content/CVPR2024/html/Wang_CoG-DQA_Chain-of-Guiding_Learning_with_Large_Language_Models_for_Diagram_Question_CVPR_2024_paper.html">CoG-DQA: Chain-of-Guiding Learning with Large Language Models for Diagram Question Answering</a></h2>
+<p class="meta">Shaowei Wang, Lingling Zhang, Longji Zhu, Tao Qin, Kim-Hui Yap, Xinyu Zhang, Jun Liu · CVPR 2024 · Main · long</p>
+<p>Introduces CoG-DQA, a framework in which LLMs guide diagram parsing tools through guiding chains, improving parsing precision and bringing in background knowledge for diagram question answering. Across four datasets it surpasses all comparison models, with an average accuracy gain of more than 5% and up to 11%.</p>
+<p lang="zh">提出 CoG-DQA 框架：由 LLM 通过“引导链”指导图表解析工具，提高图表解析精度并引入背景知识，用于图表问答（DQA）。在四个数据集上超过所有对比模型，平均准确率提升超过 5%，最高达 11%。</p>
+<p class="tags">diagram question answering · LLM · diagram parsing · visual question answering</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3613904.3642867">VIVID: Human-AI Collaborative Authoring of Vicarious Dialogues from Lecture Videos</a></h2>
+<p class="meta">Seulgi Choi, Hyewon Lee, Yoonjoo Lee, Juho Kim · CHI 2024 · Main · long</p>
+<p>Derives design guidelines from a workshop with eight educational experts and seven instructors and builds VIVID, a system where instructors collaborate with LLMs to turn monologue lecture scripts into pedagogical &quot;vicarious dialogues&quot;. A within-subjects study with 12 instructors shows VIVID helped them select and revise dialogues efficiently and author quality dialogues.</p>
+<p lang="zh">通过与 8 位教育专家和 7 位教师的设计工作坊总结设计准则，构建 VIVID：教师与 LLM 协作，把独白式讲课稿改写为有教学意义的“替代性对话”。一项 12 名教师参与的被试内研究表明，VIVID 帮助教师高效挑选和修改对话，支持撰写高质量对话。</p>
+<p class="tags">human-AI collaboration · LLM · vicarious dialogue · lecture videos · instructor tools</p>
+</article>
+<article>
+<h2><a href="https://openreview.net/forum?id=JRMSC08gSF">Hints-In-Browser: Benchmarking Language Models for Programming Feedback Generation</a></h2>
+<p class="meta">Nachiket Kotalwar, Alkis Gotovos, Adish Singla · NeurIPS 2024 · Main · long</p>
+<p>Benchmarks language models for programming feedback generation on quality, cost, time and data privacy, using in-browser inference to run models directly in the browser. A fine-tuning pipeline based on GPT-4-generated synthetic data boosts small models, and fine-tuned 4-bit quantized Llama3-8B and Phi3-3.8B running on WebLLM are shown to be effective on three Python programming datasets.</p>
+<p lang="zh">从质量、成本、时间和数据隐私多个维度对用于生成编程反馈的语言模型进行基准测试，核心思路是利用浏览器内推理直接在浏览器中运行模型。作者用 GPT-4 生成的合成数据构建微调流程来提升小模型，并在三个 Python 编程数据集上展示了经过微调、4-bit 量化的 Llama3-8B 和 Phi3-3.8B 在 WebLLM 上的效果。</p>
+<p class="tags">programming feedback · hint generation · in-browser inference · benchmark · data privacy</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.emnlp-main.889/">Let GPT be a Math Tutor: Teaching Math Word Problem Solvers with Customized Exercise Generation</a></h2>
+<p class="meta">Zhenwen Liang, Wenhao Yu, Tanmay Rajpurohit, Peter Clark, Xiangliang Zhang, Ashwin Kalyan · EMNLP 2023 · Main · long</p>
+<p>Distills math word problem solving from LLMs into smaller student models by letting GPT-3 act as a tutor that iteratively assesses the student model on a GPT-generated exercise book and trains it on tailored exercises, drawing on ideas like knowledge tracing and personalized learning. The resulting models beat LLMs such as GPT-3 and PaLM in accuracy on three benchmarks with far fewer parameters.</p>
+<p lang="zh">提出把 LLM 的数学应用题求解能力蒸馏到更小的学生模型中：让 GPT-3 充当数学导师，借鉴知识追踪和个性化学习等教育科学原则，迭代地在 GPT 生成的练习册上评估学生模型的学习状态，并用针对其弱点生成的练习进行训练。结果在三个基准上准确率超过 GPT-3、PaLM 等 LLM，且参数量少得多。</p>
+<p class="tags">math word problems · knowledge distillation · exercise generation · GPT-3</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.acl-long.337/">Using Neural Machine Translation for Generating Diverse Challenging Exercises for Language Learner</a></h2>
+<p class="meta">Frank Palma Gomez, Subhadarshi Panda, Michael Flor, Alla Rozovskaya · ACL 2023 · Main · long</p>
+<p>Proposes generating distractors for English cloze exercises via round-trip neural machine translation through 16 linguistically diverse pivot languages, aligning the original sentence with hundreds of round-trip translations. Typologically unrelated pivots yield more diverse distractors and better MT systems yield more challenging ones; a study with language learners shows the generated distractors are as difficult as expert-written gold distractors.</p>
+<p lang="zh">提出用往返神经机器翻译为英语完形填空题生成干扰项：把句子经 16 种语言差异较大的中间语言翻译回英语，再将原句与数百个往返译文对齐得到候选干扰项。类型学上差异大的中间语言带来更多样的干扰项，质量更高的 MT 系统产生更具挑战性的干扰项；学习者实验显示自动生成的干扰项与专家编写的干扰项难度相当。</p>
+<p class="tags">distractor generation · cloze exercises · machine translation · language learning</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.acl-long.729/">Distantly Supervised Course Concept Extraction in MOOCs with Academic Discipline</a></h2>
+<p class="meta">Mengying Lu, Yuquan Wang, Jifan Yu, Yexing Du, Lei Hou, Juanzi Li · ACL 2023 · Main · long</p>
+<p>Proposes DS-MOCE, a three-stage distantly supervised framework for extracting course concepts from MOOCs that uses pre-trained language models and discipline-embedding models with self-training to cope with noisy, incomplete dictionary-matched labels. Also releases an expert-labeled dataset spanning 20 academic disciplines; DS-MOCE beats state-of-the-art distantly supervised methods by 7% absolute F1.</p>
+<p lang="zh">提出 DS-MOCE：一个三阶段的远程监督框架，用于从 MOOC 中自动抽取课程概念，借助预训练语言模型和学科嵌入模型并结合自训练，以应对词典匹配标签的噪声和不完整问题。同时发布了覆盖 20 个学科的专家标注数据集；DS-MOCE 比现有最佳远程监督方法的 F1 绝对值高 7%。</p>
+<p class="tags">concept extraction · MOOCs · distant supervision · self-training</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.emnlp-main.731/">Enhancing Textbooks with Visuals from the Web for Improved Learning</a></h2>
+<p class="meta">Janvijay Singh, Vilém Zouhar, Mrinmaya Sachan · EMNLP 2023 · Main · long</p>
+<p>Investigates using vision-language models to automatically enhance textbooks with web images, framing retrieval and assignment of images as a text-image matching optimization problem over e-textbooks in math, science, social science and business. Crowd-sourced evaluation shows automatically assigned images are rated not far behind original textbook images, and that the exact optimization formulation matters; the dataset and image bank are released.</p>
+<p lang="zh">研究利用视觉-语言模型自动为教科书配上网络图片，将图片检索与分配建模为文本-图像匹配优化问题，数据涵盖数学、科学、社会科学和商科电子教科书。众包评估显示，自动分配的图片评分仅略低于教科书原图，且优化问题的具体建模方式影响明显；作者公开了教科书数据集及配套图库。</p>
+<p class="tags">textbooks · vision-language models · text-image matching · educational visuals</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3580305.3599827">From Human Days to Machine Seconds: Automatically Answering and Generating Machine Learning Final Exams</a></h2>
+<p class="meta">Iddo Drori, Sarah J. Zhang, Reece Shuttleworth, Sarah Zhang, Keith Tyser, Zad Chin, Pedro Lantigua, Saisamrit Surbehera et al. · KDD 2023 · Main · long</p>
+<p>Shows that large language models pass online machine learning final exams from top universities at a human level and generate new human-quality exam questions in seconds, using a curated benchmark of ML final exam questions with automatic checkers. A student survey finds machine-generated questions indistinguishable from human-written ones, and ablations with GPT-3, OPT, Codex and ChatGPT show few-shot learning performs best.</p>
+<p lang="zh">表明大语言模型能以人类水平通过顶尖高校公开的机器学习期末考试，并在数秒内生成与人工质量相当的新试题；作者整理了带自动判分器的机器学习期末考试题基准。学生调查显示机器生成题目与人工题目难以区分；基于 GPT-3、OPT、Codex 和 ChatGPT 的消融实验表明少样本学习效果最好。</p>
+<p class="tags">exam question generation · LLM · benchmark · few-shot learning · machine learning courses</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3544548.3580957">ReadingQuizMaker: A Human-NLP Collaborative System that Supports Instructors to Design High-Quality Reading Quiz Questions</a></h2>
+<p class="meta">Xinyi Lu, Simin Fan, Jessica Houghton, Lu Wang, Xu Wang · CHI 2023 · Main · long</p>
+<p>Presents ReadingQuizMaker, a human-NLP collaborative system that fits instructors&#39; natural workflow for writing reading quiz questions and lets them decide when and which NLP models to use, choose model inputs and edit outputs. In an evaluation, instructors rated the resulting questions comparable to their own past quizzes and strongly preferred this human-AI teaming over editing automatically generated questions, underscoring the value of user control and immediate previews of AI output.</p>
+<p lang="zh">提出 ReadingQuizMaker，一个人与 NLP 协作的系统，贴合教师编写阅读测验题的自然流程，让教师自主决定何时使用哪个 NLP 模型、选择模型输入并编辑输出。评估中，教师认为生成的题目与自己以往的测验质量相当，并且相比直接编辑自动生成的题目，更偏好这种人机协作方式；结果说明了给予用户控制权和即时预览 AI 结果的重要性。</p>
+<p class="tags">question generation · human-AI collaboration · reading quizzes · instructor tools</p>
+</article>
+<article>
+<h2><a href="https://openaccess.thecvf.com/content/CVPR2023/html/Gupta_Class_Prototypes_Based_Contrastive_Learning_for_Classifying_Multi-Label_and_Fine-Grained_CVPR_2023_paper.html">Class Prototypes Based Contrastive Learning for Classifying Multi-Label and Fine-Grained Educational Videos</a></h2>
+<p class="meta">Rohit Gupta, Anirban Roy, Claire Christensen, Sujeong Kim, Sarah Gerard, Madeline Cincebeaux, Ajay Divakaran, Todd Grindal, Mubarak Shah · CVPR 2023 · Main · long</p>
+<p>Frames detecting early-childhood literacy and math content in online videos as fine-grained multi-label classification over Common Core-based codes, and proposes a class-prototype-based supervised contrastive learning approach with a multimodal transformer over visual and audio cues. Introduces APPROVE, 193 hours of expert-annotated YouTube videos with 19 classes; the method outperforms strong baselines on APPROVE, Youtube-8M and COIN.</p>
+<p lang="zh">将在线视频中早期儿童读写与数学教育内容的检测表述为基于 Common Core 标准子类的细粒度多标签分类问题，提出基于类原型的监督对比学习方法，并用多模态 transformer 融合视觉与音频线索。发布 APPROVE 数据集（193 小时、19 类、专家标注的 YouTube 视频）；方法在 APPROVE、Youtube-8M 和 COIN 上均优于强基线。</p>
+<p class="tags">educational video classification · contrastive learning · multimodal transformer · early childhood · APPROVE</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3544548.3581525">Colaroid: A Literate Programming Approach for Authoring Explorable Multi-Stage Tutorials</a></h2>
+<p class="meta">April Yi Wang, Andrew Head, Ashley Ge Zhang, Steve Oney, Christopher Brooks · CHI 2023 · Main · long</p>
+<p>Introduces Colaroid, an interactive authoring tool for multi-stage programming tutorials built as augmented computational notebooks: each snippet is a project snapshot with highlighted code differences, full source context, and the option to load any stage in a linked IDE. Two laboratory studies show it makes such tutorials easy to create and benefits readers compared with video and web-based tutorials.</p>
+<p lang="zh">介绍 Colaroid，一款用于编写多阶段编程教程的交互式工具，教程以增强型计算笔记本的形式呈现：每个代码片段都是项目的一个快照，高亮代码差异、提供完整源码上下文，并可在关联的 IDE 中加载任意阶段进行修改。两项实验室研究表明，它让多阶段教程更易编写，对读者而言也优于视频和网页教程。</p>
+<p class="tags">programming tutorials · authoring tool · computational notebooks · literate programming</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3491102.3502087">Promptiverse: Scalable Generation of Scaffolding Prompts Through Human-AI Hybrid Knowledge Graph Annotation</a></h2>
+<p class="meta">Yoonjoo Lee, John Joon Young Chung, Tae Soo Kim, Jean Y. Song, Juho Kim · CHI 2022 · Main · long</p>
+<p>Introduces Promptiverse, which generates diverse multi-turn scaffolding prompts for instructional videos at scale by traversing knowledge graphs, together with Grannotate, a hybrid human-AI tool for building those graphs. In a study with 24 participants, it produced 40 times more prompts of comparable quality and higher diversity than hand-designed prompts.</p>
+<p lang="zh">提出 Promptiverse，通过遍历知识图谱为教学视频大规模生成多样的多轮支架式提示（scaffolding prompts），并配套人机混合的知识图谱标注工具 Grannotate。在 24 名参与者的研究中，生成的同等质量提示数量是手工设计的 40 倍，且多样性更高。</p>
+<p class="tags">scaffolding prompts · knowledge graph · instructional videos · human-AI annotation</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3447548.3467347">DisenQNet: Disentangled Representation Learning for Educational Questions</a></h2>
+<p class="meta">Zhenya Huang, Xin Lin, Hao Wang, Qi Liu, Enhong Chen, Jianhui Ma, Yu Su, Wei Tong · KDD 2021 · Main · long</p>
+<p>Proposes DisenQNet, an unsupervised model that splits an educational question&#39;s representation into a concept representation and an individual representation, using three self-supervised mutual-information estimators on a large unlabeled question corpus. DisenQNet+ transfers this knowledge to labeled questions in specific applications by maximizing mutual information. Experiments on real-world datasets show meaningful disentangled representations and gains on downstream applications such as difficulty estimation.</p>
+<p lang="zh">提出无监督模型 DisenQNet，把教育题目的表示解耦为反映知识概念含义的概念表示和保留题目自身特点的个体表示，方法是在大规模无标注题库上用三个自监督互信息估计器进行学习。增强版 DisenQNet+ 通过最大化互信息，把无标注题目中学到的表示知识迁移到具体应用的有标注题目上。真实数据集实验表明其表示有效且有意义，并能提升难度估计等下游任务表现。</p>
+<p class="tags">question representation · disentangled representation · self-supervised learning · mutual information</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3442381.3449892">Quiz-Style Question Generation for News Stories</a></h2>
+<p class="meta">Ádám D. Lelkes, Vinh Q. Tran, Cong Yu · WWW 2021 · Main · long</p>
+<p>Formulates quiz-style multiple-choice question generation for news as question-answer generation and distractor generation, and releases NewsQuizQA with 20K human-written QA pairs from 5K news summaries. PEGASUS- and T5-based models beat strong baselines on automated metrics and human ratings, and a two-month Google Surveys deployment found users considered the quizzes educational and enjoyable.</p>
+<p lang="zh">把新闻测验式选择题生成拆分为问答生成（QAG）和干扰项生成（DG）两个 seq2seq 任务，并发布 NewsQuizQA 数据集（来自 5K 篇新闻摘要的 20K 条人工问答对）。基于 PEGASUS 和 T5 的模型在自动指标和人工评价上均优于强基线；在 Google Surveys 上两个月的真实部署中，用户普遍认为题目有教育意义且有趣。</p>
+<p class="tags">question generation · distractor generation · news · T5 · dataset</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3442381.3450088">Peer Grading the Peer Reviews: A Dual-Role Approach for Lightening the Scholarly Paper Review Process</a></h2>
+<p class="meta">Ines Arous, Jie Yang, Mourad Khayati, Philippe Cudré-Mauroux · WWW 2021 · Main · long</p>
+<p>Proposes a human-AI approach in which reviewers anonymously grade each other&#39;s reviews on conformity criteria such as justification and objectivity, combined with a Bayesian framework that also learns from historical reviews and decisions while accounting for grading reliability. A large-scale crowdsourced study shows it outperforms machine learning or review grades alone and can be integrated into existing peer review systems.</p>
+<p lang="zh">提出一种人机结合方法：审稿人匿名互评彼此审稿意见在论证充分性、客观性等规范性标准上的表现，并用贝叶斯框架结合会议的历史审稿与决定、同时考虑评分可靠性来估计审稿规范性。大规模众包研究表明，该方法优于单独使用机器学习或互评分数，且易于接入现有审稿系统。</p>
+<p class="tags">peer grading · peer review · Bayesian model · crowdsourcing</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v35i14.17553">EQG-RACE: Examination-Type Question Generation</a></h2>
+<p class="meta">Xin Jia, Wenjie Zhou, Xu Sun, Yunfang Wu · AAAI 2021 · Main · long</p>
+<p>Proposes EQG-RACE, an approach for generating exam-like questions from a dataset extracted from RACE rather than Web-sourced data such as SQuAD. It uses a Rough Answer and Key Sentence Tagging scheme to enrich inputs and an Answer-guided Graph Convolutional Network (AG-GCN) to capture inter- and intra-sentence structure, achieving state-of-the-art results and setting a new QG benchmark.</p>
+<p lang="zh">提出 EQG-RACE，基于从 RACE 中提取的数据集生成考试风格的题目，以替代 SQuAD 等网络来源的数据。方法用粗略答案与关键句标注方案增强输入表示，并设计答案引导的图卷积网络（AG-GCN）捕捉句间与句内结构关系，取得 SOTA 表现，为问题生成研究提供了新基准。</p>
+<p class="tags">question generation · RACE · graph convolutional network · reading comprehension</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v35i5.16559">Knowledge-Driven Distractor Generation for Cloze-Style Multiple Choice Questions</a></h2>
+<p class="meta">Siyu Ren, Kenny Q. Zhu · AAAI 2021 · Main · long</p>
+<p>Proposes a configurable framework for generating distractors for open-domain cloze-style multiple-choice questions, using a general-purpose knowledge base to build a small candidate set and a feature-rich learning-to-rank model to pick plausible and reliable distractors. On a new dataset spanning four domains, it outperforms previous methods in both automatic and human evaluation, and the dataset can serve as a benchmark for distractor generation.</p>
+<p lang="zh">提出一个可配置框架，为开放领域完形填空式选择题自动生成干扰项：利用通用知识库构建小规模候选集，再用特征丰富的排序学习模型挑选既合理又可靠的干扰项。在覆盖四个领域的新数据集上，该框架在自动评测和人工评测中均优于以往方法，该数据集也可作为干扰项生成研究的基准。</p>
+<p class="tags">distractor generation · multiple-choice questions · knowledge base · learning to rank</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1109/icdm51629.2021.00032">STAN: Adversarial Network for Cross-domain Question Difficulty Prediction</a></h2>
+<p class="meta">Ye Huang, Wei Huang, Shiwei Tong, Zhenya Huang, Qi Liu, Enhong Chen, Jianhui Ma, Liang Wan, Shijin Wang · ICDM 2021 · Main · long</p>
+<p>Proposes STAN (Stimulus and Task difficulty-based Adversarial Network) for cross-course question difficulty prediction, treating each course as a domain and modeling difficulty through stimulus (comprehending the question) and task (generating a response) difficulty. It aligns source and target difficulty distributions with conditional adversarial learning using readability-enhanced pseudo-labels plus density-based sampling, significantly improving accuracy over state-of-the-art methods on real question data from multiple courses.</p>
+<p lang="zh">提出 STAN（基于刺激难度与任务难度的对抗网络），用于跨课程的题目难度预测：把每门课程视为一个领域，并从“理解题目”（刺激难度）和“生成作答”（任务难度）两个角度建模难度。方法通过带可读性增强伪标签的条件对抗学习对齐源域与目标域的难度分布，并结合基于密度估计的采样；在多门课程的真实题目数据上，准确率显著优于最先进方法。</p>
+<p class="tags">question difficulty prediction · domain adaptation · adversarial learning · pseudo-labels</p>
+</article>
+<article>
+<h2><a href="https://proceedings.neurips.cc//paper_files/paper/2020/hash/fd9dd764a6f1d73f4340d570804eacc4-Abstract.html">Synthesizing Tasks for Block-based Programming</a></h2>
+<p class="meta">Umair Ahmed, Maria Christakis, Aleksandr Efremov, Nigel Fernandez, Ahana Ghosh, Abhik Roychoudhury, Adish Singla · NeurIPS 2020 · Main · long</p>
+<p>Formalizes synthesizing new block-based visual programming tasks that are conceptually similar but visually different from a reference task. Since mapping tasks to solution codes is highly discontinuous, the algorithm mutates the reference solution code and then uses symbolic execution guided by Monte Carlo Tree Search (MCTS) to produce new visual tasks. Empirical evaluation and a user study on Code.org&#39;s Hour of Code: Classic Maze and CodeHS.com&#39;s Intro to Programming with Karel show its effectiveness.</p>
+<p lang="zh">形式化地定义了“合成块式可视化编程任务”问题：生成与参考任务概念相似但视觉不同的新练习。由于任务到解答代码的映射高度不连续，算法先变异参考解答代码，再在符号执行树上用蒙特卡洛树搜索（MCTS）引导生成新的可视化任务。在 Code.org 的 Hour of Code: Classic Maze 和 CodeHS.com 的 Intro to Programming with Karel 任务上，实证评估和用户研究验证了其有效性。</p>
+<p class="tags">task synthesis · block-based programming · symbolic execution · MCTS · K-12</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3366423.3380240">Improving Learning Outcomes with Gaze Tracking and Automatic Question Generation</a></h2>
+<p class="meta">Rohail Syed, Kevyn Collins-Thompson, Paul N. Bennett, Mengqiu Teng, Shane Williams, Wendy W. Tay, Shamsi Iqbal · WWW 2020 · Main · long</p>
+<p>Investigates interactive reading that combines automatic question generation with gaze tracking, presenting adjunct questions after readers attend to passages based on their gaze behavior, and compares manually written questions with AQG-generated ones. It also examines gaze and reading patterns indicating low vs. high learning in short- and long-term (one-week follow-up) settings, and shows AQG-generated adjunct questions are promising for scaling to diverse reading material.</p>
+<p lang="zh">研究结合自动出题（AQG）与眼动追踪的交互式阅读：根据读者的注视行为，在其读完段落后呈现附加问题，并比较人工编写与 AQG 生成问题的效果。研究还分析了短期和长期（一周后跟踪）情境下高/低学习效果对应的眼动与阅读模式，表明 AQG 生成的附加问题有望低成本推广到各类阅读材料。</p>
+<p class="tags">automatic question generation · gaze tracking · reading comprehension · adjunct questions</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3366423.3380099">Crowd Teaching with Imperfect Labels</a></h2>
+<p class="meta">Yao Zhou, Arun Reddy Nelakurthi, Ross Maciejewski, Wei Fan, Jingrui He · WWW 2020 · Main · long</p>
+<p>Proposes an interactive teaching framework that uses visual explanations to teach amateur crowd workers and gauge their confidence, assuming neither the teacher nor the workers are perfect. Through repeated interactions, the teacher teaches with an empirical risk minimizer learned from an imperfect labeled set, while workers, modeled with forgetting and item-dependent learning rates, return labels and confidence levels, improving both. Experiments on multiple real-world image and text datasets demonstrate the framework&#39;s performance.</p>
+<p lang="zh">提出一个交互式教学框架，利用可视化解释来教业余众包标注者，同时评估他们的置信度，并假设教师和标注者都不完美。在多轮交互中，教师用从不完美标注集上学到的经验风险最小化器进行教学，标注者（被建模为存在遗忘、学习速率取决于教学样本难度）则反馈标签和置信度，使双方共同提升。多个真实图像和文本数据集上的实验验证了框架的效果。</p>
+<p class="tags">machine teaching · crowdsourcing · imperfect labels · visual explanations</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v34i05.6522">Co-Attention Hierarchical Network: Generating Coherent Long Distractors for Reading Comprehension</a></h2>
+<p class="meta">Xiaorui Zhou, Senlin Luo, Yunfang Wu · AAAI 2020 · Main · long</p>
+<p>Proposes a co-attention hierarchical network for generating sentence-level distractors in reading comprehension. Co-attention models article-question interactions so distractors fit the question context, and a semantic similarity loss keeps them relevant to the article. It achieves state-of-the-art automatic metrics, and human evaluation finds its distractors more coherent and more educative than baselines.</p>
+<p lang="zh">提出一种协同注意力层次网络，用于为阅读理解生成句子级干扰项。协同注意力建模文章与问题之间的交互，使干扰项贴合问题语境；语义相似度损失则让干扰项与文章更相关。模型在自动指标上达到最优，人工评价也认为其干扰项比基线更连贯、更有教育价值。</p>
+<p class="tags">distractor generation · reading comprehension · co-attention · Seq2Seq</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3313831.3376882">QMaps: Engaging Students in Voluntary Question Generation and Linking</a></h2>
+<p class="meta">Iman YeckehZaare, Tirdad Barghi, Paul Resnick · CHI 2020 · Main · long</p>
+<p>Designs and deploys QMap, a collaborative process in which students write multiple-choice questions and link them by prerequisite knowledge in a shared concept-map-like view. In a four-month study with 19 undergraduates, students voluntarily created 992 good questions and 1,255 meaningful links, and the paper reports the technical and social design features that sustained their motivation.</p>
+<p lang="zh">设计并部署 QMap：学生协作编写多选题，并在一张类似概念图的共享图中按先修知识关系把题目连接起来。在为期四个月、19 名本科生参与的研究中，学生自愿创建了 992 道优质题目和 1,255 条有意义的连接，文章总结了维持学生动机的技术与社交设计特征。</p>
+<p class="tags">student-generated questions · concept maps · collaborative learning · motivation</p>
+</article>
+<article>
+<h2><a href="https://openaccess.thecvf.com/content_CVPR_2020/html/Li_Screencast_Tutorial_Video_Understanding_CVPR_2020_paper.html">Screencast Tutorial Video Understanding</a></h2>
+<p class="meta">Kunpeng Li, Chen Fang, Zhaowen Wang, Seokhwan Kim, Hailin Jin, Yun Fu · CVPR 2020 · Main · long</p>
+<p>Proposes visual understanding of screencast software tutorials as a new computer vision problem and collects a dataset of Adobe Photoshop video tutorials with low- and high-level semantic labels. A bottom-up pipeline detects key events with object detection and domain-specific visual cues, segments videos into clips, and uses visual cue reasoning for video retrieval and captioning. Evaluations show the pipeline is effective.</p>
+<p lang="zh">将软件录屏教程的视觉理解提出为计算机视觉新问题，并构建了带低层和高层语义标注的 Adobe Photoshop 视频教程数据集。自底向上的流程用目标检测和领域视觉线索检测关键事件、切分视频片段，再用视觉线索推理完成视频检索和视频描述。评估表明该流程有效。</p>
+<p class="tags">video understanding · screencast tutorials · dataset · video captioning</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3292500.3330900">QuesNet: A Unified Representation for Heterogeneous Test Questions</a></h2>
+<p class="meta">Yu Yin, Qi Liu, Zhenya Huang, Enhong Chen, Wei Tong, Shijin Wang, Yu Su · KDD 2019 · Main · long</p>
+<p>Proposes QuesNet, a pre-training method that aggregates heterogeneous test question inputs (text, images, side information) into a unified representation. A two-level hierarchical unsupervised pre-training uses a holed language model objective for low-level linguistic features and a domain-oriented objective for high-level logic and knowledge. Experiments on large-scale real-world question data show its effectiveness for question understanding and fine-tuning on many question-based tasks.</p>
+<p lang="zh">提出 QuesNet 预训练方法，将测试题的异构输入（文本、图像、辅助信息）聚合为统一表示。其两级层次化无监督预训练用“带洞语言模型”目标提取低层语言特征，用面向领域的目标学习高层逻辑与知识。在大规模真实题目数据上的实验表明它在题目理解及多种基于题目的下游任务微调上均有效。</p>
+<p class="tags">question representation · pre-training · heterogeneous data · test questions</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v33i01.33017168">A Multi-Agent Communication Framework for Question-Worthy Phrase Extraction and Question Generation</a></h2>
+<p class="meta">Siyuan Wang, Zhongyu Wei, Zhihao Fan, Yang Liu, Xuanjing Huang · AAAI 2019 · Main · long</p>
+<p>Proposes first identifying question-worthy phrases in a text and then generating questions with their help, using a multi-agent communication framework in which phrase extraction and question generation are two agents learned jointly via message passing. Experiments show the extracted phrases improve question generation, and the system can extract multiple question-worthy phrases to generate multiple questions.</p>
+<p lang="zh">提出先识别文本中值得提问的短语，再借助这些短语生成问题。方法采用多智能体通信框架，把短语抽取和问题生成视为两个智能体，通过消息传递机制同时学习。实验表明抽取出的短语能提升问题生成效果，且系统可抽取多个短语并相应生成多个问题。</p>
+<p class="tags">question generation · phrase extraction · multi-agent communication · reading comprehension</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v33i01.33016423">Generating Distractors for Reading Comprehension Questions from Real Examinations</a></h2>
+<p class="meta">Yifan Gao, Lidong Bing, Piji Li, Irwin King, Michael R. Lyu · AAAI 2019 · Main · long</p>
+<p>Generates longer, semantically rich distractors for multiple-choice reading comprehension questions from real exams, given the article, question and correct option. Proposes a hierarchical encoder-decoder with dynamic attention (combining sentence- and word-level attention) and static attention that steers away from irrelevant or answer-supporting sentences. It outperforms strong baselines on the first distractor generation dataset of real exam questions, and humans find its distractors more confusing.</p>
+<p lang="zh">针对真实考试中的阅读理解选择题，在给定文章、问题和正确选项的情况下生成更长、语义更丰富的干扰项。提出分层 encoder-decoder 框架，结合动态注意力（融合句子级和词级注意力）与静态注意力（避免关注与问题无关或支持正确答案的句子）。在首个真实考题干扰项生成数据集上优于强基线，人工评估显示其干扰项更具迷惑性。</p>
+<p class="tags">distractor generation · reading comprehension · multiple-choice questions · attention</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3219819.3219960">Finding Similar Exercises in Online Education Systems</a></h2>
+<p class="meta">Qi Liu, Zai Huang, Zhenya Huang, Chuanren Liu, Enhong Chen, Yu Su, Guoping Hu · KDD 2018 · Main · long</p>
+<p>Proposes MANN, a Multimodal Attention-based Neural Network for finding similar exercises in large-scale online education systems from their texts, images and knowledge concepts. A CNN encodes images, an attention-based LSTM learns a unified multimodal representation with text-image and text-concept attention, a Similarity Attention compares exercise pairs, and pairwise training returns similar exercises; real-world experiments validate its effectiveness and interpretability.</p>
+<p lang="zh">提出多模态注意力神经网络 MANN，基于习题的文本、图片和知识点，在大规模在线教育系统中寻找相似习题。方法用 CNN 编码图片，用带注意力的 LSTM 学习统一的多模态表示（分别建模文本-图片、文本-知识点的关联），再用 Similarity Attention 衡量习题对中的相似部分，并以成对训练返回相似习题；真实数据实验验证了其有效性和可解释性。</p>
+<p class="tags">similar exercise retrieval · multimodal · attention · LSTM</p>
+</article>
+<article>
+<h2><a href="https://openaccess.thecvf.com/content_cvpr_2018/html/Li_Textbook_Question_Answering_CVPR_2018_paper.html">Textbook Question Answering Under Instructor Guidance With Memory Networks</a></h2>
+<p class="meta">Juzheng Li, Hang Su, Jun Zhu, Siyu Wang, Bo Zhang · CVPR 2018 · Main · long</p>
+<p>Proposes Instructor Guidance with Memory Networks (IGMN) for Textbook Question Answering, which answers by finding contradictions between candidate answers and the multimodal context. A Contradiction Entity-Relationship Graph (CERG) extends contradictions from passage to essay level as guidance, and memory networks with attention reason over the multimodal input; it outperforms the state of the art on the TQA dataset.</p>
+<p lang="zh">针对教科书问答 (TQA) 提出 Instructor Guidance with Memory Networks (IGMN)：通过寻找候选答案与多模态上下文之间的矛盾来作答。构建矛盾实体关系图 (CERG)，把段落级矛盾扩展到整篇文章层面作为“指导”，再用记忆网络和注意力机制对多模态输入联合推理；在 TQA 数据集上优于现有最佳方法。</p>
+<p class="tags">textbook question answering · memory networks · multimodal reasoning · TQA</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3097983.3098187">Semi-Supervised Techniques for Mining Learning Outcomes and Prerequisites</a></h2>
+<p class="meta">Igor Labutov, Yun Huang, Peter Brusilovsky, Daqing He · KDD 2017 · Main · long</p>
+<p>Addresses identifying outcome and prerequisite concepts in educational content by using textbooks as distant supervision, learning a model that generalizes to arbitrary web documents without expert annotation. It improves over baselines on six textbooks, especially with little or no ground-truth labels, and helps identify prerequisite documents for adaptive content recommendation toward a &quot;web as a textbook&quot;.</p>
+<p lang="zh">研究如何识别教育内容中的学习目标概念与先修概念：以教科书作为远程监督来源，训练出无需专家标注、可泛化到任意网页文档的模型。在六本教科书上，该方法优于多种基线，尤其是在几乎没有真实标签时；它还可用于为自适应内容推荐识别先修文档，迈向“把网络变成教科书”的愿景。</p>
+<p class="tags">prerequisite mining · distant supervision · semi-supervised learning · content recommendation</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3123266.3123406">A Novel System for Visual Navigation of Educational Videos Using Multimodal Cues</a></h2>
+<p class="meta">Baoquan Zhao, Shujin Lin, Xiaonan Luo, Songhua Xu, Ruomei Wang · ACM MM 2017 · Main · long</p>
+<p>Proposes a visual navigation system for long open educational videos that integrates multimodal cues from the visual, audio and textual channels and presents them through interactive visualization components. Users can explore content at multiple levels of detail to find what interests them, and experiments and comparisons with earlier studies show the system is effective.</p>
+<p lang="zh">提出一个面向冗长开放教育视频的可视化导航系统，整合视频画面、音频和文本三个通道的多模态线索，并通过一系列交互式可视化组件呈现。用户可在多个细节层次上浏览内容、快速找到感兴趣的部分；实验及与已有研究的比较表明该系统有效。</p>
+<p class="tags">educational videos · video navigation · multimodal cues · visualization · MOOCs</p>
+</article>
+<article>
+<h2><a href="https://openaccess.thecvf.com/content_cvpr_2017/html/Kembhavi_Are_You_Smarter_CVPR_2017_paper.html">Are You Smarter Than a Sixth Grader? Textbook Question Answering for Multimodal Machine Comprehension</a></h2>
+<p class="meta">Aniruddha Kembhavi, Minjoon Seo, Dustin Schwenk, Jonghyun Choi, Ali Farhadi, Hannaneh Hajishirzi · CVPR 2017 · Main · long</p>
+<p>Introduces the Multi-Modal Machine Comprehension (M3C) task and the Textbook Question Answering (TQA) dataset of 1,076 lessons and 26,260 multimodal questions from middle school science curricula. Many questions require complex parsing of text and diagrams plus reasoning, and extended state-of-the-art machine comprehension and VQA models do not perform well on TQA.</p>
+<p lang="zh">提出多模态机器阅读理解（M3C）任务和 Textbook Question Answering（TQA）数据集，包含来自初中科学课程的 1,076 节课和 26,260 道多模态题目。大量题目需要对文本和图表进行复杂解析与推理，扩展后的最先进阅读理解和 VQA 模型在 TQA 上表现不佳。</p>
+<p class="tags">textbook question answering · multimodal · dataset · science education · VQA</p>
+</article>
+<article>
+<h2><a href="https://proceedings.mlr.press/v48/hoiles16.html">Bounded Off-Policy Evaluation with Missing Data for Course Recommendation and Curriculum Design</a></h2>
+<p class="meta">William Hoiles, Mihaela van der Schaar · ICML 2016 · Main · long</p>
+<p>Presents algorithms for personalized course recommendation and curriculum design from logged student data, based on a regression estimator for contextual multi-armed bandits with a penalized variance term. Provides predictive performance guarantees via empirical Bernstein bounds, offers guidelines for adding expert domain knowledge, and evaluates the methods on undergraduate engineering data from a post-secondary institution.</p>
+<p lang="zh">基于带方差惩罚项的上下文多臂老虎机回归估计器，提出利用历史学生日志数据进行个性化课程推荐和课程体系设计的算法。作者用经验 Bernstein 界给出预测性能保证，提供融入专家领域知识的指导，并在一所高校的本科工程专业数据上进行了评估。</p>
+<p class="tags">course recommendation · off-policy evaluation · contextual bandits · curriculum design</p>
+</article>
+<article>
+<h2><a href="https://www.ijcai.org/Proceedings/16/Papers/524.pdf">Questimator: Generating Knowledge Assessments for Arbitrary Topics</a></h2>
+<p class="meta">Qi Guo, Chinmay Kulkarni, Aniket Kittur, Jeffrey P. Bigham, Emma Brunskill · IJCAI 2016 · Main · long</p>
+<p>Introduces Questimator, which generates multiple-choice questions for any Wikipedia topic by traversing the Wikipedia graph to rank related topics and using article text to form questions, answers and distractors. In a study with 833 Mechanical Turk participants, scores on its quizzes correlated well with scores on existing online quizzes, and its questions had comparable discriminatory power.</p>
+<p lang="zh">提出 Questimator：针对 Wikipedia 中的任意主题，遍历 Wikipedia 图谱找到并排序相关主题，再利用文章文本生成题干、答案和干扰项，自动生成选择题。在 833 名 Mechanical Turk 参与者的研究中，参与者在其生成测验上的得分与现有在线测验得分相关性良好，题目区分度也与现有测验相当。</p>
+<p class="tags">question generation · multiple-choice questions · Wikipedia · distractor generation · formative assessment</p>
+</article>
+<article>
+<h2><a href="https://www.ijcai.org/Proceedings/16/Papers/378.pdf">Dimensionally Guided Synthesis of Mathematical Word Problems</a></h2>
+<p class="meta">Ke Wang, Zhendong Su · IJCAI 2016 · Main · long</p>
+<p>Proposes a system that synthesizes textbook-like math word problems with adjustable difficulty by exploiting dimensional units: it first builds a dimensionally consistent equation and then turns the equation&#39;s expression tree into a story. Generates hundreds of valid problems per second, and in a study with 30 middle school students the generated problems were statistically indistinguishable from textbook problems.</p>
+<p lang="zh">提出一个利用量纲单位来合成数学应用题的系统：先构造量纲一致的方程，再把方程的表达式树转化为故事情境，生成的题目类似教材题、覆盖多种题型且难度可调。系统每秒可生成数百道有效题目；在 30 名初中生参与的研究中，生成题与教材题在统计上无法区分。</p>
+<p class="tags">math word problems · problem generation · dimensional analysis · middle school</p>
+</article>
+<article>
+<h2><a href="https://www.ijcai.org/Proceedings/15/Papers/060.pdf">Personalized Mathematical Word Problem Generation</a></h2>
+<p class="meta">Oleksandr Polozov, Eleanor O&#39;Rourke, Adam M. Smith, Luke Zettlemoyer, Sumit Gulwani, Zoran Popovic · IJCAI 2015 · Main · long</p>
+<p>Notes that word problems are a standard way to teach mathematical modeling in K-12 education, yet many students find them unengaging and harder than equivalent symbolic problems. Proposes generating personalized word problems from tutor and student requirements, using answer-set programming to synthesize a narrative and its mathematical model and then rendering it in natural language; human judges rated the generated problems about as solvable as textbook problems, though their language was slightly more artificial.</p>
+<p lang="zh">指出应用题是 K-12 中教授数学建模的常用方式，但许多学生觉得它枯燥，且比等价的符号题更难。作者提出根据教师和学生的需求生成个性化应用题：用回答集编程（answer-set programming）合成故事情节及其数学模型，再转写成自然语言；人工评审认为生成题目的可解性与教材题目相当，但语言略显生硬。</p>
+<p class="tags">word problem generation · personalization · answer-set programming · mathematics education</p>
+</article>
+<article>
+<h2><a href="https://www.ijcai.org/Proceedings/15/Papers/172.pdf">Automated Geometry Theorem Proving for Human-Readable Proofs</a></h2>
+<p class="meta">Ke Wang, Zhendong Su · IJCAI 2015 · Main · long</p>
+<p>Introduces iGeoTutor, a geometry proof system that generates human-readable elementary proofs using standard Euclidean axioms, unlike algebraic theorem provers whose proofs are hard for K-12 students to follow. On 77 problems, including ones unsolvable by other systems and from math competitions, it solves all but two in under two minutes each with more effective proof search. A pilot study with 12 high school students shows a clear benefit for learning geometry proofs.</p>
+<p lang="zh">提出几何证明系统 iGeoTutor，能够基于标准欧几里得公理生成人类可读的初等证明，而传统代数方法定理证明器生成的证明对 K-12 学生难以理解。在 77 道题（包括其他系统无法求解的题和数学竞赛题）上，它除两题外均能在两分钟内解出，证明搜索也更高效。对 12 名高中生的试点研究表明，它对学习几何证明有明显帮助。</p>
+<p class="tags">geometry theorem proving · intelligent tutoring · math education · K-12</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.acl-short.16/">KnowShiftQA: How Robust are RAG Systems when Textbook Knowledge Shifts in K-12 Education?</a></h2>
+<p class="meta">Tianshi Zheng, Weihan Li, Jiaxin Bai, Weiqi Wang, Yangqiu Song · ACL 2025 · Main · short</p>
+<p>Introduces KnowShiftQA, a K-12 question answering dataset of 3,005 questions across five subjects that simulates discrepancies between textbooks and LLM parametric knowledge through hypothetical knowledge updates to answers and source documents. Most RAG systems drop substantially in performance under these discrepancies, and questions that require integrating textbook context with parametric knowledge are especially hard for current LLMs.</p>
+<p lang="zh">提出 KnowShiftQA：一个包含五个学科 3,005 道题的 K-12 问答数据集，通过对答案和源文档施加假设性的知识更新，模拟教材知识与 LLM 参数知识之间的不一致。实验发现，大多数 RAG 系统在这种知识差异下性能大幅下降，而需要融合教材上下文与参数知识的问题对当前 LLM 尤其困难。</p>
+<p class="tags">RAG · question answering · K-12 textbooks · knowledge conflict · robustness</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3539618.3591937">A Mathematical Word Problem Generator with Structure Planning and Knowledge Enhancement</a></h2>
+<p class="meta">Longhu Qin, Jiayu Liu, Zhenya Huang, Kai Zhang, Qi Liu, Binbin Jin, Enhong Chen · SIGIR 2023 · Main · short</p>
+<p>Proposes MaPKG, a plan-then-generate model for math word problem generation that uses a dynamic planning module for sentence-level equation plans and a dual-attention mechanism for word-level generation, drawing on equation structure and external commonsense knowledge. On two MWP datasets it produces more solvable, high-quality and diverse problems.</p>
+<p lang="zh">提出 MaPKG，一个“先规划后生成”的数学应用题生成模型：用动态规划模块制定句子级的方程规划，并用双重注意力机制进行词级生成，融入方程结构表示和外部常识知识。在两个数学应用题数据集上，该模型生成的题目更可解、质量更高且更多样。</p>
+<p class="tags">math word problems · question generation · plan-then-generate · commonsense knowledge</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-emnlp.424/">SagE-QG: Skill-Aligned and Evidence-Grounded Educational Question Generation via Counterfactual Evidence Reinforcement Learning</a></h2>
+<p class="meta">Yuqiu Deng, Chaoli Zhang, Chenyu Liu, Xingjun Wei, Xinliang Zhou, Zhiguang Wang, Yanfeng Wang, Haoyang Li et al. · Findings of EMNLP 2026 · Findings</p>
+<p>Proposes SagE-QG, a question generation framework for reading-comprehension practice that aims to make each question target a specific comprehension skill and rely on the passage evidence an expert would use. It trains with reinforcement learning using rewards for answerability, skill alignment and similarity to human-written questions, plus a counterfactual evidence intervention that removes selected evidence to encourage grounding. On three reading-comprehension datasets it reports stronger educational quality, especially skill alignment and answerability, with competitive reference-based metrics.</p>
+<p lang="zh">提出 SagE-QG，一个面向阅读理解练习的题目生成框架，使每道题考查特定的阅读技能，并依据专家会使用的文本证据。它采用强化学习，奖励涵盖可回答性、技能对齐以及与人工题目的相似度，并通过反事实证据干预（移除部分证据）促使生成有据可依的题目。在三个阅读理解数据集上，其教育质量更好（尤其是技能对齐和可回答性），基于参考答案的指标也具有竞争力。</p>
+<p class="tags">question generation · reading comprehension · reinforcement learning · counterfactual evidence</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-aacl.93/">LecTrans: A Multimodal Translation Benchmark for Academic Lectures</a></h2>
+<p class="meta">Frederikus Hudi, Nina Nanakorn, Justin Vasselli, Yusuke Sakai, Hidetaka Kamigaito, Akihiro Tamura, Taro Watanabe · Findings of AACL 2026 · Findings</p>
+<p>Introduces LecTrans, a multimodal translation benchmark built from 383 hours of expert-taught online lectures, with transcripts, slides and an eight-language parallel evaluation subset (162 minutes, 17 subjects) of human-verified translations. Lecture translation is defined as transcript translation and slide translation. Text-only and multimodal baselines show that noisy transcripts, loosely aligned slide context and domain-specific content remain hard for current systems.</p>
+<p lang="zh">提出 LecTrans，一个基于 383 小时专家授课在线课程构建的多模态翻译基准，包含讲课转录文本、课件幻灯片，以及覆盖英语和七种目标语言的平行评测子集（162 分钟、17 个学科，译文经人工核验）。课程翻译被定义为转录文本翻译和幻灯片翻译两个任务。纯文本和多模态基线结果显示，有噪声的转录、与幻灯片的松散对齐和领域术语仍是现有系统的难点。</p>
+<p class="tags">machine translation · multimodal translation · lecture videos · benchmark</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-acl.614/">PedagogyBench: A Cognitive-Driven Benchmark for Multimodal Instructional Video Understanding</a></h2>
+<p class="meta">Xiaokang Jin, Jia Zhu, Jingjiang Liu, Yabing Shi, Jueqi Guan, Hao Chen, Pasquale De Meo · Findings of ACL 2026 · Findings</p>
+<p>Presents PedagogyBench, a multimodal benchmark for instructional video understanding built around a four-level cognitive pyramid with 20 fine-grained tasks, using pedagogy-driven segmentation and machine pre-annotation refined by experts, plus a Cognitive Fidelity Score (CFS). Tests on 12 multimodal LLMs show they do relatively well on discriminative tasks but degrade on higher-order pedagogical diagnosis, often relying on parametric memory rather than grounded visual perception.</p>
+<p lang="zh">提出 PedagogyBench，一个面向教学视频理解的多模态基准，按四层认知金字塔组织 20 个细粒度任务，采用教学驱动的视频切分和“机器预标注 + 专家修订”的构建流程，并提出认知保真度分数（CFS）。对 12 个多模态大模型的测试显示，它们在判别类任务上表现尚可，但在高阶教学诊断上明显下降，常依赖参数记忆而非基于画面的感知。</p>
+<p class="tags">benchmark · multimodal LLM · instructional video · pedagogical cognition</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-emnlp.2413/">KnowVis: Knowledge-Centric Visual Summarization for Video Lectures</a></h2>
+<p class="meta">Yi Xu, Yifan Hou, Xiaoyu Zhang · Findings of EMNLP 2026 · Findings</p>
+<p>Proposes KnowVis, which turns linear video lectures into visual summaries by extracting a concept map from multimodal video content to find threshold concepts, building structured knowledge units and synthesizing visuals. It also releases a dataset of 125 educational videos across 10 disciplines with 1,079 generated visual summaries. Automated evaluations and a human study show more accurate, clearer visuals than state-of-the-art baselines, lower cognitive load and better learning and retention.</p>
+<p lang="zh">提出 KnowVis 框架，把线性的视频讲座转化为视觉化摘要：先从多模态视频内容中抽取概念图以识别重要且有难度的门槛概念（threshold concepts），再构建结构化知识单元，最后生成视觉摘要。作者同时发布了涵盖 10 个学科的 125 个教学视频及 1,079 份生成的视觉摘要。自动评估和用户研究表明，与现有最优基线相比，KnowVis 生成的图像更准确清晰，能降低认知负荷并显著提升学习效果和知识保持。</p>
+<p class="tags">video lectures · visual summarization · concept map · cognitive load</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-emnlp.246/">MOSAIC: A Large-Scale Multimodal Open-Course Segmentation and Alignment Corpus in Chinese</a></h2>
+<p class="meta">Yuming Ai, Shuai Fan, Hua Xu, Fang Kong · Findings of EMNLP 2026 · Findings</p>
+<p>Introduces MOSAIC, a Chinese MOOC corpus for topic-guided lecture segmentation and video-slide alignment covering 179 courses and 14,942 videos, with a human-annotated gold set (MOSAIC-G), an automatic silver set (MOSAIC-S) and labels for non-topical parts such as openings and transitions. Also proposes DORA, a two-stage pipeline that refines topic outlines then jointly segments lectures and assigns topics; silver data improves local models and slides help knowledge-point extraction.</p>
+<p lang="zh">发布 MOSAIC：面向主题引导的课程视频切分与视频-课件对齐的中文 MOOC 语料库，覆盖 179 门课程、14,942 个视频，包含人工标注的金标准集 MOSAIC-G 与自动标注的银标准集 MOSAIC-S，并标出开场、过渡等非主题片段。同时提出两阶段流程 DORA：先细化主题大纲，再联合完成切分与主题分配；银标准数据能提升本地模型，课件有助于知识点抽取。</p>
+<p class="tags">MOOC · lecture segmentation · multimodal corpus · Chinese</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-emnlp.454/">SGA: Plug &amp; Play Geometric Verification for Educational Video Synthesis</a></h2>
+<p class="meta">Jhon Lopez, Carlos Hinojosa, Bernard Ghanem · Findings of EMNLP 2026 · Findings</p>
+<p>Proposes the Symbolic Geometric Agent (SGA), a plug-and-play module for code-based educational animation pipelines that partially executes LLM-generated Manim code to extract symbolic scene graphs and refines the code when it detects spatial conflicts such as occlusions, plus MVQS, a rendering-free spatial-integrity metric. On MMMC-Code, SGA reaches a peak MVQS of 73.11 with Code2Video and GPT-5.1 (a 16.1% relative gain) and improves MVQS in 7 of 8 configurations; human raters preferred it over the raw baseline in 84.4% of comparisons.</p>
+<p lang="zh">提出符号几何智能体 SGA，作为基于代码的教育动画生成流程的即插即用模块：部分执行 LLM 生成的 Manim 代码以提取符号场景图，在检测到遮挡等空间冲突时修正代码；同时提出无需渲染的空间完整性指标 MVQS。在 MMMC-Code 上，SGA 结合 Code2Video 与 GPT-5.1 的 MVQS 最高达 73.11（相对提升 16.1%），在 8 种配置中的 7 种上带来提升；人工评测中 84.4% 的比较更偏好 SGA。</p>
+<p class="tags">educational video · Manim · geometric verification · LLM code generation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-acl.1327/">Creating Grammar Teaching Material for Endangered Languages with Hybrid Grammar Induction</a></h2>
+<p class="meta">Sebastien Christian · Findings of ACL 2026 · Findings</p>
+<p>Presents HYGRAM, a hybrid grammar-induction method that combines typological priors, Bayesian inference, constrained LLM reasoning and retrieval from sparse corpora to generate topic-specific grammar lessons for endangered languages, working from a corpus of roughly 10 hours of fieldwork. Expert linguists judging lessons for six typologically diverse endangered languages found them coherent and practically useful, better when modest explanatory evidence is available.</p>
+<p lang="zh">提出 HYGRAM，一种混合语法归纳方法，结合类型学先验、贝叶斯推断、受约束的 LLM 推理以及对稀疏语料和描述性文献的检索，为濒危语言生成按主题划分的语法课，只需约 10 小时田野调查收集的小语料。语言学专家对六种类型多样的濒危语言生成的课程评估显示，课程连贯且实用，有少量解释性材料时质量更高。</p>
+<p class="tags">endangered languages · grammar induction · teaching material generation · low-resource NLP</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.findings-acl.586/">Generating Pedagogically Meaningful Visuals for Math Word Problems: A New Benchmark and Analysis of Text-to-Image Models</a></h2>
+<p class="meta">Junling Wang, Anna Rutkiewicz, April Wang, Mrinmaya Sachan · Findings of ACL 2025 · Findings</p>
+<p>Presents Math2Visual, a framework for generating pedagogically meaningful visuals from math word problem text, based on a visual language and design space grounded in interviews with math teachers. It builds an annotated dataset of 1,903 visuals, evaluates Text-to-Image (TTI) models against it, and shows that fine-tuning TTI models on the dataset improves educational visual generation; common failures include misrepresented mathematical relationships and missing visual elements.</p>
+<p lang="zh">提出 Math2Visual 框架，根据数学应用题文本自动生成具有教学意义的配图，其视觉语言和设计空间来自对数学教师的访谈。作者构建了包含 1,903 张图的标注数据集，评估了文生图（TTI）模型，并证明用该数据集微调 TTI 模型可改善教育配图生成；常见问题包括数学关系表达错误和遗漏关键视觉元素。</p>
+<p class="tags">math word problems · text-to-image · educational visuals · benchmark</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.findings-emnlp.365/">Beyond the Textual: Generating Coherent Visual Options for MCQs</a></h2>
+<p class="meta">Wanqiang Wang, Longzhu He, Wei Zheng · Findings of EMNLP 2025 · Findings</p>
+<p>Proposes Cross-modal Options Synthesis (CmOS), a framework for generating educational MCQs with visual (image) options, combining Multimodal Chain-of-Thought reasoning and Retrieval-Augmented Generation to produce semantically plausible, visually similar answers and distractors, plus a module that identifies content suited to visual options. Experiments show CmOS outperforms existing methods in content discrimination, question generation, and visual option generation across subjects and educational levels.</p>
+<p lang="zh">提出跨模态选项合成框架 CmOS，用于生成带图像选项的教育选择题：结合多模态思维链（MCoT）推理与检索增强生成（RAG），生成语义合理、视觉相似的正确答案与干扰项，并通过判别模块识别适合做成图像选项的内容。实验表明，CmOS 在内容判别、问题生成和图像选项生成上均优于现有方法，适用于不同学科与学段。</p>
+<p class="tags">MCQ generation · visual options · distractor generation · RAG · multimodal chain-of-thought</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.findings-ijcnlp.101/">Towards Multimodal Question Answering in Educational Domain</a></h2>
+<p class="meta">Himanshu Wadhwa, T Karthikeyan, Mausam, Manish Gupta · AACL 2025 · Findings</p>
+<p>Takes first steps toward a multimodal question answering tutor for students watching educational videos, releasing the EduVidQA dataset with 3,158 videos and 18,474 QA pairs. Identifies two key challenges: existing metrics do not correlate with human judgments, and training on a single gold answer can confuse models because student questions can be answered in many ways.</p>
+<p lang="zh">迈出构建多模态问答导师的第一步，为观看教学视频的学生解答问题，并发布包含 3,158 个视频和 18,474 对问答的 EduVidQA 数据集。指出两大挑战：现有评价指标与人工判断不相关；学生问题可有多种答法，只用单一标准答案训练会让模型变差。</p>
+<p class="tags">question answering · educational videos · multimodal · dataset</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.findings-emnlp.696/">MATHWELL: Generating Educational Math Word Problems Using Teacher Annotations</a></h2>
+<p class="meta">Bryan R Christ, Jonathan Kropko, Thomas Hartvigsen · Findings of EMNLP 2024 · Findings</p>
+<p>Has teachers evaluate LLM-generated K-8 math word problems, finding existing models and data often fail to be educationally appropriate, then uses these expert annotations to finetune a 70B model, MATHWELL, the first K-8 word problem generator targeted at educational appropriateness. Expert studies find MATHWELL&#39;s problems far more solvable, accurate and appropriate than public models, matching GPT-4&#39;s quality with more appropriate reading levels and no harmful questions.</p>
+<p lang="zh">先请教师评估 LLM 生成的 K-8 数学应用题，发现现有模型和数据常常不符合教学适切性；再用这些专家标注微调一个 70B 模型 MATHWELL，即首个以教学适切性为目标的 K-8 应用题生成器。专家评估显示，MATHWELL 生成的题目在可解性、准确性和适切性上远超公开模型，质量与 GPT-4 相当，阅读难度更适合 K-8 学生，且不生成有害题目。</p>
+<p class="tags">math word problems · question generation · LLM fine-tuning · K-8 · teacher annotations</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.findings-emnlp.323/">MathFish: Evaluating Language Model Math Reasoning via Grounding in Educational Curricula</a></h2>
+<p class="meta">Li Lucy, Tal August, Rose E Wang, Luca Soldaini, Courtney Allison, Kyle Lo · Findings of EMNLP 2024 · Findings</p>
+<p>Evaluates language models&#39; math abilities by whether they can discern the skills and concepts a math problem addresses, contributing ATC (385 fine-grained K-12 math standards from Achieve the Core) and MathFish (9.9K problems labeled with these standards). On tasks of verifying and tagging aligned standards, LMs struggle and predict labels close to but subtly different from ground truth, and LM-generated problems often do not fully align with the standards in prompts. Also categorizes GSM8k problems by standards to explain why some are harder for models.</p>
+<p lang="zh">从“能否识别数学题所对应的技能和概念”这一角度评估语言模型的数学能力，贡献两个数据集：ATC（来自 Achieve the Core 的 385 条细粒度 K-12 数学课程标准）和 MathFish（9.9K 道标注了这些标准的数学题）。在验证题目与标准是否对齐、为题目标注所有对齐标准两项任务上，LM 表现吃力，给出的标签接近但在细微处不同于真实标签；LM 生成的题目也常常不能完全符合 prompt 中的标准。作者还用课程标准对 GSM8k 题目分类，以解释为何有些题对模型更难。</p>
+<p class="tags">math reasoning · curriculum standards · K-12 · dataset · GSM8k</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.findings-acl.137/">Cross Encoding as Augmentation: Towards Effective Educational Text Classification</a></h2>
+<p class="meta">Hyun Seung Lee, Seungtaek Choi, Yunsung Lee, Hyeongdon Moon, Shinhyeok Oh, Myeongho Jeong, Hyojun Go, Christian Wallraven · Findings of ACL 2023 · Findings</p>
+<p>Proposes CEAA, a retrieval approach for educational auto-tagging, which suffers from data scarcity due to a large, multi-label tag space. CEAA transfers learning from question-answering datasets and augments a bi-encoder with cross-encoder style texts for efficient inference. Experiments show it beats state-of-the-art models in multi-label settings and on low-resource tags.</p>
+<p lang="zh">提出 CEAA，一种用于教育内容自动打标签（auto-tagging）的检索方法，针对标签空间大且多标签导致的数据稀缺问题。CEAA 利用问答数据集做迁移学习，并把交叉编码器风格的文本引入双编码器架构作为数据增强，兼顾推理效率。实验表明它在多标签场景和低资源标签上优于现有模型。</p>
+<p class="tags">auto-tagging · text classification · data augmentation · bi-encoder</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.findings-emnlp.496/">Exploring the Potential of Large Language Models in Generating Code-Tracing Questions for Introductory Programming Courses</a></h2>
+<p class="meta">Aysa Fan, Ranran Haoran Zhang, Luc Paquette, Rui Zhang · Findings of EMNLP 2023 · Findings</p>
+<p>Explores using GPT-4 with targeted prompts to generate code-tracing questions for introductory programming from code snippets and descriptions, and compares them with expert-written questions using a set of human evaluation metrics. Also releases a dataset of human- and LLM-generated tracing questions.</p>
+<p lang="zh">探索用 GPT-4 和针对性的 prompt，根据代码片段和描述为编程入门课生成代码追踪（code-tracing）题，并通过一套人工评价指标与专家编写的题目进行比较。同时发布了人工与 LLM 生成的代码追踪题数据集。</p>
+<p class="tags">question generation · code tracing · introductory programming · GPT-4 · dataset</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v40i45.41205">Assessing the Quality of AI-Generated Exams: A Large-Scale Field Study</a></h2>
+<p class="meta">Calvin Isley, Joshua Gilbert, Evangelos Kassos, Michaela Kocher, Allen Nie, Emma Brunskill, Ben Domingue, Jake Hofman, Joscha Legewie, Teddy Svoronos, Charlotte Tuminelli, Sharad Goel · AAAI 2026 · Other track</p>
+<p>Introduces an iterative refinement strategy for LLM question generation that cycles through LLM-generated critique and revision. A large-scale field study in 91 classes across dozens of US colleges, with nearly 1700 students, evaluates the questions with IRT. The AI-generated questions performed comparably to expert-created questions designed for standardized exams.</p>
+<p lang="zh">提出一种 LLM 出题的迭代优化策略，通过 LLM 生成批评和修改的循环不断改进题目。在美国数十所高校 91 个班级、近 1700 名学生中开展大规模实地研究，并用 IRT 评估题目质量。结果显示 AI 生成的题目表现与为标准化考试设计的专家题目相当。</p>
+<p class="tags">question generation · LLM · IRT · field study</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v40i47.41509">Brains vs. Algorithms? How Experts and Students See AI-Generated Distractors</a></h2>
+<p class="meta">Zifeng Liu, Hai Li, Jie Chao, Wanli Xing · AAAI 2026 · Other track</p>
+<p>Compares distractors written by human developers and by ChatGPT for five MCQs in a self-paced online module integrating AI and Algebra 1, using expert reviews and log data from 80 students. Experts rated human distractors higher overall, with AI ones consistently second; human distractors drew more initial selections, while students choosing AI distractors spent more time engaging, and transition patterns suggest AI distractors can guide students toward correct answers.</p>
+<p lang="zh">在一个融合 AI 与 Algebra 1 的自定进度在线模块中，针对五道多选题比较人工开发者与 ChatGPT 编写的干扰项，依据专家评审和 80 名学生的日志数据。专家总体上更认可人工干扰项，AI 干扰项稳居第二；人工干扰项吸引更多首次选择，而选择 AI 干扰项的学生投入时间更长；作答转换模式表明 AI 干扰项能有效引导学生走向正确答案。</p>
+<p class="tags">distractor generation · multiple-choice questions · ChatGPT · K-12 AI education</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v40i48.42126">Context Selection and Rewriting for Video-based Educational Question Generation</a></h2>
+<p class="meta">Mengxia Yu, Bang Nguyen, Olivia Zino, Meng Jiang · AAAI 2026 · Other track</p>
+<p>Collects a dataset of educational questions based on real-world lecture videos and finds that current educational question generation (EQG) methods struggle to align questions with specific timestamps and target answers. Proposes an LLM framework that selects context from transcripts and video keyframes by answer relevance and temporal proximity, then rewrites it into answer-containing knowledge statements. Quantitative and human evaluations show improved question quality and relevance.</p>
+<p lang="zh">基于真实课堂讲座视频收集了一个教育问题数据集，发现现有教育问题生成（EQG）方法难以让问题与特定时间点和目标答案对齐。提出一个 LLM 框架：根据答案相关性和时间邻近性从讲稿和视频关键帧中选取上下文，再将其改写为包含答案的知识陈述。定量评估和人工评估均表明生成问题的质量和相关性有所提升。</p>
+<p class="tags">question generation · lecture videos · context selection · LLM · dataset</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v40i48.42357">GeoProblem Factory: A Visual Interaction System for Solvable and Controllable Geometric Problem Generation by Leveraging Symbolic Deduction Engine</a></h2>
+<p class="meta">Zhuoxuan Jiang, Yanpeng Li, Tianyang Zhang, Jing Chen, Yong Li, Mo Guang, Wen Si, Shaohua Zhang · AAAI 2026 · Other track</p>
+<p>Presents GeoProblem Factory, a demo system that generates solvable and controllable geometry problems in batches using a pipeline built on a symbolic deduction engine. Users control generation by specifying knowledge points or supplying a reference problem, refine problems through visual operations, and get an automatically generated preliminary diagram for each problem.</p>
+<p lang="zh">展示 GeoProblem Factory 系统：基于符号推理引擎的流水线批量生成可解且可控的几何题。用户可通过指定知识点或提供参考题目来控制生成，借助可视化操作修改题目，系统还会为每道题自动生成初步几何图。</p>
+<p class="tags">problem generation · geometry · symbolic deduction · demo system</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v40i47.41527">Catching the First Light of Tomorrow: A Hackathon-Based Framework for Introducing High School Students to AI Agents</a></h2>
+<p class="meta">AAAI 2026 · Other track</p>
+<p>Presents a hackathon-based framework for introducing high school students to designing AI agents, combining expert lectures on agent architectures, prompting, reasoning and tool use with a guided hackathon where students build domain-specific agent-based chatbots. It provides instructional materials, tutorials and starter code, and the findings suggest early agent design builds both technical proficiency and the mindset to shape an AI-driven future.</p>
+<p lang="zh">提出一个以黑客松为形式、引导高中生学习设计 AI agent 的教学框架：由专家讲授 agent 架构、提示策略、推理方法和工具调用等核心内容，再在指导下让学生合作开发特定领域的 agent 聊天机器人。框架提供完整的教学材料、分步教程和起始代码；结果表明及早接触 agent 设计能培养学生的技术能力和面向 AI 时代的思维方式。</p>
+<p class="tags">AI agents · AI literacy · high school · hackathon · K-12 AI education</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v40i47.41519">Large Participation Experiential Learning Activity for Multiagent Systems</a></h2>
+<p class="meta">AAAI 2026 · Other track</p>
+<p>Presents the first exploration of large participation activities for experiential learning in multiagent systems courses, helping students connect abstract game-theoretic theory with real human dynamics. Reports a day-long resource allocation scenario with up to 43 participants simulating high-stakes multiagent interaction, and proposes &quot;megagames&quot; as a pedagogical tool for multiagent systems and other domains.</p>
+<p lang="zh">首次探索用大规模参与式活动开展多智能体系统课程的体验式学习，帮助学生把抽象的博弈论理论与真实的人际互动联系起来。文章报告了一个最多 43 人参与、持续一天的资源分配情景，模拟高压且有实际利害的多智能体互动，并提出“megagames”可作为多智能体系统及其他领域的教学工具。</p>
+<p class="tags">AI education · multiagent systems · experiential learning · megagames</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v40i45.41202">A Compress-Expand Framework for Automatic Lesson Plan Generation</a></h2>
+<p class="meta">Shuyan Huang, Ying Zheng, Xiaoli Zeng, Zitao Liu · AAAI 2026 · Other track</p>
+<p>Proposes CE-LessonPlan, a compress-expand framework for LLM lesson plan generation that combines retrieved lesson plan references with textbook information. A compressor synthesizes multiple retrieved references into one document, an expander merges textbook-specific content with the LLM&#39;s parametric knowledge, and both outputs form a golden context for generation. Experiments show it outperforms existing lesson plan generation methods.</p>
+<p lang="zh">提出CE-LessonPlan，一种“压缩-扩展”框架，将检索到的教案参考与教材信息结合，用LLM生成教案。压缩器把多份检索到的参考整合为一份连贯文档，扩展器将教材特有内容与LLM的参数知识融合生成另一份教案，两者共同构成用于生成的golden context。实验表明其优于现有教案生成方法。</p>
+<p class="tags">lesson plan generation · LLM · retrieval-augmented generation · textbook alignment</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3772363.3798316">CO-OPERA: Designing an AI System for Middle School Teachers to Co-Create Social Awareness Drama Scripts</a></h2>
+<p class="meta">CHI 2026 · Other track</p>
+<p>Presents CO-OPERA, an LLM-powered system, informed by a formative study with 13 teachers, that helps middle school teachers co-create social-awareness drama scripts and guiding questions from editable story elements and educational goals. In a pilot with 6 teachers, it scaffolded script design and gave more structured content than a standard GPT-4o baseline, which teachers felt supported deeper classroom discussion.</p>
+<p lang="zh">提出 CO-OPERA：一个基于 LLM 的系统（依据对 13 名教师的形成性研究设计），帮助初中教师根据可修改的故事元素和教学目标共同创作培养社会意识的戏剧剧本及引导问题。在 6 名教师的试点中，与标准 GPT-4o 基线相比，它更好地支撑了剧本设计并提供更有结构的内容，教师认为这有助于开展更深入的课堂讨论。</p>
+<p class="tags">drama-based pedagogy · social-emotional learning · teacher co-creation · LLM</p>
+</article>
+<article>
+<h2><a href="https://www.ijcai.org/proceedings/2025/1145">LivePoem: Improving the Learning Experience of Classical Chinese Poetry with AI-Generated Musical Storyboards</a></h2>
+<p class="meta">Qihao Liang, Xichu Ma, Torin Hopkins, Ye Wang · IJCAI 2025 · Other track</p>
+<p>Introduces LivePoem, which generates musical storyboards (storyboards with background music) for classical Chinese poetry using a pre-trained diffusion model and a Transformer prosody-based poem-to-melody generator. A within-subjects study with 25 non-native Chinese learners shows musical storyboards retained textbook learning outcomes while engaging learners more and giving a more pleasant experience.</p>
+<p lang="zh">提出 LivePoem：使用预训练扩散模型生成分镜，并用基于韵律的 Transformer 诗歌转旋律生成器配乐，为中国古典诗词生成“音乐分镜”。一项 25 名非母语中文学习者参与的被试内研究表明，音乐分镜保持了与教材阅读相当的学习效果，同时更能吸引学习者、带来更愉快的体验。</p>
+<p class="tags">classical Chinese poetry · diffusion model · music generation · learning experience · language learning</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3726302.3730284">WikiHint: A Human-Annotated Dataset for Hint Ranking and Generation</a></h2>
+<p class="meta">Jamshid Mozafari, Florian Gerhold, Adam Jatowt · SIGIR 2025 · Other track</p>
+<p>Introduces WikiHint, a manually built Wikipedia-based dataset of 5,000 hints for 1,000 questions, to promote hints as an alternative or supplement to direct answers. Fine-tunes open-source LLMs for answer-aware and answer-agnostic hint generation, evaluates hints with human participants, and proposes HintRank for lightweight hint ranking; the dataset yields more effective hints, answer information improves hint quality, and encoder models rank hints better than decoder models.</p>
+<p lang="zh">构建 WikiHint 数据集，基于 Wikipedia 人工为 1,000 个问题编写了 5,000 条提示，倡导用提示替代或补充直接给出答案。作者微调开源 LLM 在已知答案和未知答案两种设置下生成提示，通过真人答题实验评估提示效果，并提出轻量的提示排序方法 HintRank；结果显示该数据集能生成更有效的提示，加入答案信息可提升提示质量，编码器模型在提示排序上优于解码器模型。</p>
+<p class="tags">hint generation · hint ranking · dataset · LLM · question answering</p>
+</article>
+<article>
+<h2><a href="https://www.ijcai.org/proceedings/2024/889">A Survey on Neural Question Generation: Methods, Applications, and Prospects</a></h2>
+<p class="meta">Shasha Guo, Lizi Liao, Cuiping Li, Tat-Seng Chua · IJCAI 2024 · Other track</p>
+<p>Surveys Neural Question Generation (NQG) from knowledge bases, texts and images, covering task formulation, benchmark datasets, evaluation metrics and applications. Classifies approaches into structured, unstructured and hybrid NQG, analyzes the models in each, outlines future trends, and releases a curated collection of papers, datasets and code on GitHub.</p>
+<p lang="zh">综述神经问题生成（Neural Question Generation, NQG），涵盖任务定义、常用基准数据集、评估指标和应用。将方法分为结构化、非结构化和混合三类并分析各类模型的优劣，展望未来研究趋势，并在 GitHub 上提供整理好的论文、数据集和代码合集。</p>
+<p class="tags">question generation · survey · NQG · benchmarks</p>
+</article>
+<article>
+<h2><a href="https://www.ijcai.org/proceedings/2024/996">E-QGen: Educational Lecture Abstract-based Question Generation System</a></h2>
+<p class="meta">Mao-Siang Chen, An-Zi Yen · IJCAI 2024 · Other track</p>
+<p>Presents E-QGen, a system that generates likely student questions from a lecture abstract. The suggested questions help educators prepare answers in advance for lectures and Q&amp;A sessions and supply additional resources when needed.</p>
+<p lang="zh">介绍 E-QGen 系统：根据讲座摘要生成学生可能提出的问题，帮助教师提前准备讲座和问答环节的回答，并在需要时补充额外资源。</p>
+<p class="tags">question generation · lecture preparation · teacher support</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3626772.3657855">TriviaHG: A Dataset for Automatic Hint Generation from Factoid Questions</a></h2>
+<p class="meta">Jamshid Mozafari, Anubhav Jangra, Adam Jatowt · SIGIR 2024 · Other track</p>
+<p>Introduces a framework for automatic hint generation for factoid questions and uses it to build TriviaHG, a dataset of 160,230 hints for 16,645 TriviaQA questions, plus an automatic evaluation of hint Convergence and Familiarity. In human studies, hints led to success rates of 96%, 78% and 36% for easy, medium and hard questions, and the automatic evaluation correlated robustly with annotators&#39; judgments.</p>
+<p lang="zh">提出事实型问题的自动提示生成框架，并据此构建 TriviaHG 数据集：为 TriviaQA 中 16,645 个问题提供 160,230 条提示；同时提出衡量提示“收敛性”和“熟悉度”的自动评估方法。人工实验中，提示帮助答对简单、中等和困难问题的比例分别为 96%、78% 和 36%，自动评估结果与人工标注高度相关。</p>
+<p class="tags">hint generation · dataset · TriviaQA · LLM</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v38i21.30362">CyberQ: Generating Questions and Answers for Cybersecurity Education Using Knowledge Graph-Augmented LLMs</a></h2>
+<p class="meta">Garima Agrawal, Kuntal Pal, Yuli Deng, Huan Liu, Ying-Chih Chen · AAAI 2024 · Other track</p>
+<p>Proposes CyberGen, which combines LLMs with knowledge graphs to automatically generate cybersecurity questions and answers: knowledge triples from the AISecKG knowledge graph are injected into ChatGPT prompts to improve factual reasoning and reduce hallucinations. The resulting dataset, CyberQ, has around 4k question-answer pairs, with random samples checked by a domain expert, and is used to train a generative QA model.</p>
+<p lang="zh">提出 CyberGen，将 LLM 与知识图谱结合，自动生成网络安全领域的问题与答案：把 AISecKG 知识图谱中的知识三元组注入 ChatGPT 提示，以增强事实推理、减少幻觉。所得数据集 CyberQ 约含 4k 个问答对，随机样本经领域专家人工核验，并用于训练生成式问答模型。</p>
+<p class="tags">question generation · knowledge graphs · LLM · cybersecurity education · dataset</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3613905.3647967">Enhancing Programming Error Messages in Real Time with Generative AI</a></h2>
+<p class="meta">CHI 2024 · Other track</p>
+<p>Adds ChatGPT feedback for compiler, run-time and logic errors to every program submitted to the automated assessment tool Athene, extending work on GPT-4-enhanced programming error messages. Results indicate that adding generative AI does not necessarily make the tool better, and that interface design strongly affects the usability of GPT-4&#39;s feedback.</p>
+<p lang="zh">在自动评测工具 Athene 中为所有提交的程序加入 ChatGPT 反馈，覆盖编译错误、运行时错误和逻辑错误，延续了用 GPT-4 增强编程报错信息的研究。结果表明，加入生成式 AI 并不必然让工具更好用，界面设计对 GPT-4 反馈的可用性影响很大。</p>
+<p class="tags">programming error messages · generative AI · automated assessment · CS education</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3613905.3650937">Exploring How Multiple Levels of GPT-Generated Programming Hints Support or Disappoint Novices</a></h2>
+<p class="meta">CHI 2024 · Other track</p>
+<p>Runs a think-aloud study with 12 novice programmers using the LLM Hint Factory, which gives four levels of GPT-generated hints from general natural-language guidance to concrete code help. High-level natural-language hints alone can be unhelpful or even misleading, especially for next-step or syntax questions, while adding lower-level hints such as commented code examples supports students better.</p>
+<p lang="zh">让 12 名编程新手在出声思维（think-aloud）研究中使用 LLM Hint Factory，该系统提供从一般性自然语言指导到具体代码帮助的四个层级的 GPT 生成提示。结果发现，仅有高层级的自然语言提示可能无用甚至误导，尤其是在下一步操作或语法类求助时；加入带注释代码示例等低层级提示更能帮助学生。</p>
+<p class="tags">programming hints · novice programmers · GPT · think-aloud study · feedback</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v37i13.27091">A Dataset for Learning University STEM Courses at Scale and Generating Questions at a Human Level</a></h2>
+<p class="meta">Iddo Drori, Sarah Zhang, Zad Chin, Reece Shuttleworth, Albert Lu, Linda Chen, Bereket Birbo, Michele He, Pedro Lantigua, Sunny Tran, Gregory Hunter, Bo Feng, Newman Cheng, Roman Wang, Yann Hicke, Saisamrit Surbehera, Arvind Raghavan, Alexander Siemenn, Nikhil Singh, Jayson Lynch, Avi Shporer, Nakul Verma, Tonio Buonassisi, Armando Solar-Lezama · AAAI 2023 · Other track</p>
+<p>Presents a dataset for learning to solve, explain and generate university-level STEM questions from 27 courses across a dozen departments in seven universities, and visualizes similarities and differences among questions across courses. Shows that a large foundation model can generate questions as appropriate and at the same difficulty level as human-written ones.</p>
+<p lang="zh">发布一个数据集，用于学习求解、解释和生成大学 STEM 题目，题目来自七所大学十余个院系的 27 门课程，并可视化了不同课程题目之间的异同。研究表明，大型基础模型生成的题目在恰当性和难度上与人工编写的题目相当。</p>
+<p class="tags">STEM · question generation · dataset · foundation models · higher education</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v37i13.27004">Pre-training with Scientific Text Improves Educational Question Generation (Student Abstract)</a></h2>
+<p class="meta">Hamze Muse, Sahan Bulathwela, Emine Yilmaz · AAAI 2023 · Other track</p>
+<p>Develops EduQG, an educational question generation model built by adapting a large language model. Initial experiments show that pre-training on scientific text lets EduQG produce better educational questions.</p>
+<p lang="zh">提出 EduQG，一个通过改造大语言模型构建的教育类问题生成模型。初步实验表明，在科学文本上进行预训练后，EduQG 能生成质量更高的教育类问题。</p>
+<p class="tags">question generation · pre-training · scientific text · LLM</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v37i13.26881">Autonomous Agents: An Advanced Course on AI Integration and Deployment</a></h2>
+<p class="meta">AAAI 2023 · Other track</p>
+<p>Describes a senior-level undergraduate course that teaches how to integrate multiple AI techniques in uncertain environments without relying on robotic control and localization, framed around building an autonomous greenhouse. It details the lecture topics, assignments and four years of iterative updates, along with student feedback and opportunities for improvement.</p>
+<p lang="zh">介绍一门本科高年级课程，教学生在不确定环境中整合多种 AI 技术，而不依赖机器人控制和定位等内容，并以“自主温室”作为讨论和学生项目的贯穿场景。文章详细说明了课程主题、作业以及四年来的迭代改进，并给出学生反馈和未来改进方向。</p>
+<p class="tags">AI education · course design · autonomous agents · project-based learning</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3491101.3519835">Authoring Virtual Peer Interactions for Lecture Videos</a></h2>
+<p class="meta">Thitaree Tanprasert, Sidney S. Fels, Luanne Sinnamon et al. · CHI 2022 · Other track</p>
+<p>Proposes virtual peers — virtual TAs and students who interact as if watching a lecture video together for the first time — so real students can learn by observing their interactions. Two rounds of interviews and participatory design with instructors and TAs shaped an authoring tool for creating virtual characters and five types of pedagogically valuable interactions, which received favorable preliminary feedback from instructors.</p>
+<p lang="zh">提出“虚拟同伴”（virtual peers）：虚拟助教和虚拟学生像第一次一起观看讲座视频那样互动，让真实学生通过观察这些互动来学习。通过与教师和助教进行两轮访谈及参与式设计，作者设计了一个创作工具，用于创建虚拟角色并编写五类有教学价值的互动，初步获得了教师的积极反馈。</p>
+<p class="tags">lecture videos · virtual peers · authoring tool · participatory design</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v36i11.21562">DeepQR: Neural-Based Quality Ratings for Learnersourced Multiple-Choice Questions</a></h2>
+<p class="meta">Lin Ni, Qiming Bao, Xiaoxuan Li, Qianqian Qi, Paul Denny, Jim Warren, Michael Witbrock, Jiamou Liu · AAAI 2022 · Other track</p>
+<p>Proposes DeepQR, a neural model for rating the quality of learnersourced multiple-choice questions, trained on PeerWise data and combining explicit and semantic features, self-attention across MCQ components and contrastive learning on quality ratings. On datasets from eight university courses, DeepQR outperforms six comparison models.</p>
+<p lang="zh">提出 DeepQR：一种用于评估学习者众创选择题质量的神经网络模型，基于 PeerWise 数据训练，结合显式特征与语义特征，用 self-attention 捕捉选择题各部分间的语义关联，并用基于质量评分的对比学习获得题目表示。在八门大学课程的数据上，DeepQR 优于六个对比模型。</p>
+<p class="tags">question quality · learnersourcing · PeerWise · contrastive learning</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v33i01.33019713">Automatic Generation of Leveled Visual Assessments for Young Learners</a></h2>
+<p class="meta">Anjali Singh, Ruhi Sharma Mittal, Shubham Atreja, Mourvi Sharma, Seema Nagar, Prasenjit Dey, Mohit Jain · AAAI 2019 · Other track</p>
+<p>Building on interviews with primary school teachers, proposes a method that uses image semantics to generate visual multiple-choice questions (VMCQs) for young learners, with an image-similarity metric that selects one answer and three distractor images and sets easy or hard difficulty. Quantitative evaluation shows the generated VMCQs are comparable to expert-created ones.</p>
+<p lang="zh">在访谈小学教师的基础上，提出一种利用图像语义为低龄学习者生成视觉多选题（VMCQ）的方法：用图像语义相似度指标选出 1 个正确答案和 3 个干扰图像，并据此生成简单和困难两档题目。定量评估表明，系统生成的 VMCQ 与专家编制的题目质量相当。</p>
+<p class="tags">question generation · visual assessment · young learners · distractor generation</p>
+</article>
+<article>
+<h2><a href="https://cv4edu.github.io/">Code2Video: A Code-centric Paradigm for Educational Video Creation</a></h2>
+<p class="meta">Yanzhe Chen, Kevin Qinghong Lin, Mike Zheng Shou · CVPR 2026 · Workshop</p>
+<p>Has agents write executable Python code to produce educational videos: a planner turns lecture content into storyboards, a coder turns storyboards into code with automatic error fixing, and a critic uses a vision-language model to refine layout. Builds MMMC, a benchmark of professional educational videos, where the approach outperforms direct code generation by 40% and approaches human-made tutorials.</p>
+<p lang="zh">让智能体写可执行的 Python 代码来生成教学视频：规划者把讲课内容变成分镜，编码者把分镜写成代码并自动修错，评审者用视觉语言模型调整版面。做了专业教学视频基准 MMMC，比直接生成代码好 40%，接近人工制作的教程。</p>
+</article>
+<article>
+<h2><a href="https://cv4edu.github.io/">Socratic: Pushing the Boundaries of Interactive Visual Educational Content Creation</a></h2>
+<p class="meta">Siddharth Manne, Shaden Alshammari, Satish Somaraju · CVPR 2026 · Workshop</p>
+<p>Generates interactive visual educational content.</p>
+<p lang="zh">生成可交互的视觉教学内容。</p>
+</article>
+<article>
+<h2><a href="https://cv4edu.github.io/">Paper2Video: Automatic Video Generation from Scientific Papers</a></h2>
+<p class="meta">Zeyu Zhu, Kevin Qinghong Lin, Mike Zheng Shou · CVPR 2026 · Workshop</p>
+<p>Automatically turns scientific papers into presentation videos.</p>
+<p lang="zh">把科研论文自动做成讲解视频。</p>
+</article>
+<article>
+<h2><a href="https://openaccess.thecvf.com/CVPR2026_workshops/CV4Edu">Speech-Synchronized Whiteboard Generation via VLM-Driven Structured Drawing Representations</a></h2>
+<p class="meta">Suraj Prasad, Pinak Mahapatra · CVPR 2026 · Workshop</p>
+<p>Generates whiteboard drawings synchronized with lecture speech.</p>
+<p lang="zh">根据讲课语音同步生成白板板书。</p>
+</article>
+<article>
+<h2><a href="https://cv4edu.github.io/">From Knowing to Drawing: Teaching Vision-Language Models Spatial Programs for Educational Diagrams via Visual RL</a></h2>
+<p class="meta">Pinak Mahapatra, Suraj Prasad · CVPR 2026 · Workshop</p>
+<p>Uses reinforcement learning to teach vision-language models to draw educational diagrams.</p>
+<p lang="zh">用强化学习教视觉语言模型画教学示意图。</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.11/">Challenges in Machine Translation of Interactive Multimodal Exercises</a></h2>
+<p class="meta">Lucie Polakova, Miroslav Hrabal, Věra Kloudová, Michal Novák, Mariia Anisimova, Martin Popel · BEA 2026 · Workshop</p>
+<p>Describes linguistic and technological challenges in expanding a large Czech e-learning portal into Ukrainian, English and German, showing that translating highly terminological, multimodal, interactive, XML-encoded educational content raises many problems. Compares Transformer-based machine translation with later LLM-based translation and finds each is prone to different error types, some new, such as the undesired correction of counterfactual statements.</p>
+<p lang="zh">介绍将一个大型捷克语在线学习门户扩展为乌克兰语、英语和德语版本时遇到的语言与技术挑战，表明翻译高度术语化、多模态、交互式且以 XML 编码的教育内容会带来多种问题。作者比较了早期基于 Transformer 的机器翻译与后来基于 LLM 的翻译，发现两者容易出现不同类型的错误，其中一些是新问题，例如对反事实陈述的不当“纠正”。</p>
+<p class="tags">machine translation · e-learning · multimodal exercises · LLM · multilingual</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.12/">Evaluating LLM Workflows for Generating Clinical Communication Assessment Items: A Comparative Study with Subject-Matter Experts</a></h2>
+<p class="meta">Christopher Runyon, Peter Baldwin, Ian Micir, Kevin Frome, Stephanie Mann, Saed Rezayi, Keelan Evanini, Victoria Yaneva · BEA 2026 · Workshop</p>
+<p>Evaluates LLM-supported workflows for generating patient-centered communication assessment items in medical education, comparing constrained linear and exploratory branching generation, each with and without anchoring in vetted MCQs. Ten subject-matter experts rated 80 items on six quality dimensions; the constrained linear approach scored better, especially on medical accuracy and alignment, while MCQ anchoring did not improve accuracy. Only a minority of items met all criteria without revision and none was unanimously approved, underscoring the need for human oversight.</p>
+<p lang="zh">评估在医学教育中用 LLM 工作流生成以患者为中心的沟通类测评题，比较受约束线性生成与探索式分支生成两种方式，并分别考察是否以审定过的选择题（MCQ）作为锚定。十位学科专家按六个质量维度评审了 80 道题：线性方式得分更高，尤其在医学准确性和与学习目标的对齐上，而 MCQ 锚定并未提升准确性。只有少数题目无需修改即满足全部标准，且没有一道题获得全部专家认可，说明仍需人工把关。</p>
+<p class="tags">item generation · medical education · LLM workflows · expert evaluation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.22/">From Questions to Assessment Tuples: A Multi-Agent Framework with Bloom-Specialized Agents and Automated Verification</a></h2>
+<p class="meta">Gee-Lyle Wong, Runcong Zhao, Yulan He, Jiazheng Li · BEA 2026 · Workshop</p>
+<p>Proposes a multi-agent, multi-stage framework that generates assessment tuples (question, mark scheme, expected answer) for short-answer and scenario-based questions, using Bloom-specialized agents, staged decomposition and automated verification, plus a rubric-guided LLM-as-a-judge evaluation with Bloom-specific alignment metrics. On university-level AI course material across five pipelines, prompt-level Bloom conditioning alone is insufficient, while the structured approach consistently improves alignment, mark scheme quality and yield, especially at higher-order Bloom levels.</p>
+<p lang="zh">提出一个多智能体、多阶段框架，为简答题和情境题生成评估元组（题目、评分方案、参考答案），结合按 Bloom 层级专门化的生成 agent、分阶段分解和自动验证，并提出带 Bloom 对齐指标、由 rubric 引导的 LLM-as-a-judge 评测。在大学 AI 课程材料上比较五种生成流程发现，仅在 prompt 中指定 Bloom 层级不足以可靠控制认知层级，而该结构化方法在对齐度、评分方案质量和产出率上都有稳定提升，高阶 Bloom 层级尤为明显。</p>
+<p class="tags">question generation · Bloom&#39;s taxonomy · multi-agent · LLM-as-a-judge · mark schemes</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.30/">Using LLMs for item creation: Validating the potential of automatically generated sentence repetition test items for language assessment</a></h2>
+<p class="meta">Sarah Löber, Björn Rudzewitz, Yuan Chu, Mengyuan He, Shiqin Liu, Yushan Ye, Xiaobin Chen · BEA 2026 · Workshop</p>
+<p>Uses GPT-4o to create parallel forms of two validated Elicited Imitation Tests (sentence repetition tasks for language assessment) and compares them with human-written items. LLM items differ somewhat in grammatical structures, but linguistic complexity does not differ significantly and psychometric properties show only minor differences, supporting automatic item generation for parallel test creation in SLA.</p>
+<p lang="zh">使用 GPT-4o 为两套已验证的 Elicited Imitation Test（语言测评中的句子复述任务）生成平行试卷，并与人工编写的题目对比。LLM 题目在语法结构上有些差异，但语言复杂度无显著差异，心理测量属性也只有细微差别，支持用 LLM 自动生成题目来构建二语习得研究中的平行测验。</p>
+<p class="tags">automatic item generation · GPT-4o · language assessment · psychometrics</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.31/">Comparative Evaluation of AI-Generated vs. Expert-written Answer Explanations for a Medical Education Self-Assessment</a></h2>
+<p class="meta">Yiyun Zhou, Francis O’Donnell, Victoria Yaneva · BEA 2026 · Workshop</p>
+<p>Evaluates a template-aware, retrieval-guided LLM workflow for writing answer explanations to a 50-item medical education self-assessment, in a blinded study with eight medical faculty and sixteen medical students. AI-generated explanations were rated significantly higher on amount of information (OR = 1.99, p = 0.001), with no significant differences in clarity or structure, and fewer were judged to need correction (20% vs. 38%); AI can reduce first-draft effort but still needs expert review.</p>
+<p lang="zh">在包含 50 道题的医学教育自测中，评估一种模板感知、检索引导的 LLM 工作流生成答案解析的效果，开展了有八名医学教师和十六名医学生参与的盲评研究。AI 生成的解析在信息量上评分显著更高（OR = 1.99，p = 0.001），清晰度与结构无显著差异，被判定需修改的比例也更低（20% 对 38%）；AI 可减少初稿撰写工作量，但仍需专家审核。</p>
+<p class="tags">answer explanations · medical education · LLM · retrieval-augmented generation · MCQ</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.41/">Noise Steering for Controlled Text Generation: Improving Diversity and Reading-Level Fidelity in Arabic Educational Story Generation</a></h2>
+<p class="meta">Haziq Khalid, Salsabeel Shapsough, Imran Zualkernan · BEA 2026 · Workshop</p>
+<p>Investigates noise steering—injecting calibrated Gaussian perturbations into transformer internal representations at inference time—as a training-free way to diversify Arabic stories for early-grade reading assessments, across five Arabic-centric language models (7–9B parameters). Residual stream noise consistently improves narrative diversity with minimal quality or constraint cost while preserving reading level, whereas high-temperature sampling inflates reading grade level and collapses on several models; attention entropy noise injection (AENI) stabilizes attention-logit noise.</p>
+<p lang="zh">研究“噪声引导”（noise steering）：在推理时向 transformer 内部表示注入校准过的高斯扰动，作为无需训练的多样性方法，为阿拉伯语低年级阅读测评生成故事，在五个 7–9B 参数的阿拉伯语模型上评估。残差流噪声能稳定提升故事多样性，对质量和约束遵循影响很小，并保持低年级阅读水平；高温采样则会抬高阅读年级并在多个模型上严重崩溃；注意力熵噪声注入（AENI）可稳定原本不可靠的注意力 logit 噪声。</p>
+<p class="tags">controlled generation · story generation · Arabic · reading assessment · noise injection</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.51/">Children’s English Reading Story Generation via Supervised Fine-Tuning of Compact LLMs with Controllable Difficulty and Safety</a></h2>
+<p class="meta">Qian Shen, Fanghua Cao, Min Yao, Shlok Gilda, Bonnie Dorr, Walter Leite · BEA 2026 · Workshop</p>
+<p>Fine-tunes three 8B-parameter LLMs on an expert-designed children&#39;s reading curriculum and stories generated by GPT-4o and Llama 3.3 70B, aiming for controllable difficulty at low cost. With suitable fine-tuning designs, the 8B models&#39; children&#39;s English reading stories score better on difficulty-related metrics than zero-shot GPT-4o and Llama 3.3 70B, with almost no discernible safety issues.</p>
+<p lang="zh">利用专家设计的儿童阅读课程及 GPT-4o 和 Llama 3.3 70B 生成的故事，对三个 8B 参数 LLM 进行微调，以低成本实现难度可控。在合适的微调设计下，8B 模型生成的儿童英语阅读故事在难度相关指标上优于 zero-shot 的 GPT-4o 和 Llama 3.3 70B，且几乎没有可察觉的安全问题。</p>
+<p class="tags">story generation · supervised fine-tuning · readability control · children&#39;s reading · compact LLMs</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.59/">Teaching Through Analogies: A Modular Pipeline for Educational Analogy Generation</a></h2>
+<p class="meta">Mariam Barakat, Ekaterina Kochmar · BEA 2026 · Workshop</p>
+<p>Presents a modular pipeline for educational analogy generation grounded in Structure Mapping Theory, with four stages: source finding, sub-concept generation, explanation generation and evaluation. Evaluating 12 LLMs from six families on SCAR and ParallelPARC shows sub-concept grounding substantially improves retrieval precision and explanation quality but helps little in open-ended generation; an LLM-as-a-judge check finds Claude Sonnet 4.6 aligns better with human rankings than with absolute scores.</p>
+<p lang="zh">提出基于结构映射理论（Structure Mapping Theory）的模块化教育类比生成流程，分为寻找类比源、生成子概念、生成解释和评估四个阶段。在 SCAR 和 ParallelPARC 上评估六个系列的 12 个 LLM 发现：子概念支撑显著提升检索精度和解释质量，但对开放式生成帮助有限；对 LLM-as-a-judge 的人工验证发现 Claude Sonnet 4.6 与人类排序的一致性高于与绝对分数的一致性。</p>
+<p class="tags">analogy generation · structure mapping theory · LLM · LLM-as-a-judge</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.61/">Zero Shot Phonics: Evaluating Constraint-Adherent Phonics Story Generation in Large Language Models</a></h2>
+<p class="meta">Maria Monica Manlises, Ethel Ong · BEA 2026 · Workshop</p>
+<p>Evaluates six LLMs in a zero-shot setting across 16 prompt configurations (8,688 outputs, 39,096 stories) on generating phonics stories that repeat target grapheme-phoneme patterns, scored for phonological alignment, lexical appropriateness, readability and narrative quality. LLMs produce highly readable, age-appropriate text but vary in phoneme control and narrative coherence, and both prompt design and model choice significantly affect results.</p>
+<p lang="zh">在 zero-shot 设定下评测 6 个 LLM 用 16 种提示配置生成拼读 (phonics) 故事的能力（共 8,688 次输出、39,096 个故事），从音素对齐、词汇适龄性、可读性和叙事质量多维评估。LLM 生成的文本可读性高且适龄，但在音素控制和叙事连贯性上不稳定；提示设计和模型选择都会显著影响效果。</p>
+<p class="tags">early literacy · phonics · controllable generation · LLM evaluation</p>
+</article>
+<article>
+<h2><a href="https://openreview.net/forum?id=scSLeA8DJr">AI in Yoruba STEM Education for Early Childhood Learning: A Study on Translation Quality and Context</a></h2>
+<p class="meta">Olanrewaju Israel Lawal, Anthony Soronnadi, Olubayo Adekanmbi, Ife Adebara · ICLR 2025 · Workshop</p>
+<p>Evaluates the quality and contextual issues of machine translation when translating early childhood STEM teaching content into Yoruba.</p>
+<p lang="zh">评估把幼儿 STEM 教学内容翻译成约鲁巴语时机器翻译的质量和语境问题。</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.bea-1.10/">COGENT: A Curriculum-oriented Framework for Generating Grade-appropriate Educational Content</a></h2>
+<p class="meta">Zhengyuan Liu, Stella Xin Yin, Dion Hoe-Lian Goh, Nancy Chen · BEA 2025 · Workshop</p>
+<p>Proposes COGENT, a curriculum-oriented framework for generating grade-appropriate STEM content that incorporates science concepts, core ideas and learning objectives, controls readability through length, vocabulary and sentence complexity, and uses a “wonder-based” approach to raise engagement. In evaluations by LLM-as-a-judge and human experts, COGENT consistently produced grade-appropriate passages comparable or superior to human references.</p>
+<p lang="zh">提出 COGENT：一个以课程标准为导向、生成适龄 STEM 教学内容的框架，融入科学概念、核心观念和学习目标三类课程要素，通过长度、词汇和句子复杂度控制可读性，并采用“好奇驱动（wonder-based）”的方式提升学生兴趣。在 LLM-as-a-judge 和人类专家的多维评估中，COGENT 生成的文本稳定符合年级水平，质量与人工参考文本相当或更好。</p>
+<p class="tags">content generation · curriculum alignment · readability · STEM education · LLM-as-a-judge</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.bea-1.31/">Automatic Generation of Inference Making Questions for Reading Comprehension Assessments</a></h2>
+<p class="meta">Wanjing (Anya) Ma, Michael Flor, Zuowei Wang · BEA 2025 · Workshop</p>
+<p>Introduces a taxonomy of inference types for reading comprehension and uses GPT-4o with few-shot prompting (with and without chain-of-thought) to generate bridging-inference RC items. GPT-4o produced 93.8% good-quality questions suitable for grade 3-12 operational use, but only 42.6% matched the targeted inference type, suggesting automatic item generation should be combined with human judgment.</p>
+<p lang="zh">提出阅读理解推理类型分类体系，并用 GPT-4o 通过少样本提示（含/不含 chain-of-thought）生成桥接推理类阅读题。GPT-4o 生成的题目中 93.8% 质量良好、可用于 3-12 年级实际测评，但仅 42.6% 准确匹配目标推理类型，表明自动出题需结合人工判断。</p>
+<p class="tags">automatic item generation · reading comprehension · inference questions · GPT-4o · diagnostic assessment</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.bea-1.46/">Advancing Question Generation with Joint Narrative and Difficulty Control</a></h2>
+<p class="meta">Bernardo Leite, Henrique Lopes Cardoso · BEA 2025 · Workshop</p>
+<p>Proposes a Joint Narrative and Difficulty Control strategy that controls both the narrative aspect and the difficulty level when generating reading comprehension questions. Evaluation gives preliminary evidence that the approach is feasible but not effective in all instances, and the paper identifies when it works well and the trade-offs involved.</p>
+<p lang="zh">提出“叙事与难度联合控制”策略，在生成阅读理解题时同时控制题目的叙事维度和难度等级。评估初步表明该方法可行，但并非对所有样例都有效；文章分析了策略表现较好的条件以及应用中的权衡。</p>
+<p class="tags">question generation · difficulty control · reading comprehension · controllable generation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.bea-1.68/">EduCSW: Building a Mandarin-English Code-Switched Generation Pipeline for Computer Science Learning</a></h2>
+<p class="meta">Ruishi Chen, Yiling Zhao · BEA 2025 · Workshop</p>
+<p>Presents EduCSW, an encoder-decoder pipeline that generates natural Mandarin-English code-switched text for computer science instruction from minimal code-mixed examples and parallel corpora. Human annotators rated 60–64% of its outputs natural, versus 22–24% for a fine-tuned NMT baseline and 34–44% for DeepSeek-R1, and the text reaches a Code-Mixing Index of 25.28%.</p>
+<p lang="zh">提出 EduCSW：一个 encoder-decoder 流程，仅用少量现有中英混合样例和平行语料，就能为计算机科学教学生成自然的中英语码转换（code-switching）文本。人工标注认为其 60–64% 的输出自然，明显高于微调 NMT 基线（22–24%）和 DeepSeek-R1（34–44%）；生成文本的 Code-Mixing Index 为 25.28%。</p>
+<p class="tags">code-switching · Mandarin-English · computer science education · text generation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.bea-1.69/">STAIR-AIG: Optimizing the Automated Item Generation Process through Human-AI Collaboration for Critical Thinking Assessment</a></h2>
+<p class="meta">Euigyum Kim, Seewoo Li, Salah Khalil, Hyo Jeong Shin · BEA 2025 · Workshop</p>
+<p>Proposes STAIR-AIG, a human-in-the-loop framework that integrates expert judgment into the review of LLM-generated assessment items, demonstrated on critical thinking items reviewed by a human expert and four OpenAI LLMs. The LLMs rated items consistently but leniently, while the expert was stricter and flagged construct irrelevance and cultural insensitivity, supporting structured, iterative human-AI item review.</p>
+<p lang="zh">提出 STAIR-AIG，一个人在回路（human-in-the-loop）的框架，把专家判断纳入对 LLM 自动生成测评题目（AIG）的审核中，并以批判性思维题为例，由一名专家和四个 OpenAI LLM 分别审题。结果显示 LLM 评分一致性高但偏宽松，专家评分更严格、差异更大，并能发现构念不相关和文化不敏感等问题，说明结构化、可迭代的人机协作审题是可行的。</p>
+<p class="tags">automatic item generation · human-in-the-loop · item review · critical thinking · LLM</p>
+</article>
+<article>
+<h2><a href="https://openreview.net/forum?id=a8AE5PYoEi">Exploring Iterative Enhancement for Improving Learnersourced Multiple-Choice Question Explanations with Large Language Models</a></h2>
+<p class="meta">Qiming Bao, Juho Leinonen, Alex Yuxuan Peng, Wanjun Zhong, Gaël Gendron, Timothy Pistotti, Alice Huang, Paul Denny, Michael Witbrock, Jiamou Liu · ICLR 2024 · Workshop</p>
+<p>Introduces ILearner-LLM, an iterative enhancement framework for learnersourced multiple-choice question explanations, in which an explanation evaluation model fine-tuned on student quality preferences feeds back into an explanation generation model. Experiments with LLaMA2-13B and GPT-4 on five large PeerWise datasets show that it produces higher-quality explanations that closely align with student-written ones.</p>
+<p lang="zh">提出 ILearner-LLM：一个用于改进学习者共创（learnersourcing）多选题解析的迭代增强框架，利用基于学生质量偏好微调的解析评估模型，把反馈回传给解析生成模型以不断优化。在 PeerWise 平台的五个大型数据集上，使用 LLaMA2-13B 和 GPT-4 的实验表明，其生成的解析质量更高，且与学生撰写的解析高度一致。</p>
+<p class="tags">learnersourcing · explanation generation · multiple-choice questions · PeerWise · LLM</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.bea-1.1/">How Good are Modern LLMs in Generating Relevant and High-Quality Questions at Different Bloom’s Skill Levels for Indian High School Social Science Curriculum?</a></h2>
+<p class="meta">Nicy Scaria, Suma Dharani Chenna, Deepak Subramani · BEA 2024 · Workshop</p>
+<p>Evaluates whether LLMs (Falcon 40B, Llama2 70B, Palm 2, GPT 3.5 and GPT 4) can generate relevant, high-quality questions at different Bloom&#39;s taxonomy levels for an Indian state board&#39;s high school social science curriculum. Two experts rated 510 generated questions with a nine-item rubric, finding 91.56% relevant and of high quality.</p>
+<p lang="zh">评估多种 LLM（Falcon 40B、Llama2 70B、Palm 2、GPT 3.5 和 GPT 4）能否为印度某邦教育委员会的高中社会科学课程生成符合不同布鲁姆（Bloom）认知层级的相关且高质量的题目。两名专家使用九项评分细则评估了 510 道生成题目，其中 91.56% 被认为相关且质量高。</p>
+<p class="tags">question generation · Bloom&#39;s taxonomy · LLM · social science · India</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.bea-1.24/">Towards Fine-Grained Pedagogical Control over English Grammar Complexity in Educational Text Generation</a></h2>
+<p class="meta">Dominik Glandorf, Detmar Meurers · BEA 2024 · Workshop</p>
+<p>Studies whether GPT-3.5, GPT-4 and the open Mistral model can generate, detect and control English grammar patterns for learners at specific proficiency levels. GPT-generated grammar examples are accurate but too homogeneous, BERT-based classifiers detect the patterns well, and ranking Mistral&#39;s sentence candidates with these classifiers yields more level-appropriate grammar than GPT-4.</p>
+<p lang="zh">研究 GPT-3.5、GPT-4 和开源 Mistral 能否为特定水平的英语学习者生成、识别并控制语法结构。GPT 生成的语法例句准确但过于单一；基于 BERT 的分类器能很好地识别这些结构；用这些分类器对 Mistral 的候选句子排序，所得语法比 GPT-4 更符合目标水平。</p>
+<p class="tags">grammar complexity · controllable text generation · English learners · LLM</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.bea-1.29/">Automated Sentence Generation for a Spaced Repetition Software</a></h2>
+<p class="meta">Benjamin Paddags, Daniel Hershcovich, Valkyrie Savage · BEA 2024 · Workshop</p>
+<p>Presents AllAI, a language-learning app that teaches second-language vocabulary through sentence-based spaced repetition by combining words due for review into sentences while still scheduling each word separately. Few-shot prompting and retrieval of existing corpus sentences performed best for correctness and scheduling. In a study with 26 Danish learners, new words were learned about four times faster than with conventional spaced repetition, and the retrieval method was rated significantly more enjoyable.</p>
+<p lang="zh">提出 AllAI，一款通过基于句子的间隔重复（spaced repetition）教授二语词汇的应用：把到期复习的单词组合进句子中，同时仍为每个单词单独排程。在正确性和排程方面，few-shot 提示与检索语料库已有句子两种方法表现最好。在 26 名丹麦学习者的研究中，新词学习速度约为传统间隔重复的四倍，检索方法的趣味性评价显著更高。</p>
+<p class="tags">spaced repetition · vocabulary learning · sentence generation · second language</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.bea-1.4/">Using Learning Analytics for Adaptive Exercise Generation</a></h2>
+<p class="meta">Tanja Heck, Detmar Meurers · BEA 2023 · Workshop</p>
+<p>Argues that distractors for single-choice language-learning exercises should come from dynamic learning analytics on half-open exercises rather than static learner-corpus analysis, to support each learner&#39;s zone of proximal development. Demonstrates how a system&#39;s error diagnosis module can be reused to automatically generate and adapt distractors, and to inform learning goals and chunking in Jumbled Sentences exercises.</p>
+<p lang="zh">主张语言学习单选题的干扰项应来自基于半开放练习的动态学习分析，而非对学习者语料的静态分析，以契合每位学习者的最近发展区。展示了如何复用系统的错误诊断模块来自动生成和调整干扰项，并为乱序句子（Jumbled Sentences）练习的学习目标和分块提供依据。</p>
+<p class="tags">exercise generation · distractor generation · learning analytics · language learning · ZPD</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.bea-1.9/">Enhancing Human Summaries for Question-Answer Generation in Education</a></h2>
+<p class="meta">Hannah Gonzalez, Liam Dugan, Eleni Miltsakaki, Zhiqi Cui, Jiaxuan Ren, Bryan Li, Shriyash Upadhyay, Etan Ginsberg, Chris Callison-Burch · BEA 2023 · Workshop</p>
+<p>Studies generating question-answer pairs from educational materials using summaries as input. Shows that LLMs are not yet good enough at producing summaries for question generation, and introduces a method that expands bullet-point student notes into full summaries, which yields higher-quality questions in a large-scale human annotation study. Releases a dataset of 9.2K human annotations of generated questions.</p>
+<p lang="zh">研究以摘要为输入、为教育材料生成问答对。作者发现 LLM 目前还不足以生成适合问题生成（QG）的摘要，并提出把学生的要点式笔记扩写为完整摘要的方法；大规模人工标注研究表明该方法能生成更高质量的问题。作者还发布了包含 9.2K 条生成问题人工标注的数据集。</p>
+<p class="tags">question generation · summarization · student notes · LLM</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.bea-1.22/">Improving Reading Comprehension Question Generation with Data Augmentation and Overgenerate-and-rank</a></h2>
+<p class="meta">Nischal Ashok Kumar, Nigel Fernandez, Zichao Wang, Andrew Lan · BEA 2023 · Workshop</p>
+<p>Proposes a data augmentation method that adds diverse questions for the same context and answer, and an overgenerate-and-rank method that picks the best question from candidates, for answer-aware reading comprehension question generation. On FairytaleQA it gains 5% absolute ROUGE-L over the best existing method and is effective at generating harder implicit questions.</p>
+<p lang="zh">针对给定答案的阅读理解问题生成，提出两种方法：数据增强（为同一语境和答案补充多样化问题）和“先多生成再排序”（overgenerate-and-rank）从候选中选出最佳问题。在 FairytaleQA 上 ROUGE-L 比现有最佳方法绝对提升 5%，并能有效生成更难的隐含型问题。</p>
+<p class="tags">question generation · reading comprehension · data augmentation · FairytaleQA</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.bea-1.30/">You’ve Got a Friend in ... a Language Model? A Comparison of Explanations of Multiple-Choice Items of Reading Comprehension between ChatGPT and Humans</a></h2>
+<p class="meta">George Duenas, Sergio Jimenez, Geral Mateus Ferro · BEA 2023 · Workshop</p>
+<p>Compares explanations of reading comprehension multiple-choice options written by ChatGPT with those written by human item writers, using two context-dependent item sets built with Evidence-Centered Design. ChatGPT produces explanations with different types of information that are comparable to human ones, and could give item writers additional information to improve their explanations.</p>
+<p lang="zh">比较 ChatGPT 与人工命题者为阅读理解选择题各选项撰写的解释，使用两套基于证据中心设计（Evidence-Centered Design）编制的情境依赖题组。结果显示 ChatGPT 能生成包含不同类型信息、与人工相当的解释，还能为命题者提供补充信息以完善解释。</p>
+<p class="tags">multiple-choice items · ChatGPT · reading comprehension · item writing</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.bea-1.34/">Generating Better Items for Cognitive Assessments Using Large Language Models</a></h2>
+<p class="meta">Antonio Laverghetta Jr., John Licato · BEA 2023 · Workshop</p>
+<p>Asks whether LLMs can generate test items with better psychometric properties than existing ones, using natural language inference (NLI) items and a prompting strategy that includes both the best and worst items. GPT-3-generated items often showed improved psychometric properties along with good content, convergent and discriminant validity evidence.</p>
+<p lang="zh">探究 LLM 能否生成心理测量性质优于现有题目的新题，以自然语言推理（NLI）题目为对象，设计在 prompt 中同时放入最好与最差题目的提示策略。GPT-3 生成的题目在许多情况下心理测量性质更好，且具备良好的内容效度、聚合效度与区分效度证据。</p>
+<p class="tags">automated item generation · psychometrics · GPT-3 · prompting</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.bea-1.47/">Comparing Neural Question Generation Architectures for Reading Comprehension</a></h2>
+<p class="meta">E. Margaret Perkoff, Abhidip Bhattacharyya, Jon Z. Cai, Jie Cao · BEA 2023 · Workshop</p>
+<p>Compares three neural architectures for reading-comprehension question generation on narratives and textbooks, testing whether adding question attributes to the input helps. T5 performs best overall (RougeL 0.536 on narratives, 0.316 on textbooks), and attributes improve some question types such as Action and Character, though not for all models.</p>
+<p lang="zh">比较三种神经网络架构在叙事文本和教科书两类阅读材料上生成阅读理解题的效果，并检验在输入中加入题目属性是否有帮助。T5 整体表现最好（叙事语料 RougeL 0.536，教科书语料 0.316）；属性信息能提升 Action、Character 等部分题型的质量，但并非对所有模型都有效。</p>
+<p class="tags">question generation · reading comprehension · T5 · neural architectures</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.bea-1.51/">Learning from Partially Annotated Data: Example-aware Creation of Gap-filling Exercises for Language Learning</a></h2>
+<p class="meta">Semere Kiros Bitew, Johannes Deleu, A. Seza Doğruöz, Chris Develder, Thomas Demeester · BEA 2023 · Workshop</p>
+<p>Explores turning existing texts into new grammar gap-filling exercises based only on an example exercise, without explicit instructions or annotation of the intended grammar topic. Contributes a neural architecture for this task and a real-world French grammar benchmark dataset; the model beats a competitive baseline classifier by 8 F1 points, reaching an average F1 of 82%.</p>
+<p lang="zh">研究只依据一道示例练习、无需明确说明或语法点标注，就把现有文本转换为新的语法填空练习。论文提出专门的神经网络结构和一个真实的法语语法基准数据集；模型比强基线分类器高 8 个 F1 百分点，平均 F1 达 82%。</p>
+<p class="tags">exercise generation · gap-filling · French grammar · partially annotated data</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.bea-1.52/">Evaluating Reading Comprehension Exercises Generated by LLMs: A Showcase of ChatGPT in Education Applications</a></h2>
+<p class="meta">Changrong Xiao, Sean Xin Xu, Kunpeng Zhang, Yufang Wang, Lei Xia · BEA 2023 · Workshop</p>
+<p>Implements a ChatGPT-based system that generates personalized reading comprehension passages and exercise questions for middle school English learners in China, tested in a real classroom setting with teachers and students. Automatic and manual evaluations show the generated materials are suitable for students and even surpass existing human-written ones, with feedback from experienced educators informing future LLM-based educational systems.</p>
+<p lang="zh">实现了一个基于 ChatGPT 的系统，为中国初中英语学习者生成个性化的阅读理解文章和练习题，并在有教师和学生参与的真实课堂中应用。自动与人工评估表明，生成材料适合学生使用，质量甚至超过现有人工编写的材料；资深教师的反馈也为未来基于 LLM 的教育系统设计提供了参考。</p>
+<p class="tags">reading comprehension · exercise generation · ChatGPT · English learning</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.bea-1.55/">MultiQG-TI: Towards Question Generation from Multi-modal Sources</a></h2>
+<p class="meta">Zichao Wang, Richard Baraniuk · BEA 2023 · Workshop</p>
+<p>Introduces question generation from multi-modal (image and text) sources and proposes MultiQG-TI, which feeds an image-to-text description and OCR-extracted image text together with the input text into a fine-tuned text-only question generator. On ScienceQA it significantly outperforms few-shot ChatGPT despite having hundred-times fewer trainable parameters, and analyses confirm that both visual and textual signals are needed.</p>
+<p lang="zh">提出从多模态（图像+文本）来源生成问题的新任务及方法 MultiQG-TI：用图像描述模型和 OCR 分别获得图片的文字描述和图中文字，再与输入文本一起送入微调后的纯文本问题生成器。在 ScienceQA 上，它的可训练参数少约百倍，却显著优于少样本提示的 ChatGPT；分析也证实视觉与文本信号都不可或缺。</p>
+<p class="tags">question generation · multimodal · OCR · ScienceQA</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2022.bea-1.10/">Automatic True/False Question Generation for Educational Purpose</a></h2>
+<p class="meta">Bowei Zou, Pengfei Li, Liangming Pan, Ai Ti Aw · BEA 2022 · Workshop</p>
+<p>Proposes TF-QG, an unsupervised approach that generates true/false reading-comprehension questions from a passage, combining a template-based framework built on NLP techniques with a generative framework using a masking-and-infilling strategy. Human evaluation shows the questions are high quality, and they challenge state-of-the-art NLI, QA and fact verification models.</p>
+<p lang="zh">提出无监督判断题生成方法 TF-QG，从给定段落自动生成阅读理解判断题：结合基于多种 NLP 技术的模板框架，以及采用“遮盖-填充”策略的生成框架。人工评估表明生成题目质量高，且这些题目对 NLI、QA 和事实核查的 SOTA 模型构成挑战。</p>
+<p class="tags">question generation · true/false questions · reading comprehension · unsupervised</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2022.bea-1.20/">Parametrizable exercise generation from authentic texts: Effectively targeting the language means on the curriculum</a></h2>
+<p class="meta">Tanja Heck, Detmar Meurers · BEA 2022 · Workshop</p>
+<p>Presents a parametrizable tool that generates exercises from authentic texts to practice the language means on a school curriculum, combining a language-aware search engine that finds texts rich in the targets with NLP that turns them into in-context exercise items, plus a configuration panel to adjust exercise complexity. An evaluation on web documents for language means from the 7th-grade English curriculum in German secondary school showed the approach successfully supports generating such exercises.</p>
+<p lang="zh">提出一个可参数化的练习生成工具：从真实文本中生成练习，用于操练课程大纲中的语言点。它结合了“语言感知”搜索引擎（找出富含目标语言点的文本）与 NLP 技术（把目标转为嵌在原文语境中的练习题），并提供配置面板调节练习难度。基于德国中学七年级英语课程语言点、使用网页文本的评估表明，该方法能有效支持此类练习的生成。</p>
+<p class="tags">exercise generation · authentic texts · language learning · curriculum</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2022.bea-1.21/">Selecting Context Clozes for Lightweight Reading Compliance</a></h2>
+<p class="meta">Greg Keim, Michael Littman · BEA 2022 · Workshop</p>
+<p>Explores using large language models to select inline context clozes that discourage skipping during reading: the reader must supply a missing word that would be hard to guess if earlier material was skipped. Words are scored by the contrast between their likelihood with and without prior sentences as context, and an initial human-participant test indicates the method finds clozes with this property.</p>
+<p lang="zh">探索用大语言模型挑选文中的上下文完形空（context cloze）来促使读者不跳读：读者需要补出一个若跳过前文就很难猜到的词。方法根据每个词在有无前文语境下的概率差异打分，优先在差异大的位置挖空；初步的人类被试测试表明该方法能找到具备这一性质的完形空。</p>
+<p class="tags">reading compliance · cloze · language models · reading comprehension</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2022.bea-1.26/">Educational Multi-Question Generation for Reading Comprehension</a></h2>
+<p class="meta">Manav Rathod, Tony Tu, Katherine Stasaski · BEA 2022 · Workshop</p>
+<p>Proposes Multi-Question Generation, a new task of generating several semantically similar but lexically diverse questions that assess the same concept, together with an evaluation framework based on desirable question qualities. Comparing approaches in the two-question setting reveals a trade-off between answerability and lexical diversity; preliminary results explore sampling more than two questions.</p>
+<p lang="zh">提出“多问题生成”新任务：为同一概念生成多个语义相近但措辞不同的问题，并基于理想问题特性设计评估框架。在生成两个问题的设置下比较多种方法，发现可回答性与词汇多样性之间存在权衡；论文还初步探索了采样生成两个以上问题。</p>
+<p class="tags">question generation · reading comprehension · lexical diversity · evaluation framework</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2021.bea-1.17/">Automatically Generating Cause-and-Effect Questions from Passages</a></h2>
+<p class="meta">Katherine Stasaski, Manav Rathod, Tony Tu, Yunfang Xiao, Marti A. Hearst · BEA 2021 · Workshop</p>
+<p>Proposes generating deeper cause-and-effect questions by extracting causal relations from passages, using a linguistically grounded causal relation classifier, and feeding them to a neural question generator. Releases a public set of cause-and-effect questions and shows that fine-tuning on a small set of them improves both question generation and question answering in automatic and manual evaluations.</p>
+<p lang="zh">提出从篇章中抽取因果关系（基于按语言类别分类因果关系的抽取器），再输入神经题目生成器，以生成更有深度的因果类问题。发布了一个公开的因果问题集，并表明在少量此类问题上微调可以同时提升题目生成和问答的自动与人工评测结果。</p>
+<p class="tags">question generation · causal relations · reading passages · question answering</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2020.bea-1.10/">Distractor Analysis and Selection for Multiple-Choice Cloze Questions for Second-Language Learners</a></h2>
+<p class="meta">Lingyu Gao, Kevin Gimpel, Arnar Jensson · BEA 2020 · Workshop</p>
+<p>Builds a dataset with manual annotations for distractor selection in multiple-choice cloze questions for second-language learners. Simple features of the distractor and correct answer correlate with annotator choices, and large-scale pretrained models that measure the distractor&#39;s fit in context add substantial benefit. Proposes and trains models for automatic distractor selection and quantifies the importance of their components.</p>
+<p lang="zh">为面向二语学习者的多选完形填空题构建带人工标注的干扰项选择数据集。干扰项和正确答案的简单特征与标注者的选择相关，而用大规模预训练模型衡量干扰项与上下文的契合度能带来明显增益。在此基础上提出并训练自动选择干扰项的模型，并量化各组件的重要性。</p>
+<p class="tags">distractor generation · cloze questions · second language learning · dataset</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/3184558.3191534">Automatic Generation of Quizzes from DBpedia According to Educational Standards</a></h2>
+<p class="meta">Oscar Rodríguez Rocha, Catherine Faron-Zucker · WWW 2018 · Workshop</p>
+<p>Presents an approach to automatically generate educational quizzes aligned with official French educational standards from Linked Open Data knowledge bases such as DBpedia. Quizzes are generated from two different knowledge bases, and both knowledge bases are evaluated.</p>
+<p lang="zh">提出一种利用 DBpedia 等关联开放数据（LOD）知识库、依据法国官方教育标准自动生成教育测验的方法。测验由两个不同知识库生成，并对这两个知识库进行了评估。</p>
+<p class="tags">quiz generation · DBpedia · Linked Open Data · educational standards</p>
+</article>
+</div></main>
+<footer><div class="wrap"><a href="https://wkeaner.github.io/ai-cs-edu-papers/">Search all papers</a> · <a href="https://wkeaner.github.io/ai-cs-edu-papers/topics/">All topics</a> · <a href="https://github.com/wkeaner/ai-cs-edu-papers">Data and code on GitHub</a> · List last updated December 22, 2026</div></footer>
+</body>
+</html>

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misconceptions &amp; errors papers from AI and CS conferences | AI/CS + Edu Papers</title>
+<meta name="description" content="51 education papers in the topic Misconceptions &amp; errors, from venues such as ACL, BEA, EMNLP, ICML, Findings of EMNLP, 2012–2026, each with a short summary and a link to the paper.">
+<link rel="canonical" href="https://wkeaner.github.io/ai-cs-edu-papers/topics/misconceptions-and-errors.html">
+<meta property="og:title" content="Misconceptions &amp; errors papers from AI and CS conferences | AI/CS + Edu Papers">
+<meta property="og:description" content="51 education papers in the topic Misconceptions &amp; errors, from venues such as ACL, BEA, EMNLP, ICML, Findings of EMNLP, 2012–2026, each with a short summary and a link to the paper.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wkeaner.github.io/ai-cs-edu-papers/topics/misconceptions-and-errors.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23ba0c2f%27/%3E%3C/svg%3E">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="8b13e19f-db47-48a0-ba43-9ce5aad97894" data-domains="wkeaner.github.io"></script>
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#111,#f1f1f1);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#e4e4e4,#2a2a2a);--bg:light-dark(#fff,#0e0e0e);--red:#ba0c2f;--acc:light-dark(#ba0c2f,#ff6b81)}
+*{box-sizing:border-box}body{margin:0;font-family:"Times New Roman",Times,serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--bg)}
+a{color:var(--acc)}.wrap{max-width:960px;margin:0 auto;padding-inline:max(4vw,16px)}
+header{background:#000;color:#fff;border-bottom:4px solid var(--red);padding:20px 0 28px}header a{color:#fff}
+header .home{font-weight:700;text-decoration:none}h1{font-size:clamp(30px,4vw,44px);line-height:1.1;margin:22px 0 10px}
+header p{margin:0;color:#d4d4d4}main{padding:28px 0 48px}
+article{border-bottom:1px solid var(--line);padding:16px 0}article h2{font-size:20px;line-height:1.3;margin:0 0 4px}
+.meta{color:var(--mute);font-size:15px;margin:0 0 6px}.aw{color:var(--acc)}article p{margin:0 0 6px}.tags{font-size:15px;color:var(--mute)}
+ul.topics{padding-left:20px}ul.topics li{margin:6px 0}footer{border-top:1px solid var(--line);padding:24px 0 32px;color:var(--mute);font-size:15px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="home" href="https://wkeaner.github.io/ai-cs-edu-papers/">AI/CS + Edu Papers</a>
+<h1>Misconceptions &amp; errors</h1>
+<p lang="zh">误概念与错误分析</p>
+<p>51 papers from AI and CS conferences, award papers first. To search or filter, use the <a href="https://wkeaner.github.io/ai-cs-edu-papers/">main page</a>.</p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2><a href="https://aclanthology.org/2026.acl-long.690/">MalruleLib: Large-Scale Executable Misconception Reasoning with Step Traces for Modeling Student Thinking in Mathematics</a></h2>
+<p class="meta">Xinghe Chen, Naiming Liu, Shashank Sonkar · ACL 2026 · Main · long</p>
+<p>Introduces MalruleLib, a framework grounded in 67 learning-science and math education sources that turns documented misconceptions into executable procedures: 101 malrules over 498 parameterized templates, producing paired traces of correct and malrule-consistent student reasoning and over one million instances. It defines Malrule Reasoning Accuracy (MRA), inferring a misconception from one worked mistake and predicting the next answer; across nine language models (4B-120B), accuracy drops from 66% on direct solving to 40% on cross-template misconception prediction, while student step traces improve prediction by 3-15%.</p>
+<p lang="zh">提出 MalruleLib，一个依据 67 篇学习科学与数学教育文献、把已记录的错误概念转化为可执行程序的框架：在 498 个参数化题目模板上编码 101 条错误规则，生成正确推理与符合错误规则的学生推理的成对步骤轨迹，可产生超过一百万个实例。作者定义了错误规则推理准确率（MRA），即从一道错题推断错误概念并预测学生下一题答案；九个语言模型（4B-120B）的准确率从直接解题的 66% 降至跨模板错误概念预测的 40%，提供学生步骤轨迹可使预测提升 3-15%。</p>
+<p class="tags">misconceptions · student modeling · mathematics · LLM · benchmark</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.aacl-long.221/">The Error Is the Signal: Misconception Discovery via Step-Error Annotation Clustering</a></h2>
+<p class="meta">Robinson Vasquez Ferrer, Mrinmaya Sachan, Shashank Sonkar · AACL 2026 · Main · long</p>
+<p>Argues that clustering student errors to discover misconceptions works only with a good input representation, and builds a pipeline that generates LLM step-error annotations and then embeds and clusters them. On MalruleLib, clustering annotations alone beats clustering the full problem and response, annotation-based representations also do well on Eedi and MalAlgoQA, and the pipeline outputs candidate misconception descriptions and coherence scores for expert review.</p>
+<p lang="zh">指出通过聚类学生错误来发现误概念，关键在于输入表示的质量；为此构建流程：先用 LLM 生成步骤级错误标注，再对标注做嵌入和聚类。在 MalruleLib 上，仅聚类标注就优于聚类完整题目与作答；基于标注的表示在 Eedi 和 MalAlgoQA 上同样表现良好；该流程还会生成候选误概念描述和一致性分数，便于专家审核。</p>
+<p class="tags">misconception discovery · clustering · step-error annotation · Eedi · LLM</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.emnlp-main.712/">MisconceptionBench: Evaluating LLMs on Science Misconceptions and Student Response Distributions</a></h2>
+<p class="meta">Ying Zhang, Zhaoji Wang, Chenyu Zhang, Yizhu Gao, Wenchao Ma, Xiaoming Zhai · EMNLP 2026 · Main · long</p>
+<p>Introduces MisconceptionBench, with 761 K-12 science items, 1,474 expert-annotated distractors and response distributions from more than 150,000 students, and evaluates eight LLMs on misconception matching, misconception generation and student response distribution prediction. Clear LLM gains in matching appear only with four candidates (GPT-4o and Llama-3.3-70B beat TF-IDF and MiniLM); top models reach Hit@1 of 38.5-39.6% in generation; and no model exceeds F1=0.21 on identifying grade-band differences in responses.</p>
+<p lang="zh">提出 MisconceptionBench，包含 761 道 K-12 科学题、1,474 个专家标注的干扰项以及来自 15 万多名学生的作答分布，并在三项任务上评测八个 LLM：misconception 匹配、misconception 生成和学生作答分布预测。匹配任务中只有在四选一时 LLM 才明显领先（GPT-4o 和 Llama-3.3-70B 显著优于 TF-IDF 和 MiniLM）；生成任务中最强模型的 Hit@1 为 38.5-39.6%；作答分布预测中没有模型在识别年级段差异上超过 F1=0.21。</p>
+<p class="tags">misconceptions · benchmark · science education · distractors · student response distributions</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.aacl-long.112/">MisconceptDialogue: Evaluation Criteria Shape Measured Success in LLM Math Tutoring</a></h2>
+<p class="meta">Woojin Lee, Yoonkyu Woo, Jinah Kim, Hyeok-Min Gwon, Jin-Xia Huang · AACL 2026 · Main · long</p>
+<p>Introduces MisconceptDialogue, an automated framework in which five open-weight LLM tutors (7B–14B) work with LLM-simulated students across more than 5,000 dialogues, and shows that evaluation criteria shape measured success: exact-match scoring gives a 42.1% remediation success rate while a human-calibrated LLM judge gives 81.3% on the same dialogues. Tutors are also largely insensitive to whether they receive the true or a swapped misconception, and the authors argue for multi-criterion, human-anchored evaluation.</p>
+<p lang="zh">提出 MisconceptDialogue 自动化框架：五个 7B–14B 开源权重 LLM 导师与 LLM 模拟学生进行了 5,000 多场对话。结果显示评估标准会左右“成功率”：在同一批对话上，精确匹配评分得到 42.1% 的误概念纠正成功率，而经人工校准的 LLM 评审得到 81.3%。导师对给出的是真实误概念还是被替换的误概念也几乎不敏感；作者主张采用多标准、有人类锚定的评估方式。</p>
+<p class="tags">misconceptions · LLM tutoring · evaluation methodology · simulated students · math</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.acl-long.983/">Tailoring Diagnostic Modeling to Individual Learners: Personalized Distractor Generation via MCTS-Guided Reasoning Reconstruction</a></h2>
+<p class="meta">Tao Wu, Jingyuan Chen, Wang Lin, Jian Zhan, Mengze Li, Fangzhou Jin, Min Zhang, Kun Kuang, Fei Wu · ACL 2026 · Main · long</p>
+<p>Introduces Personalized Distractor Generation, which tailors MCQ distractors to each student&#39;s cognitive flaws inferred from their past answers, and proposes a training-free two-stage framework: MCTS reconstructs the student&#39;s reasoning from past errors into a misconception prototype, which then guides simulated reasoning on new questions. On 1,361 students across 6 subjects, it outperforms existing methods at generating plausible, personalized distractors and also adapts to group-level settings.</p>
+<p lang="zh">提出个性化干扰项生成任务：根据学生过往作答推断其认知缺陷，为其量身生成选择题干扰项；并给出一个无需训练的两阶段框架——先用蒙特卡洛树搜索（MCTS）从历史错误中重建学生的推理过程，形成个体误概念原型，再用该原型指导在新题上的推理模拟。在 6 个学科 1,361 名学生上的实验表明，该方法生成的个性化干扰项更合理，优于现有方法，并能适用于群体层面。</p>
+<p class="tags">distractor generation · misconceptions · MCTS · personalization · multiple-choice questions</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.eacl-long.132/">MathEDU: Feedback Generation on Problem-Solving Processes for Mathematical Learning Support</a></h2>
+<p class="meta">Wei-Ling Hsu, Yu-Chien Tang, An-Zi Yen · EACL 2026 · Main · long</p>
+<p>Introduces MathEDU, a dataset of authentic student math problem-solving processes paired with teacher-written feedback, and evaluates models on three hierarchical tasks: answer correctness classification, error identification and feedback generation. Fine-tuning improves correctness classification and error-step location, but generated feedback remains far from teachers&#39;: it is often verbose and misses the student&#39;s underlying misconceptions.</p>
+<p lang="zh">发布 MathEDU 数据集，包含真实学生的数学解题过程及对应的教师书面反馈，并在三个层级任务上评估模型：答案正误判断、错误识别和反馈生成。微调能有效提升正误判断和错误步骤定位，但模型生成的反馈与教师反馈差距明显：往往冗长，且没有针对学生背后的错误概念（misconception）给出解释。</p>
+<p class="tags">math feedback · error identification · misconceptions · dataset</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.acl-long.1858/">KASER: Knowledge-Aligned Student Error Simulator for Open-Ended Coding Tasks</a></h2>
+<p class="meta">Zhangqi Duan, Nigel Fernandez, Andrew Lan · ACL 2026 · Main · long</p>
+<p>Presents KASER (Knowledge-Aligned Student Error Simulator), which trains an LLM with reinforcement learning to simulate student errors on open-ended coding tasks, using a hybrid reward for code similarity to ground truth, error matching and prediction diversity to avoid mode collapse. On two real-world datasets it beats baselines on code and error prediction per student-problem pair, and on error coverage and simulated code diversity per problem.</p>
+<p lang="zh">提出 KASER（知识对齐的学生错误模拟器），用强化学习训练 LLM 模拟学生在开放式编程题上的错误，混合奖励涵盖与真实代码的相似度、错误匹配和预测多样性，以缓解 mode collapse。在两个真实数据集上，它在“学生-题目”层面的代码与错误预测、以及题目层面的错误覆盖度和模拟代码多样性上都优于 baseline。</p>
+<p class="tags">student simulation · error prediction · reinforcement learning · programming education · LLM</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.emnlp-main.2646/">XYBench: Can LLMs Respond Pragmatically to Queries with Misconceptions?</a></h2>
+<p class="meta">Akhila Yerukola, Jena D. Hwang, Mingqian Zheng, Jenna Godsey, Hyunwoo Kim, Valentina Pyatkin, Jennifer Hu, Maarten Sap · EMNLP 2026 · Main · long</p>
+<p>Introduces XYBench, a benchmark of 8,115 user queries containing misconceptions from technical and everyday domains, testing whether LLMs spot the misconception and address the underlying need. Even strong models mostly answer the literal request, lag behind humans at spotting misconceptions, and struggle to generate pragmatic responses even when they prefer them in multiple-choice settings.</p>
+<p lang="zh">提出 XYBench，一个包含 8,115 条带有误解的用户提问的基准，覆盖技术和日常领域，检验 LLM 能否识别误解并解决用户的真实需求。结果显示，即使是强模型也大多只回答字面请求，识别误解的能力落后于人类，并且即便在多选设置中偏好务实回答，也难以自己生成这样的回答。</p>
+<p class="tags">benchmark · misconceptions · LLM evaluation · pragmatics</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.emnlp-main.33/">From Passive Response to Proactive Correction: Enhancing LLM Robustness Against Input Fact Perturbations</a></h2>
+<p class="meta">Ping Wang, Xiangguo Sun, Bingbing Xu, Guocong Li, Xiaofeng Meng · EMNLP 2026 · Main · long</p>
+<p>Targets LLMs&#39; confident but wrong answers when user input contains a false premise, proposing DEDUCE, a three-stage framework that detects factual errors, devises correction strategies and corrects the misconception while answering. Also introduces MisFactQA, a benchmark of factual errors at varying degrees, with new robustness metrics, and reports gains on TruthfulQA, FalseQA and MisFactQA across Qwen, LLaMA and Gemma models.</p>
+<p lang="zh">针对用户输入含错误前提时 LLM 给出自信但错误回答的问题，提出三阶段框架 DEDUCE：检测事实错误、制定纠正策略，并在回答时纠正错误认识。同时提出包含不同程度事实错误的基准 MisFactQA 及新的鲁棒性指标，在 Qwen、LLaMA、Gemma 模型上于 TruthfulQA、FalseQA 和 MisFactQA 上均取得提升。</p>
+<p class="tags">LLM robustness · false premises · fact correction · benchmark</p>
+</article>
+<article>
+<h2><a href="https://proceedings.mlr.press/v306/yu26ac.html">Evaluating AI Grading on Real-World Handwritten College Mathematics: A Large-Scale Study Toward a Benchmark</a></h2>
+<p class="meta">Zhiqi Yu, Xingping Liu, Haobin Mao, Mingshuo Liu, Long Chen, Jack Xin, Yifeng Yu · ICML 2026 · Main · long</p>
+<p>Presents a large-scale study of AI grading on real handwritten single-variable calculus work from UC Irvine, using OCR-conditioned LLMs with rubric-guided prompting to score and give formative feedback on thousands of quiz submissions from nearly 800 students. Results align strongly with TA grades, and most AI feedback was rated correct or acceptable. Analyzes failure modes, proposes rubric- and prompt-design principles and a multi-perspective evaluation protocol, and outlines a benchmark for grading handwritten mathematics.</p>
+<p lang="zh">对 UC Irvine 真实的手写单变量微积分作业开展大规模 AI 评分研究：使用基于 OCR 的 LLM 和评分细则引导的提示，为近 800 名学生的数千份小测提交打分并给出形成性反馈。结果与助教评分高度一致，大多数 AI 反馈被评为正确或可接受。研究分析了主要失败模式，提出评分细则与提示设计原则及多视角评估协议，并规划了手写数学 AI 评分的标准化基准。</p>
+<p class="tags">AI grading · handwritten math · OCR · formative feedback · benchmark</p>
+</article>
+<article>
+<h2><a href="https://icml.cc/virtual/2026/poster/66137">Fix the Mind, Not the Move: Interpretable AI Assistance via Knowledge-Gap Localization</a></h2>
+<p class="meta">Ayano Hiranaka, Ya-Chuan Hsu, Stefanos Nikolaidis, Erdem Biyik, Daniel Seita · ICML 2026 · Main · long</p>
+<p>Introduces SENSEI, which infers a user&#39;s misconceptions from interaction behavior over a structured knowledge representation and gives minimal yet sufficient suggestions to correct them, instead of correcting individual actions. Across three long-horizon tasks it generalizes zero-shot to multiple overlapping misconceptions after training only on single-misconception cases. A user study shows it identifies real human misconceptions and corrects 90% of student misconceptions, improving task performance.</p>
+<p lang="zh">提出 SENSEI 框架：基于结构化知识表示，从交互行为中推断用户的 misconception，并给出最少但足够的纠正建议，而不是只纠正单个动作。在三个长程任务中，仅用单一误解样本训练即可 zero-shot 泛化到多个重叠误解。用户研究表明它能识别真实的人类误解，纠正了 90% 的学生误解，并提升任务表现。</p>
+<p class="tags">misconceptions · human-AI collaboration · knowledge-gap localization · interpretability</p>
+</article>
+<article>
+<h2><a href="https://proceedings.mlr.press/v306/jiang26bg.html">Seeing Symbols, Missing Structure: A Real-World Handwritten Mathematical Expression Recognition Benchmark for Large Models</a></h2>
+<p class="meta">Sheng Jiang, Lin Zhu, Runrui Li, Mei Wang, Qiannan Zhu, Yaoyao Zhong, Hua Huang · ICML 2026 · Main · long</p>
+<p>Introduces a real-world handwritten benchmark of 13 categories of structurally complex mathematical expressions for large models. Large vision-language models lose accuracy as structural complexity rises even when symbol-level accuracy is high, with most failures due to structural mis-parsing and confusion over symbol roles rather than visual perception; a training-free, schema-anchored inference framework raises ExpRate on Qwen-8B from 11.63% to 24.52%.</p>
+<p lang="zh">针对大模型提出一个真实场景手写数学表达式识别基准，涵盖 13 类结构复杂的表达式。研究发现，即使符号级准确率很高，大型视觉-语言模型的准确率也会随结构复杂度上升而下降，失败主要来自结构解析错误和符号角色混淆，而非视觉感知错误；作者提出无需训练、以结构模式为锚的推理框架，使 Qwen-8B 的 ExpRate 从 11.63% 提升到 24.52%。</p>
+<p class="tags">handwritten math recognition · benchmark · vision-language models · structural parsing</p>
+</article>
+<article>
+<h2><a href="https://cvpr.thecvf.com/virtual/2026/poster/40038">EduDiag: A Benchmark for Educational Diagnostic Reasoning with Error Tracing and Correction on Large Multimodal Models</a></h2>
+<p class="meta">Jiali Chen, Yuqi Xue, Xusen Hei, DingBa Fu, Yuancheng Wei, Jiayuan Xie, Yi Cai · CVPR 2026 · Main · long</p>
+<p>Introduces EduDiag, a benchmark that asks large multimodal models to reconstruct the erroneous reasoning chain behind a student&#39;s incorrect answer and give corrective feedback, with 8K human-verified chains across commonsense, science and mathematics. Across 24 LMMs even leading proprietary models struggle and SFT gives only marginal gains; error tracing is the main bottleneck, GRPO mitigates it, and GRPO-tuned models can generate plausible distractors for multiple-choice questions.</p>
+<p lang="zh">提出 EduDiag 基准，要求大型多模态模型 (LMM) 根据学生的错误答案重建其错误推理链并给出纠正反馈，包含常识、科学、数学三个领域的 8K 条经人工核验的错误推理链。对 24 个 LMM 的评测显示，即便领先的闭源模型也表现吃力，SFT 提升有限；错误追溯是主要瓶颈，GRPO 能缓解这一问题，且经 GRPO 优化的模型可生成合理的选择题干扰项。</p>
+<p class="tags">benchmark · error diagnosis · multimodal models · GRPO · distractor generation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.acl-long.1154/">Generating Plausible Distractors for Multiple-Choice Questions via Student Choice Prediction</a></h2>
+<p class="meta">Yooseop Lee, Suin Kim, Yohan Jo · ACL 2025 · Main · long</p>
+<p>Presents a pipeline for generating MCQ distractors that students are more likely to choose: a pairwise ranker reasons about student misconceptions to judge which of two distractors is more plausible, and its rankings train a distractor generator via Direct Preference Optimization (DPO). On computer science subjects (Python, DB, MLDL), the ranker matches human experts in ranking accuracy, and the generator beats baselines and yields questions with a higher item discrimination index (DI).</p>
+<p lang="zh">提出一套生成更可能被学生选中的选择题干扰项的流程：先训练一个成对排序器，推理学生的误概念并判断两个干扰项中哪个更有迷惑性，再用其排序结果通过Direct Preference Optimization（DPO）训练干扰项生成器。在计算机科学科目（Python、DB、MLDL）上，排序器的准确率与人类专家相当，生成器优于多种基线，生成题目的区分度指数（DI）更高。</p>
+<p class="tags">distractor generation · misconceptions · DPO · multiple-choice questions · item discrimination</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.acl-long.488/">Embracing Imperfection: Simulating Students with Diverse Cognitive Levels Using LLM-based Agents</a></h2>
+<p class="meta">Tao Wu, Jingyuan Chen, Wang Lin, Mengze Li, Yumeng Zhu, Ang Li, Kun Kuang, Fei Wu · ACL 2025 · Main · long</p>
+<p>Proposes a training-free student simulation framework that builds a knowledge-graph cognitive prototype of each student from past learning records, predicts performance on new tasks, and generates solutions refined by beam search to reproduce realistic mistakes rather than the overly perfect answers LLMs tend to give. On the new Student_100 dataset (100 students, Python programming, 5,000 learning records), it consistently outperforms baselines, with a 100% improvement in simulation accuracy and realism.</p>
+<p lang="zh">提出一个无需训练的学生模拟框架：根据学习记录用知识图谱为每个学生构建认知原型，预测其在新任务上的表现，再生成解答并用束搜索（beam search）迭代修正，以重现真实的错误，而不是 LLM 常给出的“过于完美”的答案。在新建的 Student_100 数据集（100 名学生、Python 编程、5,000 条学习记录）上，该方法稳定优于基线，模拟准确性与真实性提升 100%。</p>
+<p class="tags">student simulation · LLM agents · cognitive levels · knowledge graph · programming education</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.coling-main.366/">VeritasQA: A Truthfulness Benchmark Aimed at Multilingual Transferability</a></h2>
+<p class="meta">Javier Aula-Blasco, Júlia Falcão, Susana Sotelo, Silvia Paniagua, Aitor Gonzalez-Agirre, Marta Villegas · COLING 2025 · Main · long</p>
+<p>Presents VeritasQA, a context- and time-independent truthfulness benchmark designed for multilingual transferability, as an alternative to the English-centric TruthfulQA. It contains 353 questions and answers based on common misconceptions and falsehoods not tied to any country or recent event, in Spanish, Catalan, Galician and English, with evaluation results for 15 models.</p>
+<p lang="zh">提出 VeritasQA，一个与语境和时间无关、面向多语言迁移的真实性基准，作为以英语为中心的 TruthfulQA 的替代。它包含 353 个基于常见误解和谬误（不依赖特定国家或近期事件）的问答，提供西班牙语、加泰罗尼亚语、加利西亚语和英语版本，并报告了 15 个模型的评测结果。</p>
+<p class="tags">truthfulness · benchmark · multilingual · misconceptions · LLM evaluation</p>
+</article>
+<article>
+<h2><a href="https://openreview.net/forum?id=AoIKgHu9Si">L-WISE: Boosting Human Visual Category Learning Through Model-Based Image Selection and Enhancement</a></h2>
+<p class="meta">Morgan Bruce Talbot, Gabriel Kreiman, James J. DiCarlo, Guy Gaziv · ICLR 2025 · Main · long</p>
+<p>Finds that robust vision models can directly predict the proportion of humans who answer each image correctly (in effect, image difficulty). Training images are then selected by difficulty and enhanced with perturbations that aid recognition to teach novices image classification; on several fine-grained classification tasks, test accuracy rose by 33–72% and learning time fell by 20–23%.</p>
+<p lang="zh">发现鲁棒的视觉模型可以直接预测每张图片人类答对的比例（相当于图片难度）。据此按难度挑选训练图片，并加上帮助识别的图像扰动，用来教新手学会图像分类；在几个细粒度分类任务上，测试准确率提高 33–72%，学习时间缩短 20–23%。</p>
+</article>
+<article>
+<h2><a href="https://www.ijcai.org/proceedings/2024/381">LLMs Can Find Mathematical Reasoning Mistakes by Pedagogical Chain-of-Thought</a></h2>
+<p class="meta">Zhuoxuan Jiang, Haoyuan Peng, Shanshan Feng, Fan Li, Dongsheng Li · IJCAI 2024 · Main · long</p>
+<p>Introduces Pedagogical Chain-of-Thought (PedCoT), a zero-shot prompting strategy inspired by the Bloom Cognitive Model, with pedagogical prompt-design principles, a two-stage interaction process and grounded prompts, to help LLMs find mathematical reasoning mistakes. On two public math datasets of varying difficulty it significantly outperforms strong baselines.</p>
+<p lang="zh">提出 Pedagogical Chain-of-Thought（PedCoT）：受 Bloom 认知模型启发的零样本 prompting 策略，包括教学原则驱动的 prompt 设计、两阶段交互过程和有依据的 PedCoT prompt，用于帮助 LLM 识别数学推理错误。在两个不同难度的公开数学数据集上显著优于强基线。</p>
+<p class="tags">mistake detection · mathematical reasoning · prompting · chain-of-thought · Bloom&#39;s taxonomy</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.acl-long.718/">Toward In-Context Teaching: Adapting Examples to Students’ Misconceptions</a></h2>
+<p class="meta">Alexis Ross, Jacob Andreas · ACL 2024 · Main · long</p>
+<p>Introduces AdapT, a suite of simulated Bayesian student models and a human-student evaluation platform for testing how well models adapt teaching examples to students&#39; misconceptions, plus AToM, a probabilistic method that jointly infers students&#39; past beliefs and optimizes the correctness of their future beliefs. With simulated students in fraction arithmetic, English morphology and function learning, AToM systematically beats LLM-based and standard Bayesian teaching; with human students, both AToM and LLMs beat random example selection.</p>
+<p lang="zh">提出 AdapT：一组模拟的贝叶斯学生模型加上真人学生评估平台，用于检验模型能否根据学生的误概念自适应地挑选教学示例；并提出 AToM，一种同时推断学生已有信念并优化其后续信念正确性的概率方法。在分数运算、英语构词和函数学习三个领域的模拟学生上，AToM 稳定优于基于 LLM 和标准贝叶斯的教学方法；在真人实验中，AToM 和 LLM 都优于随机选例。</p>
+<p class="tags">adaptive teaching · misconceptions · Bayesian student models · in-context learning · LLM</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.emnlp-main.512/">DiVERT: Distractor Generation with Variational Errors Represented as Text for Math Multiple-choice Questions</a></h2>
+<p class="meta">Nigel Fernandez, Alexander Scarlatos, Wanyong Feng, Simon Woodhead, Andrew Lan · EMNLP 2024 · Main · long</p>
+<p>Introduces DiVERT, a variational approach that learns interpretable text representations of the errors behind distractors in math multiple-choice questions. On a real-world dataset of 1,434 math MCQs used by hundreds of thousands of students, DiVERT with a 7B open-source LLM outperforms GPT-4o-based state-of-the-art methods on distractor generation, and math educators rated its error labels comparable in quality to human-authored ones.</p>
+<p lang="zh">提出 DiVERT：一种变分方法，为数学多选题干扰项背后的错误学习可解释的文本表示。在一个包含 1,434 道、被数十万学生使用过的真实数学多选题数据集上，基于 7B 开源 LLM 的 DiVERT 在干扰项生成上优于使用 GPT-4o 的现有最佳方法；数学教师评估认为其错误标签质量与人工编写的相当。</p>
+<p class="tags">distractor generation · misconceptions · math MCQs · variational learning · LLM</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.emnlp-main.478/">Stepwise Verification and Remediation of Student Reasoning Errors with Large Language Model Tutors</a></h2>
+<p class="meta">Nico Daheim, Jakub Macina, Manu Kapur, Iryna Gurevych, Mrinmaya Sachan · EMNLP 2024 · Main · long</p>
+<p>Collects a dataset of 1,002 stepwise math reasoning chains with the first error step annotated by teachers, and shows that locating mistakes in student solutions is hard for current models. Proposes several verifiers for detecting these errors; grounding an LLM tutor on the verifiers yields responses more targeted to the student&#39;s error, more often correct and with fewer hallucinations than baselines, per automatic and human evaluation.</p>
+<p lang="zh">构建包含 1,002 条分步数学推理链的数据集，由教师标注第一个出错步骤，并表明现有模型难以准确定位学生解答中的错误。论文提出并评估了多种错误检测验证器；自动与人工评估显示，以验证结果为依据的 LLM 导师生成的回复更能针对学生错误、正确率更高、幻觉更少。</p>
+<p class="tags">error detection · LLM tutors · math reasoning · feedback generation · dataset</p>
+</article>
+<article>
+<h2><a href="https://iclr.cc/virtual/2024/poster/18224">On Trajectory Augmentations for Off-Policy Evaluation</a></h2>
+<p class="meta">Ge Gao, Qitong Gao, Xi Yang, Song Ju, Miroslav Pajic, Min Chi · ICLR 2024 · Main · long</p>
+<p>Proposes an offline trajectory augmentation approach for off-policy evaluation (OPE) in human-involved settings such as e-learning and healthcare, where offline trajectories are scarce and unrepresentative; it mines potentially valuable sub-trajectories and diversifies behaviors by varying state-action space coverage. The approach improves a range of OPE methods across simulated and real-world domains, including robotic control, healthcare and e-learning.</p>
+<p lang="zh">针对电子学习、医疗等有人参与、离线轨迹稀缺且代表性不足的场景，提出用于离线策略评估（OPE）的离线轨迹增强方法：先挖掘可能有价值的子轨迹，再通过改变状态-动作空间覆盖来丰富行为多样性。该方法在机器人控制、医疗和电子学习等模拟与真实领域中提升了多种 OPE 方法的效果。</p>
+<p class="tags">off-policy evaluation · data augmentation · reinforcement learning · e-learning</p>
+</article>
+<article>
+<h2><a href="https://proceedings.mlr.press/v202/srivastava23a.html">Generating Language Corrections for Teaching Physical Control Tasks</a></h2>
+<p class="meta">Megha Srivastava, Noah Goodman, Dorsa Sadigh · ICML 2023 · Main · long</p>
+<p>Builds CORGI, a model that takes a pair of student and expert trajectories and generates natural-language corrections for physical control tasks, trained on data from drawing, steering and joint movement. Automatic and human evaluations show CORGI gives valid feedback on new student trajectories, beats baselines on domains with novel control dynamics, and improves student learning in an interactive drawing task.</p>
+<p lang="zh">构建 CORGI 模型：输入学生与专家的一对动作轨迹，为身体控制类任务生成自然语言纠正反馈，训练数据来自绘画、转向和关节运动三类任务。自动评估和人工评估表明，CORGI 能对新的学生轨迹给出有效反馈，在控制动态新颖的领域上优于基线，并在交互式绘画任务中提升了学生的学习效果。</p>
+<p class="tags">automated feedback · language corrections · physical control tasks · motor skill learning</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2022.acl-long.229/">TruthfulQA: Measuring How Models Mimic Human Falsehoods</a></h2>
+<p class="meta">Stephanie Lin, Jacob Hilton, Owain Evans · ACL 2022 · Main · long</p>
+<p>Proposes TruthfulQA, a benchmark of 817 questions across 38 categories designed so that some humans would answer falsely due to misconceptions, to test whether language models answer truthfully. Testing GPT-3, GPT-Neo/J, GPT-2 and a T5-based model, the best model was truthful on 58% of questions versus 94% for humans, and the largest models were generally the least truthful. Suggests that fine-tuning with objectives other than imitating web text is more promising than scaling alone.</p>
+<p lang="zh">提出 TruthfulQA 基准，包含 38 个类别的 817 道题，题目设计为部分人类会因误解而答错，用于测试语言模型能否如实作答。测试 GPT-3、GPT-Neo/J、GPT-2 和一个基于 T5 的模型，最佳模型仅在 58% 的题目上如实回答，人类为 94%，且最大的模型通常最不真实。作者认为，相比单纯扩大模型规模，采用非模仿网页文本的训练目标进行微调更有希望提升真实性。</p>
+<p class="tags">truthfulness · benchmark · misconceptions · language models</p>
+</article>
+<article>
+<h2><a href="https://nips.cc/virtual/2019/poster/14161">Neural Attribution for Semantic Bug-Localization in Student Programs</a></h2>
+<p class="meta">Rahul Gupta, Aditya Kanade, Shirish Shevade · NeurIPS 2019 · Main · long</p>
+<p>NeuralBugLocator uses a neural network to predict whether a student program passes its tests, then uses attribution methods to localize the buggy statements.</p>
+<p lang="zh">NeuralBugLocator：用神经网络预测学生程序的测试是否通过，再用归因方法定位错误语句。</p>
+</article>
+<article>
+<h2><a href="https://iclr.cc/virtual/2018/poster/69">Dynamic Neural Program Embeddings for Program Repair</a></h2>
+<p class="meta">Ke Wang, Rishabh Singh, Zhendong Su · ICLR 2018 · Main · long</p>
+<p>Proposes a semantic program embedding learned from execution traces, representing program states as sequences of live variable values modeled with recurrent neural networks. On predicting error types in student submissions from an introductory programming class and two CodeHunt exercises, it significantly outperforms syntactic embeddings based on token sequences and abstract syntax trees, and it also significantly improves the search efficiency of a search-based program repair system.</p>
+<p lang="zh">提出一种从程序执行轨迹中学习的语义程序嵌入，把程序状态表示为活跃变量值的序列，并用循环神经网络建模。在预测入门编程课和 CodeHunt 平台两道练习中学生提交的错误类型时，它显著优于基于 token 序列和抽象语法树的语法嵌入，还显著提高了基于搜索的程序修复系统的搜索效率。</p>
+<p class="tags">program repair · program embedding · execution traces · student programming errors</p>
+</article>
+<article>
+<h2><a href="https://proceedings.mlr.press/v37/piech15.html">Learning Program Embeddings to Propagate Feedback on Student Code</a></h2>
+<p class="meta">Chris Piech, Jonathan Huang, Andy Nguyen, Mike Phulsuksombati, Mehran Sahami, Leonidas Guibas · ICML 2015 · Main · long</p>
+<p>Introduces a neural network method that encodes programs as linear maps from an embedded precondition space to an embedded postcondition space, and uses these maps as features to give feedback at scale. Applied to Code.org Hour of Code and Stanford&#39;s CS1 course, it propagates human comments on student assignments to orders of magnitude more submissions.</p>
+<p lang="zh">提出一种神经网络方法，把程序编码为从前置条件嵌入空间到后置条件嵌入空间的线性映射，并以这些映射为特征实现大规模反馈。在 Code.org Hour of Code 和斯坦福 CS1 课程的作业中，该方法把教师对少量作业的评语传播到多出几个数量级的提交上。</p>
+<p class="tags">program embeddings · automated feedback · programming education · Code.org</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.eacl-short.10/">McMining: Automated Discovery of Misconceptions in Student Code</a></h2>
+<p class="meta">Erfan Al-Hossami, Razvan Bunescu · EACL 2026 · Main · short</p>
+<p>Introduces McMining, the task of mining programming misconceptions from a student&#39;s code samples, with an extensible benchmark of misconceptions and a large set of code samples that manifest them. Two LLM-based McMiner approaches show that Gemini, Claude and GPT models are effective at discovering misconceptions in student code.</p>
+<p lang="zh">提出 McMining 任务：从学生代码样本中挖掘编程误概念，并构建可扩展的误概念基准数据集及大量体现这些误概念的代码样本。两种基于 LLM 的 McMiner 方法表明，Gemini、Claude 和 GPT 系列模型都能有效发现学生代码中的误概念。</p>
+<p class="tags">misconceptions · programming education · LLM · benchmark</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1109/icdm.2018.00176">DeepAD: A Deep Learning Based Approach to Stroke-Level Abnormality Detection in Handwritten Chinese Character Recognition</a></h2>
+<p class="meta">Tie-Qiang Wang, Cheng-Lin Liu · ICDM 2018 · Main · short</p>
+<p>Proposes DeepAD, which detects stroke-level writing abnormalities in handwritten Chinese characters by analyzing a CNN classifier&#39;s decisions: an FCN-based skeletonization step reduces stroke-width variation, and skeleton pixels with negative impact on the prediction are connected into abnormal strokes. Builds SA-CASIA-HW, a template-free dataset of 3696 characters across 3000+ classes from 60 writers, and validates DeepAD against related methods.</p>
+<p lang="zh">提出 DeepAD，通过分析 CNN 字符分类器的决策过程来检测手写汉字中的笔画级书写异常：先用基于 FCN 的骨架化方法减弱笔画粗细差异，再把对分类预测产生负面影响的骨架像素连接成异常笔画。作者构建了无模板数据集 SA-CASIA-HW（60 名书写者、3000 多个类别、3696 个字符），并与相关方法比较验证了 DeepAD 的有效性。</p>
+<p class="tags">handwriting · Chinese characters · abnormality detection · CNN</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1145/2858036.2858361">Revising Learner Misconceptions Without Feedback: Prompting for Reflection on Anomalies</a></h2>
+<p class="meta">Joseph Jay Williams, Tania Lombrozo, Anne Hsu, Bernd Huber, Juho Kim · CHI 2016 · Main · short</p>
+<p>Investigates how to prompt online learners to reflect on facts that are anomalies for their misconceptions so they revise incorrect beliefs without any feedback, through two randomized experiments with crowd workers learning statistics. Prompts to explain why the anomalies are true drove revision toward correct beliefs, while prompts to merely articulate thoughts had no effect, and explaining multiple anomalies that rule out several misconceptions at once worked best.</p>
+<p lang="zh">研究如何提示在线学习者反思与其误概念相矛盾的“反常”事实，使他们在没有任何反馈的情况下修正错误信念，作者对学习统计学的众包工作者做了两项随机实验。提示学习者解释这些反常事实为何成立能推动信念向正确方向修正，而只让他们说出对反常事实的想法则没有效果；解释多个能同时排除多种误概念的反常事实效果最好。</p>
+<p class="tags">misconceptions · self-explanation · reflection prompts · statistics learning</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-acl.1498/">Cognitive-Uncertainty Guided Knowledge Distillation for Accurate Classification of Student Misconceptions</a></h2>
+<p class="meta">Qirui Liu, Hao Chen, Weijie Shi, Jiajie Xu, Jia Zhu · Findings of ACL 2026 · Findings</p>
+<p>Proposes a two-stage knowledge distillation framework for classifying student misconceptions that mines high-value samples from existing data, using a dual-layer marginal selection mechanism based on cognitive uncertainty and a difficulty-adaptive balance of hard and soft labels. With augmented training on only 10.30% of filtered samples it reaches MAP@3 of 0.9585 (+17.8%) on MAP-Charting, and a 4B model attains 84.38% accuracy on cross-topic middle school algebra misconception tests, beating a state-of-the-art LLM (67.73%) and standard fine-tuned 72B models (81.25%).</p>
+<p lang="zh">提出用于学生错误概念分类的两阶段知识蒸馏框架，从现有数据中挖掘高价值样本：基于认知不确定性的双层边际样本选择机制，加上按难度自适应平衡硬标签与软标签的机制。仅用 10.30% 的筛选样本做增强训练，就在 MAP-Charting 数据集上达到 MAP@3 0.9585（+17.8%）；4B 模型在初中代数错误概念跨主题测试中准确率达 84.38%，优于最优 LLM（67.73%）和常规微调的 72B 模型（81.25%）。</p>
+<p class="tags">misconception classification · knowledge distillation · cognitive uncertainty · algebra</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-emnlp.2382/">Can LLMs Model Incorrect Student Reasoning? A Case Study on Distractor Generation for Multiple-Choice Questions</a></h2>
+<p class="meta">Yanick Zengaffinen, Andreas Opedal, Donya Rooein, Kv Aditya Srivatsa, Shashank Sonkar, Mrinmaya Sachan · Findings of EMNLP 2026 · Findings</p>
+<p>Examines how LLMs reason about student misconceptions when generating plausible distractors for multiple-choice questions. On math, models tend to solve the problem, identify likely student errors, simulate them, and select distractors, whereas on science they rely more on semantic similarity to the correct answer; common failures are not reaching a correct solution or discarding good candidates, and adding the correct solution to the prompt improves alignment with human-written distractors by a relative 6.4%.</p>
+<p lang="zh">研究 LLM 在为选择题生成合理干扰项时如何推理学生的误概念。在数学题上，模型通常先求出正确解、识别可能的学生错误并模拟它们，再挑选干扰项；在科学题上则更多依赖与正确答案的语义相似度。常见失败是没有得到正确解或在筛选时丢弃了好的候选；在提示中加入正确解可使与人工干扰项的一致性相对提升 6.4%。</p>
+<p class="tags">distractor generation · misconceptions · LLM reasoning · multiple-choice questions</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.findings-emnlp.1917/">SafeTutors: Benchmarking Pedagogical Safety in AI Tutoring Systems</a></h2>
+<p class="meta">Rima Hazra, Bikram Ghuku, Ilona Marchenko, Yaroslava Tokarieva, Sayan Layek, Somnath Banerjee, Julia Stoyanovich, Mykola Pechenizkiy · Findings of EMNLP 2026 · Findings</p>
+<p>Argues that the main safety risk of AI tutors is the quiet erosion of learning (answer over-disclosure, misconception reinforcement, abandoned scaffolding) rather than toxic content, and introduces SafeTutors, a benchmark jointly evaluating safety and pedagogy in mathematics, physics and chemistry with 11 harm dimensions and 48 sub-risks. All models show broad harm, scale does not reliably help, and multi-turn dialogue raises pedagogical failures from 17.7% to 77.8%.</p>
+<p lang="zh">指出 AI 导师的主要安全风险不是有害内容，而是对学习的悄然侵蚀（过度透露答案、强化 misconception、放弃支架），并提出 SafeTutors 基准，在数学、物理和化学中同时评估安全性与教学性，涵盖 11 个危害维度和 48 个子风险。结果显示所有模型都存在广泛危害，模型规模并不可靠地带来改善，多轮对话使教学失误率从 17.7% 升至 77.8%。</p>
+<p class="tags">AI tutors · pedagogical safety · benchmark · multi-turn dialogue · LLM evaluation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.findings-naacl.193/">Exploring Automated Distractor Generation for Math Multiple-choice Questions via Large Language Models</a></h2>
+<p class="meta">Wanyong Feng, Jaewook Lee, Hunter McNichols, Alexander Scarlatos, Digory Smith, Simon Woodhead, Nancy Ornelas, Andrew Lan · Findings of NAACL 2024 · Findings</p>
+<p>Studies automated distractor generation for math multiple-choice questions, exploring a wide range of LLM-based approaches from in-context learning to fine-tuning. Experiments on a real-world math MCQ dataset show that LLMs can generate some mathematically valid distractors but are less adept at anticipating real students&#39; common errors or misconceptions.</p>
+<p lang="zh">研究数学多选题的干扰项自动生成，系统探索从上下文学习到微调的多种 LLM 方法。基于真实数学多选题数据集的实验表明，LLM 能生成一些数学上合理的干扰项，但不太能预判真实学生的常见错误或误概念。</p>
+<p class="tags">distractor generation · multiple-choice questions · misconceptions · LLM · math</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.findings-emnlp.913/">MalAlgoQA: Pedagogical Evaluation of Counterfactual Reasoning in Large Language Models and Implications for AI in Education</a></h2>
+<p class="meta">Shashank Sonkar, Naiming Liu, MyCo Le, Richard Baraniuk · Findings of EMNLP 2024 · Findings</p>
+<p>Introduces MalAlgoQA, a dataset of math and reading comprehension questions whose four answer choices each come with a rationale, including &quot;malgorithms&quot;: flawed but coherent reasoning behind wrong answers. In the Malgorithm Identification task, state-of-the-art LLMs score much lower on Malgorithm Identification Accuracy (MIA) than on Algorithm Identification Accuracy (AIA), and chain-of-thought prompting does not consistently help MIA and sometimes hurts it.</p>
+<p lang="zh">发布 MalAlgoQA 数据集，包含数学和阅读理解题，每题四个选项都配有解题理由，其中错误选项背后的“malgorithm”是有缺陷但逻辑自洽的推理路径。在 Malgorithm 识别任务中，最先进的 LLM 在错误理由识别准确率（MIA）上明显低于正确理由识别准确率（AIA），且 chain-of-thought 提示不能稳定提升 MIA，有时甚至更差。</p>
+<p class="tags">counterfactual reasoning · misconceptions · LLM evaluation · dataset · chain-of-thought</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.findings-emnlp.372/">MathDial: A Dialogue Tutoring Dataset with Rich Pedagogical Properties Grounded in Math Reasoning Problems</a></h2>
+<p class="meta">Jakub Macina, Nico Daheim, Sankalan Chowdhury, Tanmay Sinha, Manu Kapur, Iryna Gurevych, Mrinmaya Sachan · Findings of EMNLP 2023 · Findings</p>
+<p>Collects MathDial, a public dataset of 3k one-to-one tutoring dialogues on multi-step math problems, by pairing human teachers with an LLM prompted to act as a student making common errors; teachers guide with scaffolding questions from a taxonomy of teacher moves. Models like GPT-3 solve problems well but tutor poorly, giving incorrect feedback or revealing solutions too early. Finetuning on MathDial yields more effective tutors, confirmed by automatic and human evaluation, including an interactive test of the trade-off between student success and telling solutions.</p>
+<p lang="zh">通过让真人教师与扮演“常犯错误的学生”的 LLM 配对，收集了公开数据集 MathDial：3k 段基于多步数学推理题的一对一辅导对话，教师按教学行为分类法使用支架式提问引导学生。GPT-3 等模型擅长解题但不擅长辅导，常给出错误反馈或过早透露答案。在 MathDial 上微调能得到更有效的导师模型，自动评估和人工评估（包括衡量学生解题成功与直接告知答案之间权衡的交互式测试）都证实了这一点。</p>
+<p class="tags">dialogue tutoring · dataset · math reasoning · scaffolding</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v39i28.35144">AI-Driven Virtual Teacher for Enhanced Educational Efficiency: Leveraging Large Pretrain Models for Autonomous Error Analysis and Correction</a></h2>
+<p class="meta">Tianlong Xu, YiFan Zhang, Zhendong Chu, Shen Wang, Qingsong Wen · AAAI 2025 · Other track</p>
+<p>Introduces VATE, a virtual AI teacher that uses GPT-4 and students&#39; drafts to analyze and correct math errors, with prompt engineering, an error pool to cut computation and a real-time dialogue component. Deployed on Squirrel AI&#39;s elementary mathematics platform, it reaches 78.3% accuracy in error analysis, improves student learning efficiency and receives positive satisfaction ratings.</p>
+<p lang="zh">提出虚拟 AI 教师 VATE，利用 GPT-4 并以学生草稿为主要依据分析和纠正数学错误，结合 prompt 工程、用于降低计算开销的错误池以及实时对话模块。系统已部署在松鼠 AI 的小学数学平台上，错误分析准确率达 78.3%，提升了学生学习效率，满意度调查反馈积极。</p>
+<p class="tags">error analysis · math education · GPT-4 · deployed system · virtual teacher</p>
+</article>
+<article>
+<h2><a href="https://doi.org/10.1609/aaai.v39i28.35382">MathMistake Checker: A Comprehensive Demonstration for Step-by-Step Math Problem Mistake Finding by Prompt-Guided LLMs</a></h2>
+<p class="meta">Tianyang Zhang, Zhuoxuan Jiang, Haotian Zhang, Lin Lin, Shaohua Zhang · AAAI 2025 · Other track</p>
+<p>Demonstrates MathMistake Checker, a two-stage system that automates step-by-step mistake finding in math problems with lengthy answers by combining computer vision with LLM chain-of-thought. It supports open-ended grading without reference answers and gives targeted feedback, and is shown to work on calculation and word problems.</p>
+<p lang="zh">展示 MathMistake Checker，一个两阶段系统，结合计算机视觉和 LLM 的 chain-of-thought 能力，自动逐步查找长篇数学解答中的错误。系统支持无参考答案的开放式批改并提供针对性反馈，在计算题和应用题等题型上展示了效果。</p>
+<p class="tags">math mistake detection · automated grading · LLM · chain-of-thought</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.8/">Towards Just-in-Time Adaptive Feedback: Enhancing Student Learning via Knowledge-Grounded LLM</a></h2>
+<p class="meta">Younghun Lee, Amir Bralin, Nobel Sanjay Rebello, Dan Goldwasser · BEA 2026 · Workshop</p>
+<p>Presents a framework for Just-in-Time adaptive feedback that grounds LLMs in domain-specific expert knowledge: it collects students&#39; written strategy essays, analyzes likely error types, and delivers non-intrusive feedback on missing or incorrect concepts. Deployed in a large college course (N &gt; 1,000), it improved student performance by over 80% compared with previous semesters, and learning-trajectory analysis shows iterative LLM conversations help shift misconceptions toward correct understanding.</p>
+<p lang="zh">提出一个即时（JiT）自适应反馈框架，用领域专家知识为 LLM 提供依据：收集学生书面的解题策略说明，分析可能的错误类型，并给出非侵入式反馈以澄清缺失或错误的概念。在一门大规模大学课程（N &gt; 1,000）中部署后，学生成绩较往届提高 80% 以上；学习轨迹分析表明与 LLM 的多轮对话有助于将误概念转变为正确理解。</p>
+<p class="tags">adaptive feedback · knowledge-grounded LLM · misconceptions · classroom deployment</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.aimecon-main.33/">Automated Approaches for Scoring Math Misunderstandings in Student Self-Explanations</a></h2>
+<p class="meta">Scott Crossley, Bethany Rittle-Johnson, Rebecca Adler, L Burleigh, Jules King, Meg Benner · AIME-Con 2026 · Workshop</p>
+<p>Reports on an open data science competition built on a benchmark of over 52,000 student explanations justifying answers to 15 multiple-choice math questions, labeled by expert annotators. Competitors classified each explanation as correct, a misunderstanding or neither, and identified the type of misunderstanding; top teams reached high accuracy by combining stable validation, efficient inference and enriched training data.</p>
+<p lang="zh">报告一场开放数据科学竞赛，基于一个数学误解基准数据集：包含 52,000 多条学生为 15 道数学多选题作答理由所写的解释，由专家标注。参赛者需判断每条解释是正确、存在误解还是都不是，并识别误解类型；领先队伍通过稳定的验证方法、高效推理和扩充训练数据取得了较高准确率。</p>
+<p class="tags">misconception detection · self-explanations · math education · data science competition</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.5/">The Aftermath of DrawEduMath: Vision Language Models Underperform with Struggling Students and Misdiagnose Errors</a></h2>
+<p class="meta">Li Lucy, Albert Zhang, Nathan Anderson, Ryan Knight, Kyle Lo · BEA 2026 · Workshop</p>
+<p>Evaluates 11 vision-language models over a year on DrawEduMath, a QA benchmark of real students&#39; handwritten and hand-drawn math responses. All models underperform on work from students who may need more help and struggle most with questions about assessing student error, suggesting VLMs need different development incentives to support education.</p>
+<p lang="zh">在为期一年的跟踪中，用 DrawEduMath（基于真实学生手写、手绘数学作答的 QA 基准）评估 11 个视觉语言模型。所有模型在描述可能更需帮助的学生作答时表现更差，且在评估学生错误的问题上最吃力，说明 VLM 需要不同的研发导向才能支持教育应用。</p>
+<p class="tags">vision-language models · math education · error diagnosis · benchmark · handwritten responses</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2026.bea-1.10/">Towards Pedagogically Aligned LLM Tutors for Math Mistake Remediation</a></h2>
+<p class="meta">Kseniia Petukhova, Tien Dat Nguyen, Ekaterina Kochmar · BEA 2026 · Workshop</p>
+<p>Studies a two-stage alignment pipeline for math mistake remediation that combines supervised fine-tuning on tutoring dialogs with Direct Preference Optimization (DPO) on synthetic preference pairs built along pedagogical dimensions such as scaffolding and factuality. The approach improves factual accuracy and pedagogical quality over base and existing tutoring models, and human evaluation finds the best model competitive with a strong proprietary baseline.</p>
+<p lang="zh">研究面向数学错误补救的两阶段对齐流程：先在辅导对话上做监督微调，再用按支架（scaffolding）、事实性等教学维度构造的合成偏好对进行 Direct Preference Optimization（DPO）。该方法在事实准确性和教学质量上都优于基础模型和已有辅导模型，人工评估显示最佳模型可与强大的闭源基线相当。</p>
+<p class="tags">LLM tutors · DPO · pedagogical alignment · math remediation</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.aimecon-wip.3/">Detecting Math Misconceptions: An AI Benchmark Dataset</a></h2>
+<p class="meta">Bethany Rittle-Johnson, Rebecca Adler, Kelley Durkin, L Burleigh, Jules King, Scott Crossley · AIME-Con 2025 · Workshop</p>
+<p>Creates an AI benchmark dataset for diagnosing math misconceptions and other instructionally relevant errors, with over 52,000 student explanations to 15 math questions scored by expert human raters.</p>
+<p lang="zh">构建一个用于诊断数学误解及其他与教学相关错误的 AI 基准数据集，包含针对 15 道数学题的 52,000 多条学生解释，均由专家人工评分。</p>
+<p class="tags">math misconceptions · benchmark · dataset · student explanations</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.sciprodllm-1.5/">Reasoning-Enhanced Retrieval for Misconception Prediction: A RAG-Inspired Approach with LLMs</a></h2>
+<p class="meta">Chaudhary Divya, Chang Xue, Shaorui Sun · ACL 2025 · Workshop</p>
+<p>Uses retrieval augmentation for misconception prediction.</p>
+<p lang="zh">用检索增强做 misconception 预测。</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.bea-1.44/">Are Large Language Models for Education Reliable Across Languages?</a></h2>
+<p class="meta">Vansh Gupta, Sankalan Pal Chowdhury, Vilém Zouhar, Donya Rooein, Mrinmaya Sachan · BEA 2025 · Workshop</p>
+<p>Evaluates popular LLMs on four educational tasks (identifying student misconceptions, targeted feedback, interactive tutoring and grading translations) in eight languages (Mandarin, Hindi, Arabic, German, Farsi, Telugu, Ukrainian, Czech) plus English. Performance roughly tracks how much each language appears in training data, with lower-resource languages doing worse, though some models hold their performance across all languages; practitioners should verify an LLM in the target language before deployment.</p>
+<p lang="zh">在英语之外的八种语言（普通话、印地语、阿拉伯语、德语、波斯语、泰卢固语、乌克兰语、捷克语）上，评估主流 LLM 完成四项教育任务的表现：识别学生错误概念、提供针对性反馈、互动辅导、批改翻译。表现大致与该语言在训练数据中的占比相关，低资源语言表现更差，但也有部分模型在所有语言上基本保持水平；建议部署前先验证 LLM 在目标语言上的效果。</p>
+<p class="tags">multilingual LLMs · misconception identification · feedback · tutoring · low-resource languages</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.bea-1.23/">LookAlike: Consistent Distractor Generation in Math MCQs</a></h2>
+<p class="meta">Nisarg Parikh, Alexander Scarlatos, Nigel Fernandez, Simon Woodhead, Andrew Lan · BEA 2025 · Workshop</p>
+<p>Proposes LookAlike, which improves consistency between generated math MCQ distractors and common student errors by mining synthetic preference pairs from the model&#39;s own inconsistencies and alternating SFT with DPO. On 1,400+ real math MCQs, it reaches 51.6% distractor-generation and 57.2% error-generation accuracy under LLM-as-a-judge, outperforming the prior state of the art (45.6% / 47.7%).</p>
+<p lang="zh">提出 LookAlike：从模型自身的生成不一致中挖掘合成偏好对，并交替进行 SFT 与 DPO，以提升数学多选题干扰项与学生常见错误之间的一致性。在 1,400 多道真实数学多选题上，LLM-as-a-judge 评估下干扰项生成准确率 51.6%、错误生成准确率 57.2%，优于现有最佳方法（45.6% / 47.7%）。</p>
+<p class="tags">distractor generation · math MCQs · DPO · student errors · LLM</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2025.bea-1.5/">A Survey on Automated Distractor Evaluation in Multiple-Choice Tasks</a></h2>
+<p class="meta">Luca Benedetto, Shiva Taslimipoor, Paula Buttery · BEA 2025 · Workshop</p>
+<p>Surveys the approaches used in the literature to evaluate automatically generated distractors for multiple-choice tasks and proposes a taxonomy to categorize them. Discusses whether and how these evaluation methods align with how distractors perform in real exams, and how they differ across question types and educational domains.</p>
+<p lang="zh">综述文献中用于评估自动生成选择题干扰项的方法，并提出分类体系。文章讨论这些评估方法是否以及如何与干扰项在真实考试中的表现一致，以及在不同题型和教育领域之间的差异。</p>
+<p class="tags">distractor evaluation · multiple-choice questions · survey · taxonomy</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.bea-1.19/">Improving Automated Distractor Generation for Math Multiple-choice Questions with Overgenerate-and-rank</a></h2>
+<p class="meta">Alexander Scarlatos, Wanyong Feng, Digory Smith, Simon Woodhead, Andrew Lan · BEA 2024 · Workshop</p>
+<p>Improves automated distractor generation for math multiple-choice questions with overgenerate-and-rank, training a ranking model to predict how likely real students are to select each distractor. On a real-world dataset and in human evaluation with math teachers, ranking increases alignment with human-authored distractors, though human-authored ones are still preferred.</p>
+<p lang="zh">采用“先多生成、再排序”（overgenerate-and-rank）改进数学选择题干扰项的自动生成：训练排序模型预测真实学生选择各干扰项的可能性。在真实数据集和数学教师人工评估中，排序模型提高了与人工编写干扰项的一致性，但人工编写的干扰项仍更受偏好。</p>
+<p class="tags">distractor generation · multiple-choice questions · math education · ranking · misconceptions</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2024.bea-1.27/">Error Tracing in Programming: A Path to Personalised Feedback</a></h2>
+<p class="meta">Martha Shaka, Diego Carraro, Kenneth Brown · BEA 2024 · Workshop</p>
+<p>Proposes an error-tracing model for programming education that, instead of binary pass/fail knowledge tracing, uses multi-label classification to predict the specific errors a student is likely to make, enabling targeted feedback. On a real student dataset it predicts specific errors better than two knowledge tracing baselines on both first and later attempts at a problem.</p>
+<p lang="zh">针对编程教育提出错误追踪（error tracing）模型：不同于只预测通过/不通过的知识追踪，它用多标签分类预测学生可能犯的具体错误，从而支持有针对性的反馈。在真实学生数据集上，该模型在首次和后续作答中预测具体错误的效果都优于两种知识追踪基线。</p>
+<p class="tags">error tracing · knowledge tracing · programming education · personalized feedback · multi-label classification</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/2023.trustnlp-1.8/">Reliability Check: An Analysis of GPT-3&#39;s Response to Sensitive Topics and Prompt Wording</a></h2>
+<p class="meta">Aisha Khatun, Daniel Brown · ACL 2023 · Workshop</p>
+<p>Systematically analyzes how GPT-3 responds to sensitive categories of statements and how prompt wording changes its answers. GPT-3 correctly disagrees with obvious conspiracies and stereotypes but makes mistakes on common misconceptions and controversies, and its responses are inconsistent across prompts and settings.</p>
+<p lang="zh">系统分析 GPT-3 对不同类别敏感陈述的回应，以及提示措辞对回答的影响。结果显示，GPT-3 能正确否定明显的阴谋论和刻板印象，但在常见误解和争议话题上会出错，且其回答在不同提示和设置下不一致。</p>
+<p class="tags">GPT-3 · reliability · prompt sensitivity · misconceptions</p>
+</article>
+<article>
+<h2><a href="https://aclanthology.org/W12-2002/">Identifying science concepts and student misconceptions in an interactive essay writing tutor</a></h2>
+<p class="meta">Steven Bethard, Ifeyinwa Okoye, Md. Arafat Sultan, Haojie Hang, James H. Martin, Tamara Sumner · BEA 2012 · Workshop</p>
+<p>Early work identifying science concepts and student misconceptions in an essay-writing tutoring system.</p>
+<p lang="zh">较早的工作：在写作辅导系统里识别科学概念和学生 misconception</p>
+</article>
+</div></main>
+<footer><div class="wrap"><a href="https://wkeaner.github.io/ai-cs-edu-papers/">Search all papers</a> · <a href="https://wkeaner.github.io/ai-cs-edu-papers/topics/">All topics</a> · <a href="https://github.com/wkeaner/ai-cs-edu-papers">Data and code on GitHub</a> · List last updated December 22, 2026</div></footer>
+</body>
+</html>
