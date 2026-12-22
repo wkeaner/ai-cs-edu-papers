@@ -8,7 +8,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="VwnXxNMshYUmXqT-Wh6bN0HW_z4ET4iflV1Yr0Y4uBA">
 <title>AI/CS + Edu Papers</title>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="8b13e19f-db47-48a0-ba43-9ce5aad97894" data-domains="wkeaner.github.io"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="8b13e19f-db47-48a0-ba43-9ce5aad97894" data-domains="wkeaner.github.io" data-before-send="umamiBeforeSend"></script>
+<script>window.umamiBeforeSend=(t,p)=>{if(/[?&]debug=1/.test(location.search)&&p&&p.name)document.title="umami:"+p.name+":"+((p.data&&p.data.title)||"").slice(0,40);return p}</script>
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f1f1f1);--mute:light-dark(#5c5c5c,#a8a8a8);
@@ -286,11 +287,11 @@ function qm(p){hay(p);return qwords(st.q).every(alts=>alts.some(a=>a instanceof 
 function card(p){
  const k=tk(p),zh=st.lang==="zh",sum=zh?p.zh:p.en,aw=zh?p.wz:p.we;
  return `<article class="card"><div class="meta"><span class="tier k${k}" title="${esc(TIER[k][zh?2:3])}">${esc(tierName(k))}</span><span>${esc(p.v)} · ${esc(p.y)}</span>${aw?`<span class="award">★ ${esc(aw)}</span>`:""}</div>
- <h3>${p.l?`<a href="${esc(p.l)}" target="_blank" rel="noopener">${esc(p.t)}</a>`:esc(p.t)}</h3>
+ <h3>${p.l?`<a href="${esc(p.l)}" target="_blank" rel="noopener" data-umami-event="Open paper" data-umami-event-title="${esc(p.t)}" data-umami-event-from="list">${esc(p.t)}</a>`:esc(p.t)}</h3>
  <p class="au">${esc(p.a)}${p.e?(zh?" 等":" et al."):""}</p>
  ${sum?`<p class="sum">${esc(sum)}</p>`:""}
  ${(zh?p.gz:p.g)&&(zh?p.gz:p.g).length?`<div class="tags">${(zh?p.gz:p.g).map(t=>`<button type="button" class="tag" data-q="${esc(t)}">#${esc(t)}</button>`).join("")}</div>`:""}
- ${REL&&REL[p._i]&&REL[p._i].length?`<details class="rel"><summary data-umami-event="Open related papers">${esc(T[st.lang].rel)}</summary><ul>${REL[p._i].map(j=>{const r=P[j];return `<li>${r.l?`<a href="${esc(r.l)}" target="_blank" rel="noopener">${esc(r.t)}</a>`:esc(r.t)} <small>${esc(r.v)} · ${esc(r.y)}</small></li>`}).join("")}</ul></details>`:""}
+ ${REL&&REL[p._i]&&REL[p._i].length?`<details class="rel"><summary data-umami-event="Open related papers">${esc(T[st.lang].rel)}</summary><ul>${REL[p._i].map(j=>{const r=P[j];return `<li>${r.l?`<a href="${esc(r.l)}" target="_blank" rel="noopener" data-umami-event="Open paper" data-umami-event-title="${esc(r.t)}" data-umami-event-from="related">${esc(r.t)}</a>`:esc(r.t)} <small>${esc(r.v)} · ${esc(r.y)}</small></li>`}).join("")}</ul></details>`:""}
  <div class="foot"><button class="chip" type="button" data-cat="${esc(p.c)}">${esc(catName(p.c))}</button></div></article>`}
 function render(){
  const L=T[st.lang];

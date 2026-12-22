@@ -55,7 +55,7 @@ const foot = `<footer><div class="wrap"><a href="${SITE}">Search all papers</a> 
 </html>
 `;
 const card = p => {
-  const t = okLink(p.l) ? `<a href="${esc(p.l)}">${esc(p.t)}</a>` : esc(p.t);
+  const t = okLink(p.l) ? `<a href="${esc(p.l)}" data-umami-event="Open paper" data-umami-event-title="${esc(p.t)}" data-umami-event-from="topic page">${esc(p.t)}</a>` : esc(p.t);
   const tier = TIER[String(p.k)] ? TIER[String(p.k)][3] : "";
   const aw = p.we ? ` · <span class="aw">★ ${esc(p.we)}</span>` : "";
   const authors = p.a ? esc(p.a) + (p.e ? " et al." : "") + " · " : "";
