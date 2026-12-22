@@ -214,7 +214,7 @@ function match(p,skipCat){
  if(st.tiers.size&&!st.tiers.has(tk(p)))return false;
  if(st.ven&&p.v!==st.ven)return false;
  if(st.yr&&String(p.y)!==st.yr)return false;
- if(st.aw&&!p.aw)return false;
+ if(st.aw&&!p.we)return false;
  if(st.q){const s=p._s||(p._s=(p.t+" "+p.a+" "+p.zh+" "+p.en+" "+p.v+" "+(p.g||[]).join(" ")+" "+(p.gz||[]).join(" ")).toLowerCase());if(!st.q.toLowerCase().split(/\s+/).every(w=>s.includes(w)))return false}
  return true}
 function card(p){
@@ -245,7 +245,7 @@ function render(){
  $("yr").innerHTML=`<option value="">${esc(L.ally)}</option>`+years.map(y=>`<option ${st.yr===String(y)?"selected":""}>${esc(y)}</option>`).join("");
  $("faw").checked=st.aw;
  let rows=P.filter(p=>match(p));
- const so={rec:(a,b)=>(!!b.aw-!!a.aw)||Math.min(tk(a),2)-Math.min(tk(b),2)||tk(a)-tk(b)||b.y-a.y,year:(a,b)=>b.y-a.y||tk(a)-tk(b),title:(a,b)=>a.t.localeCompare(b.t)}[st.sort];
+ const so={rec:(a,b)=>(!!b.we-!!a.we)||Math.min(tk(a),2)-Math.min(tk(b),2)||tk(a)-tk(b)||b.y-a.y,year:(a,b)=>b.y-a.y||tk(a)-tk(b),title:(a,b)=>a.t.localeCompare(b.t)}[st.sort];
  rows.sort(so);
  $("ctitle").textContent=st.cat?catName(st.cat):L.all;
  $("count").textContent=L.n(rows.length);
