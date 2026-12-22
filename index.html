@@ -217,16 +217,17 @@ const findInt=q=>{q=q.toLowerCase().trim();if(q.length<2)return null;return INT.
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let st={lang:"en",cat:"",tiers:new Set(),ven:"",yr:"",aw:false,q:"",sort:"rec",note:"",mode:"kw"};
-const TJS="https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1",TOPN=100;
+const VEND=new URL("vendor/",location.href).href,TJS=VEND+"transformers/transformers.min.js",TOPN=100;let LOADT=0;
 let META=null,REL=null,EMB=null,EXT=null,LOADP=null,SEM={st:"",q:"",sc:null,top:null},semTimer=0;
 const hasCJK=s=>/[\u3400-\u9fff\uf900-\ufaff]/.test(s);
 const RANK=new URLSearchParams(location.search).get("rank")||"hyb",DEBUG=new URLSearchParams(location.search).has("debug");
 const semOn=()=>st.mode==="sem"&&!!st.q&&!hasCJK(st.q)&&SEM.q===st.q&&(SEM.st==="ok"||SEM.st==="kw");
 async function loadEmb(){try{const j=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});const [m,r]=await Promise.all([j("emb/meta.json"),j("emb/related.json")]);
  if(m.n===P.length&&r.length===P.length&&m.first===P[0].t&&m.last===P[P.length-1].t){META=m;REL=r;render()}}catch(e){}}
-function semLoad(){if(!LOADP)LOADP=(async()=>{const [mod,buf]=await Promise.all([import(TJS),fetch("emb/vectors.bin").then(r=>{if(!r.ok)throw new Error("vectors");return r.arrayBuffer()})]);
+function semLoad(){if(!LOADP)LOADP=(async()=>{LOADT=performance.now();const [mod,buf]=await Promise.all([import(TJS),fetch("emb/vectors.bin").then(r=>{if(!r.ok)throw new Error("vectors");return r.arrayBuffer()})]);
  EMB={Q:new Int8Array(buf),S:Float32Array.from(META.scales),D:META.dim};if(EMB.Q.length!==P.length*EMB.D)throw new Error("size");
- EXT=await mod.pipeline("feature-extraction",META.model,{dtype:META.dtype})})();return LOADP}
+ const E=mod.env;E.allowRemoteModels=false;E.allowLocalModels=true;E.localModelPath=VEND+"models/";E.backends.onnx.wasm.wasmPaths=VEND+"transformers/";
+ EXT=await mod.pipeline("feature-extraction",META.model,{dtype:META.dtype});LOADT=Math.round(performance.now()-LOADT)})();return LOADP}
 const STOP=new Set("a an the of for to in on at by with and or from into about using use via how what which that this these those their its is are be can do does i we my our me want find paper papers research study studies".split(" "));
 const stem=w=>w.length>4&&w.endsWith("ies")?w.slice(0,-3)+"y":w.length>3&&w.endsWith("s")&&!/(ss|us|is)$/.test(w)?w.slice(0,-1):w;
 const toks=s=>norm(s).split(/[^a-z0-9]+/).filter(Boolean).map(stem);
@@ -318,7 +319,7 @@ function render(){
  $("active").innerHTML=act.map(([k,n])=>`<button type="button" data-x="${esc(k)}" aria-label="${esc(L.rm)}: ${esc(n)}">${esc(n)} ×</button>`).join("");
  {const other=st.cat||st.tiers.size||st.ven||st.yr||st.aw;const qn=st.q&&other&&!semOn()?P.filter(qm).length:0;$("qhint").hidden=!(qn>rows.length);if(qn>rows.length)$("qhint").innerHTML=esc(L.qmore(qn,st.q))+` <button class="btn" type="button" id="qall">${esc(L.qall)}</button>`}
  $("list").innerHTML=rows.length?rows.slice(0,shown).map(card).join(""):st.mode==="sem"&&SEM.st==="load"&&st.q&&!hasCJK(st.q)?`<div class="empty">${esc(L.sfind)}</div>`:`<div class="empty">${esc(L.empty)}<br><button class="btn" type="button" id="clr">${esc(L.clear)}</button></div>`;
- $("more").hidden=rows.length<=shown;if(DEBUG)document.title=(SO?SEM.st:"kwd")+":"+rows.slice(0,5).map(p=>p._i).join(",");$("more").textContent=L.more(rows.length-shown);
+ $("more").hidden=rows.length<=shown;if(DEBUG)document.title=(SO?SEM.st:"kwd")+":"+rows.slice(0,5).map(p=>p._i).join(",")+"|t:"+LOADT+"|ext:"+[...new Set(performance.getEntriesByType("resource").map(e=>new URL(e.name).host).filter(h=>h!==location.host&&!/umami\.is$/.test(h)))].join(",");$("more").textContent=L.more(rows.length-shown);
  window.__rows=rows;
 }
 function reset(){shown=60}
