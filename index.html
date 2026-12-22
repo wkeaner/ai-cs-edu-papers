@@ -245,7 +245,7 @@ function render(){
  const so={rec:(a,b)=>(!!b.aw-!!a.aw)||Math.min(tk(a),2)-Math.min(tk(b),2)||tk(a)-tk(b)||b.y-a.y,year:(a,b)=>b.y-a.y||tk(a)-tk(b),title:(a,b)=>a.t.localeCompare(b.t)}[st.sort];
  rows.sort(so);
  $("ctitle").textContent=st.cat?catName(st.cat):L.all;
- $("count").textContent=" · "+L.n(rows.length);
+ $("count").textContent=L.n(rows.length);
  const act=[];
  if(st.q)act.push(["q",`“${st.q}”`]);
  st.tiers.forEach(k=>act.push(["t"+k,tierName(k)]));
