@@ -5,6 +5,7 @@ type: dataset
 authors:
   - family-names: Zhang
     given-names: Ying
+doi: 10.5281/zenodo.25547801
 repository-code: "https://github.com/wkeaner/ai-cs-edu-papers"
 url: "https://wkeaner.github.io/ai-cs-edu-papers/"
 license: CC-BY-4.0

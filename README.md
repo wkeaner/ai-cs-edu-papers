@@ -6,6 +6,8 @@ A searchable, bilingual (English / Chinese) list of about 3,000 education-relate
 
 **Website:** https://wkeaner.github.io/ai-cs-edu-papers/
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25547801.svg)](https://doi.org/10.5281/zenodo.25547801)
+
 <!-- stats-en -->
 **Last updated:** December 22, 2026. Covers 3,017 papers from 31 venues, published 1991–2026; 97% are from 2015 onward.
 
@@ -103,6 +105,25 @@ Papers that fit none of these are under **Other**.
 
 Found a wrong link, a missing paper or a summary that doesn't match the paper? Please open an issue.
 
+## How to cite
+
+If you use this list in your work, please cite it:
+
+Zhang, Y. (2026). *AI/CS + Edu Papers: A Bilingual List of Education Papers from AI and CS Venues*. Zenodo. https://doi.org/10.5281/zenodo.25547801
+
+```bibtex
+@misc{zhang2026aicsedupapers,
+  author    = {Zhang, Ying},
+  title     = {{AI/CS + Edu Papers}: A Bilingual List of Education Papers from {AI} and {CS} Venues},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25547801},
+  url       = {https://doi.org/10.5281/zenodo.25547801}
+}
+```
+
+This DOI always points to the latest version. GitHub's "Cite this repository" button gives the same details.
+
 ## License
 
 The list, summaries and site are released under [CC BY 4.0](LICENSE): you may reuse and adapt them if you credit this project. Files in `vendor/` are third-party copies under their own licenses (Transformers.js: Apache 2.0; bge-small-en-v1.5: MIT).
@@ -114,6 +135,8 @@ The list, summaries and site are released under [CC BY 4.0](LICENSE): you may re
 AI 与计算机顶会里的教育研究论文汇总，约 3,000 篇，覆盖 1991–2026 年，中英双语，可搜索。
 
 **网站：** https://wkeaner.github.io/ai-cs-edu-papers/
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25547801.svg)](https://doi.org/10.5281/zenodo.25547801)
 
 <!-- stats-zh -->
 **最近更新：** 2026 年 12 月 22 日。收录 31 个会议和期刊 1991–2026 年的 3,017 篇论文，其中 97% 发表于 2015 年及以后。
@@ -211,6 +234,25 @@ AI 与计算机顶会里的教育研究论文汇总，约 3,000 篇，覆盖 199
 - `vendor/`：语义搜索用的模型和在浏览器里运行模型的代码，由 GitHub Actions 复制进来（`tools/vendor.mjs`），网站不依赖其他服务器。
 
 发现链接错误、漏掉的论文或和原文不符的简介，欢迎提 issue。
+
+### 如何引用
+
+如果在研究中用到这份清单，欢迎引用：
+
+Zhang, Y. (2026). *AI/CS + Edu Papers: A Bilingual List of Education Papers from AI and CS Venues*. Zenodo. https://doi.org/10.5281/zenodo.25547801
+
+```bibtex
+@misc{zhang2026aicsedupapers,
+  author    = {Zhang, Ying},
+  title     = {{AI/CS + Edu Papers}: A Bilingual List of Education Papers from {AI} and {CS} Venues},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25547801},
+  url       = {https://doi.org/10.5281/zenodo.25547801}
+}
+```
+
+这个 DOI 始终指向最新版本。GitHub 页面右侧的 “Cite this repository” 按钮也会给出同样的引用信息。
 
 ### 许可证
 
