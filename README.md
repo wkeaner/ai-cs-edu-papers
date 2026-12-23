@@ -107,7 +107,7 @@ Found a wrong link, a missing paper or a summary that doesn't match the paper? P
 
 ## How to cite
 
-Hope this list helps with your research! If you find it useful, a citation would be greatly appreciated:
+Thank you for visiting! I hope this list is helpful for your research. If it has been useful to you, I would be truly grateful if you could cite it:
 
 Zhang, Y. (2026). *AI/CS + Edu Papers: A Bilingual List of Education Papers from AI and CS Venues*. Zenodo. https://doi.org/10.5281/zenodo.25547801
 
@@ -237,7 +237,7 @@ AI 与计算机顶会里的教育研究论文汇总，约 3,000 篇，覆盖 199
 
 ### 如何引用
 
-希望这份清单对你的研究有所帮助！如果用到了它，非常感谢你的引用：
+感谢你的访问！希望这份清单能对你的研究有所帮助。如果它帮到了你，恳请在你的研究中引用，衷心感谢：
 
 Zhang, Y. (2026). *AI/CS + Edu Papers: A Bilingual List of Education Papers from AI and CS Venues*. Zenodo. https://doi.org/10.5281/zenodo.25547801
 
