@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this list or website, please cite it as below."
+title: "AI/CS + Edu Papers: A Bilingual List of Education Papers from AI and CS Venues"
+type: dataset
+authors:
+  - family-names: Zhang
+    given-names: Ying
+repository-code: "https://github.com/wkeaner/ai-cs-edu-papers"
+url: "https://wkeaner.github.io/ai-cs-edu-papers/"
+license: CC-BY-4.0
+keywords:
+  - education
+  - artificial intelligence
+  - educational data mining
+  - learning analytics
+  - paper list

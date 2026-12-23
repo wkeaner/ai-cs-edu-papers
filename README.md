@@ -103,6 +103,10 @@ Papers that fit none of these are under **Other**.
 
 Found a wrong link, a missing paper or a summary that doesn't match the paper? Please open an issue.
 
+## License
+
+The list, summaries and site are released under [CC BY 4.0](LICENSE): you may reuse and adapt them if you credit this project. Files in `vendor/` are third-party copies under their own licenses (Transformers.js: Apache 2.0; bge-small-en-v1.5: MIT).
+
 ---
 
 ## 中文
@@ -207,3 +211,7 @@ AI 与计算机顶会里的教育研究论文汇总，约 3,000 篇，覆盖 199
 - `vendor/`：语义搜索用的模型和在浏览器里运行模型的代码，由 GitHub Actions 复制进来（`tools/vendor.mjs`），网站不依赖其他服务器。
 
 发现链接错误、漏掉的论文或和原文不符的简介，欢迎提 issue。
+
+### 许可证
+
+论文清单、简介和网站采用 [CC BY 4.0](LICENSE) 许可：可以使用和改编，但需要注明出处。`vendor/` 里的文件是第三方代码和模型，沿用各自的许可证（Transformers.js：Apache 2.0；bge-small-en-v1.5：MIT）。
